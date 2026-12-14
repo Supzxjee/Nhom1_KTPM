@@ -1,0 +1,67 @@
+Test case : TC-FR05-12
+Thời điểm : 2026-12-14 19:56:58
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock, AUTO_SEED mặc định
+Kết quả   : Fail
+Thực tế   : Không có thao tác quản trị nào nhưng DB đã có DV-SEED-HCMUE_SP status=active, verified_at=2026-12-14 12:56:52 (tự đặt); chat → HTTP 200, document_version_id=DV-SEED-HCMUE_SP, citations source_id=['HCMUE-SPS-2026']
+======================================================================
+# Tiền điều kiện: DB rỗng (/home/claude/run/db2.db chưa tồn tại), khởi động server với cấu hình mặc định (AUTO_SEED không đặt = 1), CHƯA gọi bất kỳ API quản trị nào.
+# Trích log khởi động server:
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+
+[DB] SELECT version_id,source_id,filename,status,created_at,verified_at,activated_at FROM document_versions
+     => [
+  {
+    "version_id": "DV-SEED-HCMUE_SP",
+    "source_id": "HCMUE-SPS-2026",
+    "filename": "HCMUE_SPS_2026.txt",
+    "status": "active",
+    "created_at": "2026-12-14 12:56:52",
+    "verified_at": "2026-12-14 12:56:52",
+    "activated_at": "2026-12-14 12:56:52",
+    "text_content": "<30986 ký tự>"
+  }
+]
+
+>>> POST /api/sessions
+<<< HTTP 201
+{
+  "session_id": "1031bdfb-c310-4b8c-a4d0-62b53f473aae"
+}
+
+>>> POST /api/chat
+    body: {"session_id": "1031bdfb-c310-4b8c-a4d0-62b53f473aae", "question": "Hoc phi nganh Su pham Toan hoc 2026?", "history_limit": 0}
+<<< HTTP 200
+{
+  "session_id": "1031bdfb-c310-4b8c-a4d0-62b53f473aae",
+  "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: 12 7140209 \nSư phạm Toán học \n(đào tạo tại trụ sở \nchính) \n7140209 Sư phạm Toán học 140 \n1. Xét tuyển thẳng \n2. Ưu tiên xét tuyển \n3. Xét tuyển sử dụng kết quả học tập \nTHPT kết hợp thi ĐGNLCB: \n   A00TO - Toán, Vật lí, Hóa học (Toán)",
+  "citations": [
+    {
+      "source_id": "HCMUE-SPS-2026",
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "section": "Đoạn 13"
+    },
+    {
+      "source_id": "HCMUE-SPS-2026",
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "section": "Đoạn 14"
+    },
+    {
+      "source_id": "HCMUE-SPS-2026",
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "section": "Đoạn 17"
+    },
+    {
+      "source_id": "HCMUE-SPS-2026",
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "section": "Đoạn 15"
+    },
+    {
+      "source_id": "HCMUE-SPS-2026",
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "section": "Đoạn 16"
+    }
+  ],
+  "document_version_id": "DV-SEED-HCMUE_SP",
+  "mode": "mock"
+}

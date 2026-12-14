@@ -1,0 +1,72 @@
+Test case : TC-FR03-EX01 (ca khám phá, ngoài 21 ca)
+Thời điểm : 2026-12-14 19:57:08
+Môi trường: localhost uvicorn 1 worker, commit 24f3a0e (main)
+Kết quả   : Fail
+Thực tế   : Lần thử thứ 5: 8/12 yêu cầu trả 200; GET favorites có 8 ngành (> 5)
+Thống kê  : chạy 20 phiên liên tiếp, số ngành lưu được: [5, 11, 6, 5, 7, 7, 8, 5, 5, 6, 5, 10, 5, 5, 5, 5, 5, 5, 8, 5] → 9/20 phiên vượt giới hạn 5
+======================================================================
+# Phiên mới 4030e508-4d1b-4867-a538-0f63208d7396 (0 ngành). Gửi đồng thời 12 yêu cầu POST /favorites với 12 mã khác nhau (asyncio.gather) — mô phỏng bấm "Lưu" liên tục / nhiều tab.
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140201"}
+<<< HTTP 200 {"added": "7140201", "count": 1}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140202"}
+<<< HTTP 200 {"added": "7140202", "count": 2}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140203"}
+<<< HTTP 200 {"added": "7140203", "count": 4}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140204"}
+<<< HTTP 200 {"added": "7140204", "count": 3}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140205"}
+<<< HTTP 409 {"error": {"code": "FAVORITES_FULL", "message": "Chỉ được lưu tối đa 5 ngành.", "field": null}}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140206"}
+<<< HTTP 200 {"added": "7140206", "count": 4}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140208"}
+<<< HTTP 409 {"error": {"code": "FAVORITES_FULL", "message": "Chỉ được lưu tối đa 5 ngành.", "field": null}}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140209"}
+<<< HTTP 409 {"error": {"code": "FAVORITES_FULL", "message": "Chỉ được lưu tối đa 5 ngành.", "field": null}}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140210"}
+<<< HTTP 409 {"error": {"code": "FAVORITES_FULL", "message": "Chỉ được lưu tối đa 5 ngành.", "field": null}}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140211"}
+<<< HTTP 200 {"added": "7140211", "count": 4}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140212"}
+<<< HTTP 200 {"added": "7140212", "count": 4}
+>>> POST /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites  body: {"major_code": "7140213"}
+<<< HTTP 200 {"added": "7140213", "count": 4}
+
+>>> GET /api/sessions/4030e508-4d1b-4867-a538-0f63208d7396/favorites
+<<< HTTP 200
+{
+  "session_id": "4030e508-4d1b-4867-a538-0f63208d7396",
+  "items": [
+    {
+      "major_code": "7140201",
+      "major_name": "Giáo dục Mầm non"
+    },
+    {
+      "major_code": "7140202",
+      "major_name": "Giáo dục Tiểu học"
+    },
+    {
+      "major_code": "7140204",
+      "major_name": "Giáo dục Công dân"
+    },
+    {
+      "major_code": "7140203",
+      "major_name": "Giáo dục Đặc biệt"
+    },
+    {
+      "major_code": "7140206",
+      "major_name": "Giáo dục Thể chất"
+    },
+    {
+      "major_code": "7140213",
+      "major_name": "Sư phạm Sinh học"
+    },
+    {
+      "major_code": "7140211",
+      "major_name": "Sư phạm Vật lý"
+    },
+    {
+      "major_code": "7140212",
+      "major_name": "Sư phạm Hoá học"
+    }
+  ]
+}

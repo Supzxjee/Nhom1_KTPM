@@ -1,0 +1,19 @@
+digraph FR05 {
+  rankdir=LR; bgcolor="white"; pad=0.3; nodesep=0.6; ranksep=0.9;
+  node [fontname="DejaVu Sans", fontsize=13, shape=box, style="rounded,filled", fillcolor="#eef3fb", color="#1f4e9a", penwidth=1.6, margin="0.25,0.12"];
+  edge [fontname="DejaVu Sans", fontsize=10.5, color="#1f4e9a", penwidth=1.4];
+  start [shape=circle, label="", width=0.25, fillcolor="black", style=filled];
+  draft    [label="Nháp\n(draft)"];
+  verified [label="Đã kiểm tra\n(verified)"];
+  active   [label="Đang dùng\n(active)\n≤ 1 bản / dataset"];
+  replaced [label="Đã thay thế\n(replaced)", fillcolor="#f2f2f2", color="#555555"];
+  start -> draft [label="T0: POST /admin/documents\n(.pdf/.txt hợp lệ) → 201"];
+  draft -> verified [label="T1: verify\n[confirmed = true] → 200"];
+  verified -> active [label="T2: activate → 200"];
+  active -> replaced [label="T3: activate bản khác\n(tự động) "];
+  draft -> draft [label="verify [confirmed=false] → 422\nactivate → 409", color="#c62828", fontcolor="#c62828", style=dashed];
+  verified -> verified [label="verify → 409", color="#c62828", fontcolor="#c62828", style=dashed];
+  active -> active [label="verify / activate → 409", color="#c62828", fontcolor="#c62828", style=dashed];
+  replaced -> replaced [label="verify / activate → 409", color="#c62828", fontcolor="#c62828", style=dashed];
+  start -> active [label="BUG-02: auto-seed khi khởi động\n(bỏ qua Nháp, Đã kiểm tra)", color="#e65100", fontcolor="#e65100", style=dotted, constraint=false];
+}

@@ -1,0 +1,17 @@
+Test case : TC-FR05-04
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : HTTP 200, status=verified; DB status=verified
+======================================================================
+>>> POST /api/admin/documents/DV-7B5A033240F9/verify -H "X-Admin-Token: ***"
+    body: {"confirmed": true}
+<<< HTTP 200
+{
+  "version_id": "DV-7B5A033240F9",
+  "status": "verified",
+  "note": "Được quản trị viên xác nhận; hệ thống không tự xác thực độ đúng của nguồn."
+}
+
+[DB] SELECT version_id,status,verified_at IS NOT NULL AS has_verified_at FROM document_versions WHERE version_id=? ('DV-7B5A033240F9',)
+     => [{"version_id": "DV-7B5A033240F9", "status": "verified", "has_verified_at": 1}]

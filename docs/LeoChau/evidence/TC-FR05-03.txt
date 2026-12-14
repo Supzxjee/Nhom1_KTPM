@@ -1,0 +1,18 @@
+Test case : TC-FR05-03
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : HTTP 409, error.code=INVALID_STATE; A vẫn draft
+======================================================================
+>>> POST /api/admin/documents/DV-7B5A033240F9/activate -H "X-Admin-Token: ***"
+<<< HTTP 409
+{
+  "error": {
+    "code": "INVALID_STATE",
+    "message": "Chỉ kích hoạt phiên bản Đã kiểm tra.",
+    "field": null
+  }
+}
+
+[DB] SELECT version_id,status,verified_at IS NOT NULL AS has_verified_at FROM document_versions WHERE version_id=? ('DV-7B5A033240F9',)
+     => [{"version_id": "DV-7B5A033240F9", "status": "draft", "has_verified_at": 0}]

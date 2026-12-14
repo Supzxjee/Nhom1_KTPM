@@ -1,0 +1,20 @@
+Test case : TC-FR05-02
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : HTTP 422, error.code=CONFIRMATION_REQUIRED; A vẫn draft
+======================================================================
+# Tiền điều kiện: A=DV-7B5A033240F9 đang draft
+>>> POST /api/admin/documents/DV-7B5A033240F9/verify -H "X-Admin-Token: ***"
+    body: {"confirmed": false}
+<<< HTTP 422
+{
+  "error": {
+    "code": "CONFIRMATION_REQUIRED",
+    "message": "Quản trị viên phải xác nhận đã đối chiếu nguồn.",
+    "field": "confirmed"
+  }
+}
+
+[DB] SELECT version_id,status,verified_at IS NOT NULL AS has_verified_at FROM document_versions WHERE version_id=? ('DV-7B5A033240F9',)
+     => [{"version_id": "DV-7B5A033240F9", "status": "draft", "has_verified_at": 0}]

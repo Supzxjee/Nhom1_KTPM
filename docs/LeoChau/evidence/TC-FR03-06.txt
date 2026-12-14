@@ -1,0 +1,29 @@
+Test case : TC-FR03-06
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : HTTP 404, error.code=MAJOR_NOT_FOUND; danh sách = []
+======================================================================
+>>> POST /api/sessions
+<<< HTTP 201
+{
+  "session_id": "a2affda8-536b-4948-b456-40972f984fd4"
+}
+
+>>> POST /api/sessions/a2affda8-536b-4948-b456-40972f984fd4/favorites
+    body: {"major_code": "9999999"}
+<<< HTTP 404
+{
+  "error": {
+    "code": "MAJOR_NOT_FOUND",
+    "message": "Mã ngành không tồn tại trong danh mục.",
+    "field": "major_code"
+  }
+}
+
+>>> GET /api/sessions/a2affda8-536b-4948-b456-40972f984fd4/favorites
+<<< HTTP 200
+{
+  "session_id": "a2affda8-536b-4948-b456-40972f984fd4",
+  "items": []
+}
