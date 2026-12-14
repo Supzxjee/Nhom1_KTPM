@@ -98,15 +98,15 @@ R7 và R8 không thể xảy ra: mã không tồn tại thì không thể đã �
 
 | Mã | Tóm tắt | Ca | Severity / Priority | Issue |
 |---|---|---|---|---|
-| BUG-01 | Lưu ngành đồng thời vượt giới hạn 5 ngành (9/20 phiên thử lưu được 6–11 ngành; giao diện hiện "Đã lưu (9/5)") | TC-FR03-EX01 | Major / High | [nội dung](issues/BUG-01.md) – link GitHub: *(điền sau khi tạo)* |
-| BUG-02 | Khi khởi động, server tự tạo `DV-SEED-HCMUE_SP` ở trạng thái `active`, bỏ qua Nháp → Đã kiểm tra. Chat trả 200 thay vì 503 `NO_ACTIVE_DOCUMENT` | TC-FR05-12 | Major / Medium | [nội dung](issues/BUG-02.md) – link GitHub: *(điền sau khi tạo)* |
+| BUG-01 | Lưu ngành đồng thời vượt giới hạn 5 ngành (9/20 phiên thử lưu được 6–11 ngành; giao diện hiện "Đã lưu (9/5)") | TC-FR03-EX01 | Major / High | [#28](https://github.com/Supzxjee/Nhom1_KTPM/issues/28) · [nội dung](issues/BUG-01.md) |
+| BUG-02 | Khi khởi động, server tự tạo `DV-SEED-HCMUE_SP` ở trạng thái `active`, bỏ qua Nháp → Đã kiểm tra. Chat trả 200 thay vì 503 `NO_ACTIVE_DOCUMENT` | TC-FR05-12 | Major / Medium | [#29](https://github.com/Supzxjee/Nhom1_KTPM/issues/29) · [nội dung](issues/BUG-02.md) |
 
 Ghi chú khác (chưa xếp là lỗi, cần nhóm chốt với SRS): thứ tự ưu tiên lỗi ở R4/R6; lưu thành công trả `200` thay vì `201`.
 
 ## 5. Minh chứng
 
 - `evidence/TC-*.txt`: toàn bộ request/response HTTP thực tế và truy vấn DB của từng ca. `evidence/TC-*.png` là ảnh chụp các log đó.
-- `evidence/screenshots/`: ảnh chụp giao diện web thật cho 2 lỗi (`BUG01_UI_da_luu_vuot_5.png`, `BUG01_GET_favorites.png`, `BUG02_UI_chat_dung_tai_lieu_seed.png`).
+- `evidence/screenshots/`: ảnh chụp giao diện web thật cho 2 lỗi (`BUG_UI_da_luu_vuot_5.png`, `BUG_GET_favorites.png`, `BUG_UI_chat_dung_tai_lieu_seed.png`).
 
 ## 6. Chạy lại
 

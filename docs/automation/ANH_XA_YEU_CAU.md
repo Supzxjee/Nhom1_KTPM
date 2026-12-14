@@ -32,7 +32,7 @@ Cột Kết quả là kết quả lần chạy in-process (LLM **mock**): 18 Pas
 | API-09 | API | FR-01 | `test_API09_bva_cau_hoi_va_history_limit` (9 bộ) | câu hỏi 0/1/500/501 ký tự; history_limit −1/0/10/11/true | ngoài miền → 422; trong miền → khác 422 | Pass 9/9 |
 | API-10 | API | FR-03 | `test_API10_them_xoa_nganh_quan_tam` | lưu 5 → lưu thứ 6 → xóa ×2 → lưu lại | 200×5; 409 `FAVORITES_FULL`; 204; 404 `FAVORITE_NOT_FOUND`; 200 | Pass |
 | API-11 | API | FR-03, FR-04 | `test_API11_nganh_quan_tam_tach_biet_theo_phien` | phiên A và B cùng lưu 7140209 | B không thấy dữ liệu của A; B lưu cùng mã → 200 | Pass |
-| API-12 | API | FR-03 | `test_API12_gioi_han_5_nganh_khi_luu_dong_thoi` | 12 yêu cầu đồng thời × 10 phiên | ≤ 5 ngành mỗi phiên | **XFAIL – BUG-01** (thực tế lưu được 9 ngành) |
+| API-12 | API | FR-03 | `test_API12_gioi_han_5_nganh_khi_luu_dong_thoi` | 12 yêu cầu đồng thời × 10 phiên | ≤ 5 ngành mỗi phiên | **XFAIL – BUG-01 ([#28](https://github.com/Supzxjee/Nhom1_KTPM/issues/28))** (thực tế lưu được 9 ngành) |
 | API-13 | API | FR-05 | `test_API13_vong_doi_tai_lieu_thay_the_phien_ban` | A Đang dùng; B upload → activate → verify → activate | 409 khi B còn Nháp; chat dùng B; activate lại A → 409 | Pass |
 | API-14 | API | NFR-SEC | `test_API14_api_quan_tri_tu_choi_token_sai` (2 bộ) | thiếu token / `sai-token` | upload, verify, activate → 401 `UNAUTHORIZED` | Pass 2/2 |
 | UI-01 | UI | FR-02 | `test_UI01_tra_cuu_ma_nganh_hop_le` | nhập 7140209 | thẻ "Sư phạm Toán học", "Mã ngành: 7140209 · SPS · 2026" | Pass |

@@ -39,10 +39,10 @@
 ### 5. Minh chứng (Evidence)
 - **Ảnh chụp màn hình:**
 
-![Chat dùng tài liệu seed](https://github.com/Supzxjee/Nhom1_KTPM/blob/LeoChau/docs/LeoChau/evidence/screenshots/BUG02_UI_chat_dung_tai_lieu_seed.png?raw=true)
-![Log TC-FR05-12](https://github.com/Supzxjee/Nhom1_KTPM/blob/LeoChau/docs/LeoChau/evidence/TC-FR05-12.png?raw=true)
+![Chat dùng tài liệu seed](https://github.com/Supzxjee/Nhom1_KTPM/blob/Lam-Chau/docs/LeoChau/evidence/screenshots/BUG_UI_chat_dung_tai_lieu_seed.png?raw=true)
+![Log TC-FR05-12](https://github.com/Supzxjee/Nhom1_KTPM/blob/Lam-Chau/docs/LeoChau/evidence/TC-FR05-12.png?raw=true)
 
-- **Log máy chủ / API Response:** [`TC-FR05-12.txt`](https://github.com/Supzxjee/Nhom1_KTPM/blob/LeoChau/docs/LeoChau/evidence/TC-FR05-12.txt)
+- **Log máy chủ / API Response:** [`TC-FR05-12.txt`](https://github.com/Supzxjee/Nhom1_KTPM/blob/Lam-Chau/docs/LeoChau/evidence/TC-FR05-12.txt)
   ```json
   // SELECT ... FROM document_versions (chưa có thao tác quản trị)
   [{"version_id": "DV-SEED-HCMUE_SP", "status": "active",

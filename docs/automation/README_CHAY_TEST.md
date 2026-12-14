@@ -96,7 +96,6 @@ Môi trường chạy:
 
 | Lỗi | Ảnh hưởng tới bộ tự động | Xử lý |
 |---|---|---|
-| BUG-01: lưu đồng thời vượt giới hạn 5 ngành | API-12 tái hiện lỗi ở mọi lần chạy (một phiên lưu được 9 ngành). Lỗi không chặn các ca khác. | API-12 được đánh dấu `xfail(strict=False)`, có lý do trỏ tới BUG-01. Ca vẫn chạy mỗi lần và báo **XPASS** khi lỗi được sửa, nên dùng làm test hồi quy. Bằng chứng: `docs/LeoChau/evidence/TC-FR03-EX01.*`. |
-| BUG-02: auto-seed tự kích hoạt tài liệu khi khởi động | Nếu để mặc định, DB không bao giờ rỗng, nên API-06 không kiểm tra được 503. | Môi trường test do nhóm kiểm soát đặt `AUTO_SEED=0`: fixture `client` trong `tests/conftest.py` và server UI trong `tests/ui/conftest.py`. Test nạp tài liệu qua đúng luồng FR-05. Không sửa mã ứng dụng. |
+| BUG-01 ([#28](https://github.com/Supzxjee/Nhom1_KTPM/issues/28)): lưu đồng thời vượt giới hạn 5 ngành | API-12 tái hiện lỗi ở mọi lần chạy (một phiên lưu được 9 ngành). Lỗi không chặn các ca khác. | API-12 được đánh dấu `xfail(strict=False)`, có lý do trỏ tới BUG-01. Ca vẫn chạy mỗi lần và báo **XPASS** khi lỗi được sửa, nên dùng làm test hồi quy. Bằng chứng: `docs/LeoChau/evidence/TC-FR03-EX01.*`. |
+| BUG-02 ([#29](https://github.com/Supzxjee/Nhom1_KTPM/issues/29)): auto-seed tự kích hoạt tài liệu khi khởi động | Nếu để mặc định, DB không bao giờ rỗng, nên API-06 không kiểm tra được 503. | Môi trường test do nhóm kiểm soát đặt `AUTO_SEED=0`: fixture `client` trong `tests/conftest.py` và server UI trong `tests/ui/conftest.py`. Test nạp tài liệu qua đúng luồng FR-05. Không sửa mã ứng dụng. |
 
-Khi BUG-01 và BUG-02 đã có issue GitHub, hãy thêm số issue vào lý do `xfail` của API-12 và vào bảng trên.

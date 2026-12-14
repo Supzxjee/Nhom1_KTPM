@@ -39,10 +39,10 @@
 ### 5. Minh chứng (Evidence)
 - **Ảnh chụp màn hình:**
 
-![Giao diện Đã lưu 9/5](https://github.com/Supzxjee/Nhom1_KTPM/blob/LeoChau/docs/LeoChau/evidence/screenshots/BUG01_UI_da_luu_vuot_5.png?raw=true)
-![GET favorites](https://github.com/Supzxjee/Nhom1_KTPM/blob/LeoChau/docs/LeoChau/evidence/screenshots/BUG01_GET_favorites.png?raw=true)
+![Giao diện Đã lưu 9/5](https://github.com/Supzxjee/Nhom1_KTPM/blob/Lam-Chau/docs/LeoChau/evidence/screenshots/BUG_UI_da_luu_vuot_5.png?raw=true)
+![GET favorites](https://github.com/Supzxjee/Nhom1_KTPM/blob/Lam-Chau/docs/LeoChau/evidence/screenshots/BUG_GET_favorites.png?raw=true)
 
-- **Log máy chủ / API Response:** [`TC-FR03-EX01.txt`](https://github.com/Supzxjee/Nhom1_KTPM/blob/LeoChau/docs/LeoChau/evidence/TC-FR03-EX01.txt)
+- **Log máy chủ / API Response:** [`TC-FR03-EX01.txt`](https://github.com/Supzxjee/Nhom1_KTPM/blob/Lam-Chau/docs/LeoChau/evidence/TC-FR03-EX01.txt)
   ```json
   // 12 POST đồng thời → 8 lần HTTP 200, ví dụ:
   {"added": "7140210", "count": 5}
