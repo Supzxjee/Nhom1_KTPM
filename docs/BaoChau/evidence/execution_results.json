@@ -1,0 +1,211 @@
+{
+  "environment": {
+    "browser": "Edg/159.0.4402.55",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "viewport": "1366x800",
+    "health": {
+      "ok": true,
+      "llm_mode": "compatible",
+      "llm_configured": true,
+      "dataset": "SPS_2026",
+      "dataset_verified": false
+    }
+  },
+  "TC-UI-001": {
+    "observed": {
+      "hasWelcome": true,
+      "h1": "Chào bạn, mình có thể giúp gì?",
+      "count": 4,
+      "btns": [
+        {
+          "text": "📘 Ngành Sư phạm Toán họcChỉ tiêu và tổ hợp xét tuyển",
+          "prompt": "Ngành Sư phạm Toán học năm 2026 có bao nhiêu chỉ tiêu và các tổ hợp xét tuyển nào?"
+        },
+        {
+          "text": "🎓 Giáo dục Tiểu họcThông tin tuyển sinh",
+          "prompt": "HCMUE tuyển sinh ngành Giáo dục Tiểu học năm 2026 như thế nào?"
+        },
+        {
+          "text": "📝 Phương thức xét tuyểnThông tin từ tài liệu",
+          "prompt": "Có những phương thức xét tuyển nào được mô tả trong tài liệu tuyển sinh 2026?"
+        },
+        {
+          "text": "💻 Công nghệ thông tinTra cứu chương trình",
+          "prompt": "Ngành Công nghệ thông tin của HCMUE có thông tin gì trong tài liệu năm 2026?"
+        }
+      ]
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-001.png"
+  },
+  "TC-UI-002": {
+    "observed": {
+      "value": "Ngành Sư phạm Toán học năm 2026 có bao nhiêu chỉ tiêu và các tổ hợp xét tuyển nào?",
+      "counter": "82/500",
+      "focused": "question",
+      "welcomeStillVisible": true,
+      "messageCount": 0,
+      "stub_requests": 0
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-002.png"
+  },
+  "TC-UI-003": {
+    "observed": {
+      "welcomeRemoved": true,
+      "qValue": "",
+      "counter": "0/500",
+      "activeSessionTitle": "▤Ngành Sư phạm Toán học có mã ngành…",
+      "users": [
+        "Ngành Sư phạm Toán học có mã ngành là gì?"
+      ],
+      "bots": [
+        "Trả lời cho câu hỏi \"Ngành Sư phạm Toán học có mã ngành là gì?\" dựa trên tài liệu tuyển sinh HCMUE SPS 2026 [Đoạn 1]."
+      ]
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-003.png"
+  },
+  "TC-UI-004": {
+    "observed": {
+      "qValue": "",
+      "counter": "0/500",
+      "userCount": 2,
+      "lastUser": "HCMUE tuyển sinh ngành Giáo dục Tiểu học năm 2026 như thế nào?",
+      "botCount": 2,
+      "lastBot": "Trả lời cho câu hỏi \"HCMUE tuyển sinh ngành Giáo dục Tiểu học năm 2026 như thế nào?\" dựa trên tài liệu tuyển sinh HCMUE SPS 2026 [Đoạn 1]."
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-004.png"
+  },
+  "TC-UI-005": {
+    "observed": {
+      "qValue": "Dòng một\nDòng hai",
+      "hasNewline": true,
+      "heightBefore": 40,
+      "heightAfter": 60,
+      "counter": "17/500",
+      "userMsgCount": 2,
+      "stub_requests_delta": 0
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-005.png"
+  },
+  "TC-UI-006": {
+    "during_loading": {
+      "hasLoading": true,
+      "ariaLabel": "Đang trả lời",
+      "dotCount": 3,
+      "sendDisabled": true,
+      "questionDisabled": true,
+      "newDisabled": true
+    },
+    "after_done": {
+      "hasLoading": false,
+      "sendDisabled": false,
+      "questionDisabled": false,
+      "newDisabled": false,
+      "focused": "question",
+      "lastBot": "Thông tin ngành Sư phạm Toán học (mã 7140209) được ghi nhận trong tài liệu tuyển sinh [Đoạn 1]."
+    },
+    "screenshots": [
+      "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-006_loading.png",
+      "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-006_done.png"
+    ]
+  },
+  "TC-UI-007": {
+    "observed": {
+      "userCount": 1,
+      "botCount": 1,
+      "stub_requests_count": 1,
+      "during_busy": {
+        "sendDisabled": true,
+        "qDisabled": true
+      }
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-007.png"
+  },
+  "TC-UI-008": {
+    "observed": {
+      "userJustify": "flow-end",
+      "avatarText": "✦",
+      "h3Count": 1,
+      "strongCount": 2,
+      "codeCount": 2,
+      "ulCount": 1,
+      "olCount": 1,
+      "liCount": 4,
+      "pCount": 1,
+      "metaText": "02:15",
+      "scrolledNearBottom": true
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-008.png"
+  },
+  "TC-UI-009": {
+    "grounded": {
+      "sourceLabel": "Nguồn tham khảo",
+      "chips": [
+        {
+          "text": "▤ Đoạn 14 · HCMUE-SPS-2026",
+          "title": "HCMUE-SPS-2026 · DV-SEED-HCMUE_SP"
+        },
+        {
+          "text": "▤ Đoạn 17 · HCMUE-SPS-2026",
+          "title": "HCMUE-SPS-2026 · DV-SEED-HCMUE_SP"
+        },
+        {
+          "text": "▤ Đoạn 13 · HCMUE-SPS-2026",
+          "title": "HCMUE-SPS-2026 · DV-SEED-HCMUE_SP"
+        },
+        {
+          "text": "▤ Đoạn 15 · HCMUE-SPS-2026",
+          "title": "HCMUE-SPS-2026 · DV-SEED-HCMUE_SP"
+        },
+        {
+          "text": "▤ Đoạn 18 · HCMUE-SPS-2026",
+          "title": "HCMUE-SPS-2026 · DV-SEED-HCMUE_SP"
+        }
+      ]
+    },
+    "fallback": {
+      "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "sourceLabelCount": 0,
+      "chipCount": 0
+    },
+    "screenshots": [
+      "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-009.png",
+      "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-009_fallback.png"
+    ]
+  },
+  "TC-UI-010": {
+    "observed": {
+      "hasLoading": false,
+      "botErrorText": "Không gửi được câu hỏi: Dịch vụ mô hình AI tạm không sẵn sàng. (HTTP 503)Vui lòng kiểm tra cấu hình tài liệu, Gemini API hoặc thử lại.",
+      "qRestored": "Chỉ tiêu ngành Sư phạm Toán học 2026 là bao nhiêu?",
+      "counter": "50/500",
+      "sendDisabled": false,
+      "questionDisabled": false,
+      "newDisabled": false
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-010.png"
+  },
+  "TC-UI-011": {
+    "observed": {
+      "qValueAfterResend": "",
+      "counter": "0/500",
+      "secondBotText": "Trả lời cho câu hỏi \"Chỉ tiêu ngành Sư phạm Toán học 2026 là bao nhiêu?\" dựa trên tài liệu tuyển sinh HCMUE SPS 2026 [Đoạn 1].",
+      "chipsCount": 5
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-011.png"
+  },
+  "TC-UI-012": {
+    "observed": {
+      "xssUserFlag": "undefined",
+      "xssBotFlag": "undefined",
+      "userDangerousTags": 0,
+      "botDangerousTags": 0,
+      "botStrongCount": 1,
+      "botCodeCount": 1,
+      "userText": "Ngành Sư phạm Toán học <script>window.__xssUser=1</script><img src=x onerror=\"window.__xssUser=2\"><b>Thử HTML</b>",
+      "botText": "Phản hồi kiểm thử hiển thị an toàn: <script>window.__xssBot=1</script><img src=x onerror=\"window.__xssBot=2\"><a href=\"javascript:alert(1)\">link</a> và văn bản in đậm cùng mã lệnh.",
+      "botInnerHtml": "<p>Phản hồi kiểm thử hiển thị an toàn: &lt;script&gt;window.__xssBot=1&lt;/script&gt;&lt;img src=x onerror=\"window.__xssBot=2\"&gt;&lt;a href=\"javascript:alert(1)\"&gt;link&lt;/a&gt; và văn bản <strong>in đậm</strong> cùng <code>mã lệnh</code>.</p>",
+      "dialogs_opened": 0
+    },
+    "screenshot": "c:\\Users\\ASUS\\OneDrive\\Desktop\\KTPM\\Nhom1_KTPM\\docs\\BaoChau\\evidence\\TC-UI-012.png"
+  }
+}
