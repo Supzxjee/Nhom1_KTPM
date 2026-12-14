@@ -1,0 +1,47 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39', 'Packages': {'pytest': '9.1.1', 'pluggy': '1.6.0'}, 'Plugins': {'anyio': '4.15.1', 'platformdirs': '4.13.5', 'cov': '7.1.0', 'metadata': '3.1.1', 'html': '4.2.0'}, 'JAVA_HOME': '/usr/lib/jvm/java-21-openjdk-amd64'}
+rootdir: /home/claude/nhom1_ktpm
+configfile: pytest.ini
+plugins: anyio-4.15.1, platformdirs-4.13.5, cov-7.1.0, metadata-3.1.1, html-4.2.0
+collecting ... collected 110 items / 79 deselected / 31 selected
+
+tests/test_auto_api_scenarios.py::test_API01_tra_cuu_ma_nganh_hop_le PASSED [  3%]
+tests/test_auto_api_scenarios.py::test_API02_tra_cuu_ma_nganh_khong_hop_le[/api/majors/714020?year=2026-422-INVALID_MAJOR_CODE] PASSED [  6%]
+tests/test_auto_api_scenarios.py::test_API02_tra_cuu_ma_nganh_khong_hop_le[/api/majors/71402099?year=2026-422-INVALID_MAJOR_CODE] PASSED [  9%]
+tests/test_auto_api_scenarios.py::test_API02_tra_cuu_ma_nganh_khong_hop_le[/api/majors/7140202SN?year=2026-422-INVALID_MAJOR_CODE] PASSED [ 12%]
+tests/test_auto_api_scenarios.py::test_API02_tra_cuu_ma_nganh_khong_hop_le[/api/majors/7140209?year=2025-422-INVALID_YEAR] PASSED [ 16%]
+tests/test_auto_api_scenarios.py::test_API02_tra_cuu_ma_nganh_khong_hop_le[/api/majors/9999999?year=2026-404-MAJOR_NOT_FOUND] PASSED [ 19%]
+tests/test_auto_api_scenarios.py::test_API03_tao_phien_moi PASSED        [ 22%]
+tests/test_auto_api_scenarios.py::test_API04_phien_khong_ton_tai[GET-/api/sessions/{x}/messages-None] PASSED [ 25%]
+tests/test_auto_api_scenarios.py::test_API04_phien_khong_ton_tai[DELETE-/api/sessions/{x}/messages-None] PASSED [ 29%]
+tests/test_auto_api_scenarios.py::test_API04_phien_khong_ton_tai[GET-/api/sessions/{x}/favorites-None] PASSED [ 32%]
+tests/test_auto_api_scenarios.py::test_API04_phien_khong_ton_tai[POST-/api/sessions/{x}/favorites-body3] PASSED [ 35%]
+tests/test_auto_api_scenarios.py::test_API04_phien_khong_ton_tai[POST-/api/chat-body4] PASSED [ 38%]
+tests/test_auto_api_scenarios.py::test_API05_lich_su_hoi_thoai_va_xoa SKIPPED [ 41%]
+tests/test_auto_api_scenarios.py::test_API06_chat_khi_chua_co_tai_lieu SKIPPED [ 45%]
+tests/test_auto_api_scenarios.py::test_API07_chat_co_dan_nguon SKIPPED   [ 48%]
+tests/test_auto_api_scenarios.py::test_API08_cau_hoi_ngoai_tai_lieu_khong_dan_nguon SKIPPED [ 51%]
+tests/test_auto_api_scenarios.py::test_API09_bva_cau_hoi_va_history_limit[   -5-422] PASSED [ 54%]
+tests/test_auto_api_scenarios.py::test_API09_bva_cau_hoi_va_history_limit[a-5-None] PASSED [ 58%]
+tests/test_auto_api_scenarios.py::test_API09_bva_cau_hoi_va_history_limit[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-5-None] PASSED [ 61%]
+tests/test_auto_api_scenarios.py::test_API09_bva_cau_hoi_va_history_limit[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-5-422] PASSED [ 64%]
+tests/test_auto_api_scenarios.py::test_API09_bva_cau_hoi_va_history_limit[ok--1-422] PASSED [ 67%]
+tests/test_auto_api_scenarios.py::test_API09_bva_cau_hoi_va_history_limit[ok-0-None] PASSED [ 70%]
+tests/test_auto_api_scenarios.py::test_API09_bva_cau_hoi_va_history_limit[ok-10-None] PASSED [ 74%]
+tests/test_auto_api_scenarios.py::test_API09_bva_cau_hoi_va_history_limit[ok-11-422] PASSED [ 77%]
+tests/test_auto_api_scenarios.py::test_API09_bva_cau_hoi_va_history_limit[ok-True-422] PASSED [ 80%]
+tests/test_auto_api_scenarios.py::test_API10_them_xoa_nganh_quan_tam PASSED [ 83%]
+tests/test_auto_api_scenarios.py::test_API11_nganh_quan_tam_tach_biet_theo_phien PASSED [ 87%]
+tests/test_auto_api_scenarios.py::test_API12_gioi_han_5_nganh_khi_luu_dong_thoi XFAIL [ 90%]
+tests/test_auto_api_scenarios.py::test_API13_vong_doi_tai_lieu_thay_the_phien_ban SKIPPED [ 93%]
+tests/test_auto_api_scenarios.py::test_API14_api_quan_tri_tu_choi_token_sai[thieu-token] PASSED [ 96%]
+tests/test_auto_api_scenarios.py::test_API14_api_quan_tri_tu_choi_token_sai[sai-token] PASSED [100%]
+
+--- generated xml file: /home/claude/nhom1_ktpm/reports/junit_live_local.xml ---
+=========================== short test summary info ============================
+SKIPPED [3] tests/test_auto_api_scenarios.py:82: BLOCKED: server chưa có tài liệu Đang dùng / LLM lỗi (NO_ACTIVE_DOCUMENT)
+SKIPPED [1] tests/test_auto_api_scenarios.py:161: Cần DB rỗng (chỉ chạy in-process)
+SKIPPED [1] tests/test_auto_api_scenarios.py:265: Live: cần QA_ADMIN_TOKEN và QA_ALLOW_ADMIN_WRITE=1
+XFAIL tests/test_auto_api_scenarios.py::test_API12_gioi_han_5_nganh_khi_luu_dong_thoi - BUG-01: lưu đồng thời vượt giới hạn 5 ngành (check-then-act trong add_favorite). Giữ ca để kiểm thử hồi quy khi lỗi được sửa.
+=========== 25 passed, 5 skipped, 79 deselected, 1 xfailed in 0.91s ============
