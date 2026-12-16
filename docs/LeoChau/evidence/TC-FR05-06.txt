@@ -1,0 +1,50 @@
+Test case : TC-FR05-06
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : Chat trước: HTTP 503 NO_ACTIVE_DOCUMENT; activate → HTTP 200, status=active; DB=active; chat sau → HTTP 200, document_version_id=DV-7B5A033240F9
+======================================================================
+>>> POST /api/sessions
+<<< HTTP 201
+{
+  "session_id": "4cfe4e7f-7928-4df7-bb91-ea9e013c83b8"
+}
+
+>>> POST /api/chat
+    body: {"session_id": "4cfe4e7f-7928-4df7-bb91-ea9e013c83b8", "question": "Hoc phi Su pham Toan hoc?", "history_limit": 0}
+<<< HTTP 503
+{
+  "error": {
+    "code": "NO_ACTIVE_DOCUMENT",
+    "message": "Chưa có tài liệu nguồn được kích hoạt.",
+    "field": null
+  }
+}
+
+# Trước khi kích hoạt: chat phải trả 503 NO_ACTIVE_DOCUMENT
+>>> POST /api/admin/documents/DV-7B5A033240F9/activate -H "X-Admin-Token: ***"
+<<< HTTP 200
+{
+  "version_id": "DV-7B5A033240F9",
+  "status": "active"
+}
+
+[DB] SELECT version_id,status,verified_at IS NOT NULL AS has_verified_at FROM document_versions WHERE version_id=? ('DV-7B5A033240F9',)
+     => [{"version_id": "DV-7B5A033240F9", "status": "active", "has_verified_at": 1}]
+
+>>> POST /api/chat
+    body: {"session_id": "4cfe4e7f-7928-4df7-bb91-ea9e013c83b8", "question": "Hoc phi Su pham Toan hoc?", "history_limit": 0}
+<<< HTTP 200
+{
+  "session_id": "4cfe4e7f-7928-4df7-bb91-ea9e013c83b8",
+  "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Muc 1. Hoc phi nam 2026 cua nganh Su pham Toan hoc la 0 dong do duoc mien hoc phi.",
+  "citations": [
+    {
+      "source_id": "SRC-QA-LEOCHAU",
+      "document_version_id": "DV-7B5A033240F9",
+      "section": "Đoạn 1"
+    }
+  ],
+  "document_version_id": "DV-7B5A033240F9",
+  "mode": "mock"
+}

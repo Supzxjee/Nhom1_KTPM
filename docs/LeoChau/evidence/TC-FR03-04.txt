@@ -1,0 +1,43 @@
+Test case : TC-FR03-04
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : HTTP 409, error.code=DUPLICATE_FAVORITE, field=major_code; số ngành = 1
+======================================================================
+>>> POST /api/sessions
+<<< HTTP 201
+{
+  "session_id": "5bb6e97f-c3aa-4f65-b787-5d8321317625"
+}
+
+>>> POST /api/sessions/5bb6e97f-c3aa-4f65-b787-5d8321317625/favorites
+    body: {"major_code": "7140209"}
+<<< HTTP 200
+{
+  "added": "7140209",
+  "count": 1
+}
+
+# --- Tiền điều kiện xong: đã lưu 1 ngành. Bắt đầu bước kiểm thử ---
+>>> POST /api/sessions/5bb6e97f-c3aa-4f65-b787-5d8321317625/favorites
+    body: {"major_code": "7140209"}
+<<< HTTP 409
+{
+  "error": {
+    "code": "DUPLICATE_FAVORITE",
+    "message": "Ngành đã được lưu.",
+    "field": "major_code"
+  }
+}
+
+>>> GET /api/sessions/5bb6e97f-c3aa-4f65-b787-5d8321317625/favorites
+<<< HTTP 200
+{
+  "session_id": "5bb6e97f-c3aa-4f65-b787-5d8321317625",
+  "items": [
+    {
+      "major_code": "7140209",
+      "major_name": "Sư phạm Toán học"
+    }
+  ]
+}
