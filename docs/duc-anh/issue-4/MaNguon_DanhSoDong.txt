@@ -1,0 +1,36 @@
+01  """A deliberately isolated function for white-box CFG, V(G), and branch testing."""
+02  import re
+03  
+04  
+05  def validate_query(question=None, major_code=None, admission_year=2026, history_limit=5):
+06      """Return list of structured error dicts; empty list means valid.
+07  
+08      Optional question and major_code support separate chat / lookup operations.
+09      At least one of these fields must be provided. Boolean is NOT an integer input.
+10      """
+11      errors = []
+12      if question is None and major_code is None:
+13          errors.append({'field': 'question', 'code': 'MISSING_INPUT', 'message': 'Cần câu hỏi hoặc mã ngành.'})
+14  
+15      if question is not None:
+16          if not isinstance(question, str):
+17              errors.append({'field': 'question', 'code': 'INVALID_TYPE', 'message': 'Câu hỏi phải là chuỗi.'})
+18          else:
+19              n = len(question.strip())
+20              if n < 1 or n > 500:
+21                  errors.append({'field': 'question', 'code': 'INVALID_QUESTION', 'message': 'Câu hỏi phải dài 1–500 ký tự sau trim.'})
+22  
+23      if major_code is not None:
+24          if not isinstance(major_code, str):
+25              errors.append({'field': 'major_code', 'code': 'INVALID_TYPE', 'message': 'Mã ngành phải là chuỗi.'})
+26          elif not re.fullmatch(r'[0-9]{7}', major_code):
+27              errors.append({'field': 'major_code', 'code': 'INVALID_MAJOR_CODE', 'message': 'Mã tra cứu phải là 7 chữ số ASCII.'})
+28  
+29      if isinstance(admission_year, bool) or not isinstance(admission_year, int) or admission_year != 2026:
+30          errors.append({'field': 'admission_year', 'code': 'INVALID_YEAR', 'message': 'Phiên bản này chỉ hỗ trợ năm 2026 (số nguyên).'})
+31  
+32      if isinstance(history_limit, bool) or not isinstance(history_limit, int):
+33          errors.append({'field': 'history_limit', 'code': 'INVALID_TYPE', 'message': 'history_limit phải là số nguyên.'})
+34      elif not 0 <= history_limit <= 10:
+35          errors.append({'field': 'history_limit', 'code': 'INVALID_HISTORY_LIMIT', 'message': 'history_limit phải từ 0 đến 10.'})
+36      return errors

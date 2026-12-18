@@ -33,7 +33,7 @@ Tất cả hyperlink cũ trong Excel được giữ. Một số minh chứng m�
 
 ## Phần nhóm cần bàn giao tiếp
 
-Đã bổ sung hồ sơ 13 TC-SESSION tại [issue #17](issue-17/README.md). Còn thiếu 66 lượt GQ-12…33 của Châu/Thảo. Chưa có đủ nhật ký hai phiên thăm dò, hồ sơ hộp trắng, retest trước/sau sửa và 5 Whys. Hai lỗi #28/#29 vẫn mở theo lần kiểm tra GitHub.
+Đã bổ sung hồ sơ 13 TC-SESSION tại [issue #17](issue-17/README.md). Còn thiếu 66 lượt GQ-12…33 của Châu/Thảo. Đã bổ sung [hồ sơ hộp trắng issue #4](issue-4/README.md). Chưa có đủ nhật ký hai phiên thăm dò, retest trước/sau sửa và 5 Whys. Hai lỗi #28/#29 vẫn mở theo lần kiểm tra GitHub.
 
 Bộ này hoàn tất phần rà soát và tổng hợp hiện có của Đức Anh. Việc nhận bàn giao và tổng hợp toàn nhóm tiếp tục theo các mã còn thiếu. Không điền Actual thay người thực hiện.
 
@@ -59,4 +59,10 @@ Các tệp `XEM_TRUOC_GITHUB.md`, `DuThaoIssue/`, `manifest_github.json` và `SH
 Đức Anh đã nhận làm bổ sung phần phiên, lịch sử và đăng nhập. [Hồ sơ #17](issue-17/README.md) có 13 ca TC-SESSION-001…013 đạt ở đợt API cục bộ, kèm 8 kiểm tra UI xác nhận xóa đạt cho cùng ca 008. Có [Excel riêng](issue-17/HoSo_SESSION_17.xlsx), log request/response, ảnh UI và snapshot dữ liệu. Codex thực thi hỗ trợ Đức Anh, dùng DB QA tạm và mô hình mock. Không cộng phần UI thành ca thứ 14 hay ghi thành 13 lượt sinh viên tự chạy tay.
 
 Các số liệu 68 ca và Excel bàn giao phía trên giữ bản chụp trước bổ sung #17. Hồ sơ bổ sung được lưu riêng để đối chiếu.
+
+
+
+## Bổ sung hồ sơ issue #4
+
+[Hồ sơ hộp trắng và unit test](issue-4/README.md) được Đức Anh nhận làm bổ sung phần Thảo, Codex hỗ trợ phân tích và thực thi. Có 103 test Pass gồm 40 test cũ và 63 test bổ sung. Hàm validate_query đạt 21/21 câu lệnh và 20/20 nhánh. CFG chính có V(G)=11 bằng hai cách, 11 đường thực thi độc lập. Bảng MC/DC có 10 điều kiện có cặp đạt và một điều kiện bất khả thi đã giải thích. Có CFG mở rộng short-circuit riêng và các báo cáo coverage gốc. Mã ứng dụng giữ nguyên.
 

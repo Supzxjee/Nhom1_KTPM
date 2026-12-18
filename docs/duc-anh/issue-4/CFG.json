@@ -1,0 +1,604 @@
+{
+  "model": "source-level, one decision per full if/elif expression; no exception edges",
+  "nodes": {
+    "N01": [
+      "entry",
+      "Bắt đầu"
+    ],
+    "N02": [
+      "action",
+      "errors = []"
+    ],
+    "N03": [
+      "D1",
+      "question is None AND major_code is None"
+    ],
+    "N04": [
+      "action",
+      "Thêm MISSING_INPUT"
+    ],
+    "N05": [
+      "D2",
+      "question is not None"
+    ],
+    "N06": [
+      "D3",
+      "question không phải str"
+    ],
+    "N07": [
+      "action",
+      "Thêm question INVALID_TYPE"
+    ],
+    "N08": [
+      "action",
+      "n = len(question.strip())"
+    ],
+    "N09": [
+      "D4",
+      "n < 1 OR n > 500"
+    ],
+    "N10": [
+      "action",
+      "Thêm INVALID_QUESTION"
+    ],
+    "N11": [
+      "D5",
+      "major_code is not None"
+    ],
+    "N12": [
+      "D6",
+      "major_code không phải str"
+    ],
+    "N13": [
+      "action",
+      "Thêm major_code INVALID_TYPE"
+    ],
+    "N14": [
+      "D7",
+      "Không khớp [0-9]{7}"
+    ],
+    "N15": [
+      "action",
+      "Thêm INVALID_MAJOR_CODE"
+    ],
+    "N16": [
+      "D8",
+      "year bool OR không int OR khác 2026"
+    ],
+    "N17": [
+      "action",
+      "Thêm INVALID_YEAR"
+    ],
+    "N18": [
+      "D9",
+      "limit bool OR không int"
+    ],
+    "N19": [
+      "action",
+      "Thêm history_limit INVALID_TYPE"
+    ],
+    "N20": [
+      "D10",
+      "NOT (0 <= limit <= 10)"
+    ],
+    "N21": [
+      "action",
+      "Thêm INVALID_HISTORY_LIMIT"
+    ],
+    "N22": [
+      "exit",
+      "return errors"
+    ]
+  },
+  "edges": [
+    [
+      "N01",
+      "N02",
+      ""
+    ],
+    [
+      "N02",
+      "N03",
+      ""
+    ],
+    [
+      "N03",
+      "N04",
+      "T"
+    ],
+    [
+      "N03",
+      "N05",
+      "F"
+    ],
+    [
+      "N04",
+      "N05",
+      ""
+    ],
+    [
+      "N05",
+      "N06",
+      "T"
+    ],
+    [
+      "N05",
+      "N11",
+      "F"
+    ],
+    [
+      "N06",
+      "N07",
+      "T"
+    ],
+    [
+      "N06",
+      "N08",
+      "F"
+    ],
+    [
+      "N07",
+      "N11",
+      ""
+    ],
+    [
+      "N08",
+      "N09",
+      ""
+    ],
+    [
+      "N09",
+      "N10",
+      "T"
+    ],
+    [
+      "N09",
+      "N11",
+      "F"
+    ],
+    [
+      "N10",
+      "N11",
+      ""
+    ],
+    [
+      "N11",
+      "N12",
+      "T"
+    ],
+    [
+      "N11",
+      "N16",
+      "F"
+    ],
+    [
+      "N12",
+      "N13",
+      "T"
+    ],
+    [
+      "N12",
+      "N14",
+      "F"
+    ],
+    [
+      "N13",
+      "N16",
+      ""
+    ],
+    [
+      "N14",
+      "N15",
+      "T"
+    ],
+    [
+      "N14",
+      "N16",
+      "F"
+    ],
+    [
+      "N15",
+      "N16",
+      ""
+    ],
+    [
+      "N16",
+      "N17",
+      "T"
+    ],
+    [
+      "N16",
+      "N18",
+      "F"
+    ],
+    [
+      "N17",
+      "N18",
+      ""
+    ],
+    [
+      "N18",
+      "N19",
+      "T"
+    ],
+    [
+      "N18",
+      "N20",
+      "F"
+    ],
+    [
+      "N19",
+      "N22",
+      ""
+    ],
+    [
+      "N20",
+      "N21",
+      "T"
+    ],
+    [
+      "N20",
+      "N22",
+      "F"
+    ],
+    [
+      "N21",
+      "N22",
+      ""
+    ]
+  ],
+  "N": 22,
+  "E": 31,
+  "P": 1,
+  "V_edges": 11,
+  "decisions": 10,
+  "V_decisions": 11,
+  "basis_rank": 11,
+  "basis": [
+    {
+      "path_id": "P01",
+      "case_id": "WB-001",
+      "input": {
+        "question": "hi"
+      },
+      "expected_errors": [],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N11",
+        "N16",
+        "N18",
+        "N20",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P02",
+      "case_id": "WB-002",
+      "input": {
+        "major_code": "7140209"
+      },
+      "expected_errors": [],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N11",
+        "N12",
+        "N14",
+        "N16",
+        "N18",
+        "N20",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P03",
+      "case_id": "WB-003",
+      "input": {},
+      "expected_errors": [
+        [
+          "question",
+          "MISSING_INPUT"
+        ]
+      ],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N11",
+        "N16",
+        "N18",
+        "N20",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P04",
+      "case_id": "WB-004",
+      "input": {
+        "question": ""
+      },
+      "expected_errors": [
+        [
+          "question",
+          "INVALID_QUESTION"
+        ]
+      ],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N10",
+        "N11",
+        "N16",
+        "N18",
+        "N20",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P05",
+      "case_id": "WB-007",
+      "input": {
+        "question": 0
+      },
+      "expected_errors": [
+        [
+          "question",
+          "INVALID_TYPE"
+        ]
+      ],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N07",
+        "N11",
+        "N16",
+        "N18",
+        "N20",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P06",
+      "case_id": "WB-024",
+      "input": {
+        "question": "hi",
+        "major_code": "7140209"
+      },
+      "expected_errors": [],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N11",
+        "N12",
+        "N14",
+        "N16",
+        "N18",
+        "N20",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P07",
+      "case_id": "WB-025",
+      "input": {
+        "question": "hi",
+        "major_code": "714020"
+      },
+      "expected_errors": [
+        [
+          "major_code",
+          "INVALID_MAJOR_CODE"
+        ]
+      ],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N11",
+        "N12",
+        "N14",
+        "N15",
+        "N16",
+        "N18",
+        "N20",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P08",
+      "case_id": "WB-034",
+      "input": {
+        "question": "hi",
+        "major_code": 7140209
+      },
+      "expected_errors": [
+        [
+          "major_code",
+          "INVALID_TYPE"
+        ]
+      ],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N11",
+        "N12",
+        "N13",
+        "N16",
+        "N18",
+        "N20",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P09",
+      "case_id": "WB-039",
+      "input": {
+        "question": "hi",
+        "admission_year": 2025
+      },
+      "expected_errors": [
+        [
+          "admission_year",
+          "INVALID_YEAR"
+        ]
+      ],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N11",
+        "N16",
+        "N17",
+        "N18",
+        "N20",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P10",
+      "case_id": "WB-047",
+      "input": {
+        "question": "hi",
+        "history_limit": -1
+      },
+      "expected_errors": [
+        [
+          "history_limit",
+          "INVALID_HISTORY_LIMIT"
+        ]
+      ],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N11",
+        "N16",
+        "N18",
+        "N20",
+        "N21",
+        "N22"
+      ]
+    },
+    {
+      "path_id": "P11",
+      "case_id": "WB-053",
+      "input": {
+        "question": "hi",
+        "history_limit": true
+      },
+      "expected_errors": [
+        [
+          "history_limit",
+          "INVALID_TYPE"
+        ]
+      ],
+      "path": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N11",
+        "N16",
+        "N18",
+        "N19",
+        "N22"
+      ]
+    }
+  ],
+  "source_decisions": [
+    {
+      "id": "D1",
+      "line": 12,
+      "expression": "question is None and major_code is None"
+    },
+    {
+      "id": "D2",
+      "line": 15,
+      "expression": "question is not None"
+    },
+    {
+      "id": "D3",
+      "line": 16,
+      "expression": "not isinstance(question, str)"
+    },
+    {
+      "id": "D4",
+      "line": 20,
+      "expression": "n < 1 or n > 500"
+    },
+    {
+      "id": "D5",
+      "line": 23,
+      "expression": "major_code is not None"
+    },
+    {
+      "id": "D6",
+      "line": 24,
+      "expression": "not isinstance(major_code, str)"
+    },
+    {
+      "id": "D7",
+      "line": 26,
+      "expression": "not re.fullmatch('[0-9]{7}', major_code)"
+    },
+    {
+      "id": "D8",
+      "line": 29,
+      "expression": "isinstance(admission_year, bool) or not isinstance(admission_year, int) or admission_year != 2026"
+    },
+    {
+      "id": "D9",
+      "line": 32,
+      "expression": "isinstance(history_limit, bool) or not isinstance(history_limit, int)"
+    },
+    {
+      "id": "D10",
+      "line": 34,
+      "expression": "not 0 <= history_limit <= 10"
+    }
+  ],
+  "explicit_loops": 0
+}
