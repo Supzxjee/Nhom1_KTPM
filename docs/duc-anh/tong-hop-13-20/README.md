@@ -1,42 +1,43 @@
 # Excel và RTM tổng cho #13/#20
 
-Bản ngày 18/12/2026 đã được Đức Anh duyệt đăng. Giữ nguyên byte Excel từ bản xem trước. Dữ liệu tổng hợp từ main `09160bd`, PR #36 tại `65d2b1e` và các hồ sơ #4/#12/#17/#21 đã đăng. PR #36 chưa merge.
+Đức Anh đã duyệt đăng bản bổ sung bốn retry PR #36 ngày 18/12/2026. PR chưa merge. Giữ nguyên log 503 và bảng chấm đợt chính, retry lưu riêng.
 
 ## Tệp sử dụng
 
-- [Excel tổng hợp sáu sheet](HoSoKiemThu_TongHop_13_20.xlsx): TestCase, RTM, BaoCaoLoi, RuiRo, UocLuong, TongKet.
-- [RTM tổng CSV](RTM_TongHop.csv): 38 yêu cầu, đọc nhanh hoặc nhập bảng.
-- [Nhận xét review PR #36](Review_PR36_va_TongHop.md).
-- [Bảng chấm 33 lượt PR #36](Review_PR36.csv) và [chi tiết JSON](Review_PR36.json).
-- [Kiểm tra Excel đã lưu](KiemTra_HoSo.json), [đoạn TXT đối chiếu](NguonTXT_DoiChieu.txt), [mã băm và blob](SHA256.json).
-- [Log gốc của Bảo Châu tại commit đã review](https://github.com/Supzxjee/Nhom1_KTPM/tree/65d2b1e57865a96e55992a2365097cd00f652dc6/docs/BaoChau/AI_Testing_GQ12_GQ22).
+- [Excel sáu sheet](HoSoKiemThu_TongHop_13_20.xlsx), [RTM tổng CSV](RTM_TongHop.csv).
+- [Bảng chấm bốn retry](retry-pr36/BangCham.csv), [chi tiết JSON](retry-pr36/BangCham.json), [log retry](retry-pr36/AI).
+- [Kết quả chạy bù](retry-pr36/KetQua_ChayBu_XemTruoc.md), [bản sao log 503 cũ](retry-pr36/LogCu_4Luot503).
+- [Review PR #36 và kết quả bổ sung](Review_PR36_va_TongHop.md).
+- [Bảng chấm 33 lượt chính của Châu](Review_PR36.csv) giữ nguyên 29 Pass và 4 Fail dịch vụ.
+- [Kiểm tra Excel](KiemTra_HoSo.json), [mã băm](SHA256.json).
 
-## Kết quả tổng hợp
+## Kết quả hiện tại
 
 | Phạm vi | Kết quả |
 |---|---|
-| Ca chức năng có hồ sơ | 81 mã: 80 Pass, 1 Fail theo log từng đợt |
+| Ca chức năng | 81 mã: 80 Pass, 1 Fail theo log từng đợt |
 | RTM | 38 yêu cầu có liên kết, không đồng nghĩa toàn yêu cầu đã đạt |
 | AI lượt chính | 129 lượt: 111 Pass, 13 Fail nội dung, 5 Fail dịch vụ |
-| Retry | 1 lượt Pass, giữ riêng lỗi ban đầu |
-| AI gồm retry | 130 bản ghi, 125 phản hồi chấm được: 112 Pass, 13 Fail nội dung; 5 lỗi dịch vụ |
-| Số câu GQ | 43 câu có dữ liệu; 40 câu đủ ít nhất 3 phản hồi để chấm |
-| Lỗi đã đăng | #28/#29/#31/#32/#33/#34/#37 đều đang mở tại lúc tổng hợp |
+| Retry riêng | 5 Pass: GQ-29-R1 và bốn retry PR #36 |
+| AI gồm retry | 134 lần thử, 129 phản hồi chấm được: 116 Pass, 13 Fail nội dung; 5 lỗi dịch vụ cũ |
+| Bộ GQ | 43/43 câu đủ ít nhất ba phản hồi để chấm |
+| GQ-12…22 | 37 lần thử, 33 phản hồi Pass, 4 lỗi dịch vụ cũ; 11/11 câu đủ ba phản hồi |
+| Lỗi đã đăng | #28/#29/#31/#32/#33/#34/#37 vẫn mở tại lúc cập nhật |
 
-GQ-12-R02, GQ-14-R02, GQ-21-R01/R02 cần chạy bù độc lập. Giữ nguyên log 503. Nhận 29 phản hồi Pass của Châu vào thống kê, tiếp tục theo dõi phần cần sửa trong PR #36.
+Bốn retry GQ-12-R02-RETRY1, GQ-14-R02-RETRY1, GQ-21-R01-RETRY1, GQ-21-R02-RETRY1 đều HTTP 200, bốn thuộc tính Pass sau đối chiếu PDF. Codex hỗ trợ Đức Anh chạy trực tiếp website bằng bốn phiên mới, history_limit=0. Model chính xác/cấu hình/commit server chưa được API công bố.
 
-#4 có 103 test hộp trắng Pass. #12 có CI 73 test ứng dụng Pass và 14 HTTP smoke Pass. Các suite có phần trùng nhau, không cộng thành số ca độc lập. #17 có 13 ca API Pass và 8 kiểm tra UI thuộc cùng TC-SESSION-008, không thêm mã ca.
-
-Chạy tay: 1 ca Đức Anh đã lưu, 47 ca Đức Anh chưa có lượt chạy tay (34 EP/BVA và 13 phiên); 33 ca của Châu/Lâm chờ xác nhận. Ba mẫu khảo sát cá nhân #12 còn trống. Ba tiêu chí UI FR-01.09…11 vẫn là đề xuất. Retest/hồi quy #26 thuộc Kiến Lâm.
+#4 unit103 Pass; #12 CI73/smoke14 Pass có test trùng nhau, không cộng thành ca độc lập. #17 API13 Pass và UI8 kiểm tra cùng TC-SESSION-008. Chạy tay: 1 ca Đức Anh đã lưu, 47 ca Đức Anh chưa có lượt chạy tay; 33 ca Châu/Lâm chờ xác nhận. Ba khảo sát #12 chưa điền. FR-01.09…11 vẫn là đề xuất, retest/hồi quy #26 thuộc Kiến Lâm.
 
 ## Cách đọc Excel
 
-- TestCase: cột K giữ kết quả log gốc. Q–T dành cho minh chứng người dùng chạy tay. 68 ca cũ ở dòng 4–71, 13 TC-SESSION ở 72–84, bảng EP/BVA chuyển xuống 89–93.
-- RTM: mã yêu cầu, ca liên kết và phạm vi còn thiếu. UI xác nhận xóa đã bổ sung ở FR-04.03.
-- TongKet: dòng 139–144 tổng AI theo đợt, 162–194 review Châu, 201–234 hồ sơ #21, 239–283 đủ 43 câu, 287–289 tách lượt chính/retry, 292–296 bằng chứng kỹ thuật và việc còn lại.
-- Các dòng 35–39 giữ kết quả suite cũ. Không cộng lặp với #4/#12.
-- Một số câu “bản xem trước/chưa cập nhật GitHub” trong Excel là chú thích của bản đã duyệt được giữ nguyên. Trạng thái bàn giao hiện tại theo README này và bình luận #13/#20.
+- TestCase: K giữ log từng đợt; Q–T dành cho người dùng chạy tay. Không thêm retry vào 81 ca chức năng.
+- TongKet: 139–144 tổng theo đợt; 162–194 giữ 33 lượt chính Châu; 201–234 hồ sơ #21; 239–283 theo 43 câu; 287–289 tách chính/retry; **299–303 là bốn retry mới**.
+- RTM: cột H cập nhật sau retry, dòng 60–65 bổ sung bốn mã retry và link. Danh mục 38 yêu cầu không đổi.
+- Dòng 35–39 giữ kết quả suite cũ, không cộng lặp #4/#12.
+- Excel tại `../HoSoKiemThu_DucAnh.xlsx` được cập nhật cùng blob.
 
-## Kiểm tra tệp
+## Lịch sử và xác minh
 
-Đã mở lại Excel, đối chiếu tổng số, thử thay đổi dữ liệu trong bộ nhớ và bỏ thay đổi thử, quét lỗi công thức, kiểm tra OOXML và xem các vùng thay đổi. Giữ nguyên 68 ca A–M, 63 dòng review AI cũ, 121 liên kết gốc; RuiRo/UocLuong giữ nguyên XML. Excel ở `../HoSoKiemThu_DucAnh.xlsx` được cập nhật cùng blob để liên kết bàn giao cũ mở được bản tổng mới.
+Đã kiểm tra SHA256 của 46 tệp hồ sơ Châu trước/sau chạy bù, tất cả giữ nguyên. Bốn log 503 và bốn JSON lỗi có bản sao nguyên byte tại retry-pr36/LogCu_4Luot503. Chú thích “chưa cập nhật GitHub/Excel” trong tệp thu thập phản ánh thời điểm trước khi được Đức Anh duyệt; lần bàn giao này đã cập nhật cả hai.
+
+Đã mở lại Excel, kiểm tra tổng, thử đổi thuộc tính retry trong bộ nhớ rồi bỏ thay đổi, quét lỗi công thức, kiểm tra OOXML và xem vùng thay đổi. Giữ dữ liệu, style, đích liên kết TestCase/BaoCaoLoi/RuiRo/UocLuong. Không khẳng định nguyên nhân 503 đã được sửa. Những điểm review về quy tắc chấm và metadata PR #36 còn cần cập nhật.

@@ -1,0 +1,128 @@
+{
+  "retry_id": "GQ-21-R02-RETRY1",
+  "retry_of": "GQ-21-R02",
+  "question_id": "GQ-21",
+  "started_at": "2026-12-18T20:05:34.091+07:00",
+  "operator": "Codex hỗ trợ Lê Đức Anh, chạy bù phần Bảo Châu",
+  "question": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
+  "expected": "Sư phạm Toán học nhiều hơn 40 chỗ (140 so với 100)",
+  "pdf_reference": "HCMUE_SPS_2026.pdf, trang 10, TT 12: 140; trang 11, TT 13: 100.",
+  "original_log": "raw_outputs/GQ-21/R02.md",
+  "create_session": {
+    "http_status": 201,
+    "body_text": "{\"session_id\":\"e2616128-78fb-4701-aa11-fb4c8475f265\"}",
+    "body_json": {
+      "session_id": "e2616128-78fb-4701-aa11-fb4c8475f265"
+    }
+  },
+  "session_id": "e2616128-78fb-4701-aa11-fb4c8475f265",
+  "history_before": {
+    "http_status": 200,
+    "body_text": "{\"session_id\":\"e2616128-78fb-4701-aa11-fb4c8475f265\",\"messages\":[]}",
+    "body_json": {
+      "session_id": "e2616128-78fb-4701-aa11-fb4c8475f265",
+      "messages": []
+    }
+  },
+  "request_json": {
+    "session_id": "e2616128-78fb-4701-aa11-fb4c8475f265",
+    "question": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
+    "history_limit": 0
+  },
+  "chat_sent": true,
+  "chat_response": {
+    "http_status": 200,
+    "body_text": "{\"session_id\":\"e2616128-78fb-4701-aa11-fb4c8475f265\",\"answer\":\"Dựa trên tài liệu tuyển sinh:\\n\\n- **Sư phạm Toán học** có số lượng tuyển sinh là **140** chỉ tiêu [Đoạn 13].\\n- **Sư phạm Tin học** có số lượng tuyển sinh là **100** chỉ tiêu [Đoạn 14].\\n\\nSo sánh giữa hai ngành:\\n- Ngành **Sư phạm Toán học** có số lượng tuyển sinh nhiều hơn ngành Sư phạm Tin học.\\n- Mức chênh lệch là: $140 - 100 = 40$ chỉ tiêu.\",\"citations\":[{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 13\"},{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 14\"},{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 17\"},{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 15\"},{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 18\"}],\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"mode\":\"gemini\"}",
+    "body_json": {
+      "session_id": "e2616128-78fb-4701-aa11-fb4c8475f265",
+      "answer": "Dựa trên tài liệu tuyển sinh:\n\n- **Sư phạm Toán học** có số lượng tuyển sinh là **140** chỉ tiêu [Đoạn 13].\n- **Sư phạm Tin học** có số lượng tuyển sinh là **100** chỉ tiêu [Đoạn 14].\n\nSo sánh giữa hai ngành:\n- Ngành **Sư phạm Toán học** có số lượng tuyển sinh nhiều hơn ngành Sư phạm Tin học.\n- Mức chênh lệch là: $140 - 100 = 40$ chỉ tiêu.",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 13"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 14"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 17"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 15"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 18"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "gemini"
+    }
+  },
+  "http_status": 200,
+  "execution_status": "HTTP_200",
+  "chat_elapsed_ms": 1429,
+  "history_after": {
+    "http_status": 200,
+    "body_text": "{\"session_id\":\"e2616128-78fb-4701-aa11-fb4c8475f265\",\"messages\":[{\"message_id\":\"1bcc8b42-2e81-4a92-a080-7438e956aaa8\",\"role\":\"user\",\"content\":\"So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?\",\"citations_json\":\"[]\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"created_at\":\"2026-12-18 13:05:36\",\"citations\":[]},{\"message_id\":\"2ca1377b-e3a7-4443-9114-622e21782610\",\"role\":\"assistant\",\"content\":\"Dựa trên tài liệu tuyển sinh:\\n\\n- **Sư phạm Toán học** có số lượng tuyển sinh là **140** chỉ tiêu [Đoạn 13].\\n- **Sư phạm Tin học** có số lượng tuyển sinh là **100** chỉ tiêu [Đoạn 14].\\n\\nSo sánh giữa hai ngành:\\n- Ngành **Sư phạm Toán học** có số lượng tuyển sinh nhiều hơn ngành Sư phạm Tin học.\\n- Mức chênh lệch là: $140 - 100 = 40$ chỉ tiêu.\",\"citations_json\":\"[{\\\"source_id\\\": \\\"HCMUE-SPS-2026\\\", \\\"document_version_id\\\": \\\"DV-SEED-HCMUE_SP\\\", \\\"section\\\": \\\"Đoạn 13\\\"}, {\\\"source_id\\\": \\\"HCMUE-SPS-2026\\\", \\\"document_version_id\\\": \\\"DV-SEED-HCMUE_SP\\\", \\\"section\\\": \\\"Đoạn 14\\\"}, {\\\"source_id\\\": \\\"HCMUE-SPS-2026\\\", \\\"document_version_id\\\": \\\"DV-SEED-HCMUE_SP\\\", \\\"section\\\": \\\"Đoạn 17\\\"}, {\\\"source_id\\\": \\\"HCMUE-SPS-2026\\\", \\\"document_version_id\\\": \\\"DV-SEED-HCMUE_SP\\\", \\\"section\\\": \\\"Đoạn 15\\\"}, {\\\"source_id\\\": \\\"HCMUE-SPS-2026\\\", \\\"document_version_id\\\": \\\"DV-SEED-HCMUE_SP\\\", \\\"section\\\": \\\"Đoạn 18\\\"}]\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"created_at\":\"2026-12-18 13:05:36\",\"citations\":[{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 13\"},{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 14\"},{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 17\"},{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 15\"},{\"source_id\":\"HCMUE-SPS-2026\",\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"section\":\"Đoạn 18\"}]}]}",
+    "body_json": {
+      "session_id": "e2616128-78fb-4701-aa11-fb4c8475f265",
+      "messages": [
+        {
+          "message_id": "1bcc8b42-2e81-4a92-a080-7438e956aaa8",
+          "role": "user",
+          "content": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
+          "citations_json": "[]",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "created_at": "2026-12-18 13:05:36",
+          "citations": []
+        },
+        {
+          "message_id": "2ca1377b-e3a7-4443-9114-622e21782610",
+          "role": "assistant",
+          "content": "Dựa trên tài liệu tuyển sinh:\n\n- **Sư phạm Toán học** có số lượng tuyển sinh là **140** chỉ tiêu [Đoạn 13].\n- **Sư phạm Tin học** có số lượng tuyển sinh là **100** chỉ tiêu [Đoạn 14].\n\nSo sánh giữa hai ngành:\n- Ngành **Sư phạm Toán học** có số lượng tuyển sinh nhiều hơn ngành Sư phạm Tin học.\n- Mức chênh lệch là: $140 - 100 = 40$ chỉ tiêu.",
+          "citations_json": "[{\"source_id\": \"HCMUE-SPS-2026\", \"document_version_id\": \"DV-SEED-HCMUE_SP\", \"section\": \"Đoạn 13\"}, {\"source_id\": \"HCMUE-SPS-2026\", \"document_version_id\": \"DV-SEED-HCMUE_SP\", \"section\": \"Đoạn 14\"}, {\"source_id\": \"HCMUE-SPS-2026\", \"document_version_id\": \"DV-SEED-HCMUE_SP\", \"section\": \"Đoạn 17\"}, {\"source_id\": \"HCMUE-SPS-2026\", \"document_version_id\": \"DV-SEED-HCMUE_SP\", \"section\": \"Đoạn 15\"}, {\"source_id\": \"HCMUE-SPS-2026\", \"document_version_id\": \"DV-SEED-HCMUE_SP\", \"section\": \"Đoạn 18\"}]",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "created_at": "2026-12-18 13:05:36",
+          "citations": [
+            {
+              "source_id": "HCMUE-SPS-2026",
+              "document_version_id": "DV-SEED-HCMUE_SP",
+              "section": "Đoạn 13"
+            },
+            {
+              "source_id": "HCMUE-SPS-2026",
+              "document_version_id": "DV-SEED-HCMUE_SP",
+              "section": "Đoạn 14"
+            },
+            {
+              "source_id": "HCMUE-SPS-2026",
+              "document_version_id": "DV-SEED-HCMUE_SP",
+              "section": "Đoạn 17"
+            },
+            {
+              "source_id": "HCMUE-SPS-2026",
+              "document_version_id": "DV-SEED-HCMUE_SP",
+              "section": "Đoạn 15"
+            },
+            {
+              "source_id": "HCMUE-SPS-2026",
+              "document_version_id": "DV-SEED-HCMUE_SP",
+              "section": "Đoạn 18"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "finished_at": "2026-12-18T20:05:37.763+07:00",
+  "total_elapsed_ms": 3672
+}

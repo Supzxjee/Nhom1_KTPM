@@ -1,43 +1,132 @@
 {
+  "base_main": "cfc855beb77713161cb3cafa8234085c4cb793a7",
+  "reviewed_pr_head": "65d2b1e57865a96e55992a2365097cd00f652dc6",
   "files": [
     {
-      "name": "HoSoKiemThu_TongHop_13_20.xlsx",
-      "sha256": "dac778cdd9f2e5bd051a414ed737137551a05cf7ffbc8a269da5fd600708362d",
-      "git_blob": "94fe12129e264046cc87a829c39f743cdbcac1fa",
-      "bytes": 87934
+      "path": "docs/duc-anh/tong-hop-13-20/HoSoKiemThu_TongHop_13_20.xlsx",
+      "git_blob": "f64516c1ac04c9f6e52cb655cefb51aaec7e06dd",
+      "sha256": "26d67aa1b3dd2b4f60102979dac80645cbdad34d4df8723019bcde81dcc16d90"
     },
     {
-      "name": "RTM_TongHop.csv",
-      "sha256": "ef364787963c641ecc0d5207718c727b0f85c61e1fe4964a6f46ac84592daeea",
-      "git_blob": "de895aaebf05d4eb458d977cac84db8fb5bfdee1",
-      "bytes": 16900
+      "path": "docs/duc-anh/tong-hop-13-20/RTM_TongHop.csv",
+      "git_blob": "b4f9f5df03c063376b7ccb7e72c23fcd7569d59c",
+      "sha256": "17842fd80fd633a28e01d1d250759369a0ad87da62f104fa4e50f2479820f45b"
     },
     {
-      "name": "Review_PR36.csv",
-      "sha256": "92297b80a4793397b8f3c2b3eb901e90767e0cd5a6fd7064b65a12d37f1a9add",
-      "git_blob": "b2770882fa16bc60edb96c05be9c34da4720fb62",
-      "bytes": 7997
+      "path": "docs/duc-anh/tong-hop-13-20/KiemTra_HoSo.json",
+      "git_blob": "c36dbf57f282c62c786b70f2f7fc947e333f2147",
+      "sha256": "11fecfbd3c56fdd63aa6eb6528f2d4f5b2be727c9e0bc58f6b2f1d160a4b61b0"
     },
     {
-      "name": "Review_PR36.json",
-      "sha256": "ba6e9ef8ff27d785c803b5238e7fce7487a4e87cb1373c9f60d147cf866f6552",
-      "git_blob": "6e0ca07ca108cd5f0f816db5cb43bd54aa2108ce",
-      "bytes": 63132
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/AI/GQ-12-R02-RETRY1.json",
+      "git_blob": "d5469d7707c5e655f75b4a01abbbb2ff8a6f218c",
+      "sha256": "af64306af5da04c52e021c3cf61a8fb5c6274464e352899e539fbd3a97fc7cc7"
     },
     {
-      "name": "KiemTra_HoSo.json",
-      "sha256": "97a2cf1f2664d0cf9ddbd4e30311fe43de571883bb5356790a3b4faade576982",
-      "git_blob": "334ddcdcc901e613d0fd3e6977c1aa229aaa539b",
-      "bytes": 857
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/AI/GQ-14-R02-RETRY1.json",
+      "git_blob": "a44ced8a327088e44d4b8e6fcd9b2c353e4885a9",
+      "sha256": "ce81c712b3e6db8cea8628a6be530df8e3d6134551399ce02f5204176bcac522"
     },
     {
-      "name": "NguonTXT_DoiChieu.txt",
-      "sha256": "a3270ca1410c4d37e9eaa3d25b0d90526fbedfea3c27f1ec9b51dbd9689ed9bd",
-      "git_blob": "700674bcd5aca5594d004af50a5c8c51d949c485",
-      "bytes": 13041
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/AI/GQ-21-R01-RETRY1.json",
+      "git_blob": "776b7ec0e9b0986a3f6d312d96457510982f5802",
+      "sha256": "1a51131bace5e2c7a1fb522a8a0f2e23614c8c4560bf8f019b53614f818ac801"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/AI/GQ-21-R02-RETRY1.json",
+      "git_blob": "f3bd4df48271c327490123340eb6e02e1c365426",
+      "sha256": "ded9bea7a502c7f32b1f84729f33068455194dc8c0b70be54291b62b0bd9f8bd"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/BangCham.csv",
+      "git_blob": "79ba4dad25d37c0d7c57e3d2e303d24edd478d87",
+      "sha256": "4c297ddb24e2d297c506dfe5aeeebae4d2579252fbde061c17416987fe32f575"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/BangCham.json",
+      "git_blob": "1cf5221318acb778b00058697f53433584036ff5",
+      "sha256": "53819452e1f9a743e66a4bcf6b05dd329372447355dc9519dcea26cbda46c7f4"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/KeHoach_TruocChay.json",
+      "git_blob": "2aee3c74f2ec20e58c641f9a523ac006f5025aca",
+      "sha256": "56e012cb7d648bbec8f83c3c39d7dc2ab3668fefd6e48486d6096e121f52475c"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/KetQua_ChayBu_XemTruoc.md",
+      "git_blob": "40a7db6a6fab09a1b9856be4e23ed660727a0929",
+      "sha256": "9cd077ac383b508e74ad79f3ecc2a6de2e0b2844fea5d2b7b633fc03e7f74a6c"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-12-R02.md",
+      "git_blob": "8d2d041224c2b61d4e377cd52bce7f4a79f6ce60",
+      "sha256": "bda397ff9a335c39e381cdab42b929ee4df9c0a17f739f9c74f8378191fbb108"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-12-R02_error.json",
+      "git_blob": "f5e9fe9d36993c537d5bb788648c13cf1af319b2",
+      "sha256": "aa321263db5e82f41fcd74a0ad5e23ba03a10d0181375384a7713f4247624125"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-14-R02.md",
+      "git_blob": "ff0707c87831148f605214433e66d456c0e6688e",
+      "sha256": "4ec4d911901d918d29665efba01f25e60ba2cd0aefc4dda6ef25fa693e098503"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-14-R02_error.json",
+      "git_blob": "51d5e8c44a9227a2ed5c54810f537691f26fe5ae",
+      "sha256": "e0850a9a9a0d53b941cbac20e36afb15c58dac1de69f8f5c43782620efa0c074"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-21-R01.md",
+      "git_blob": "5db57383c8db1e18153f4f2283069147de1871c6",
+      "sha256": "7b48a9684918177fc4664865d2801d15b661b70973a1c78e621dff6a4ca332c6"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-21-R01_error.json",
+      "git_blob": "becbc38dc5e3938f91a791842d857f034ba85bb5",
+      "sha256": "99bfb6c04d18239907bb68076c8ea71bc4c43f4d802c0b47e698f269d1b4379c"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-21-R02.md",
+      "git_blob": "199e4240f6ee4b4c8cb4c65482b3df8c39967cc6",
+      "sha256": "12f1fe0225b2c43de4ffc8b6191549f4b31797af29320939dcbb2ac27b6ed7f5"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-21-R02_error.json",
+      "git_blob": "8d35886c42233634056d0e366d42470a3172ee7f",
+      "sha256": "879b4ccf96f9c8842f8762ac7047747c5d93a61d3e5795af3836e162c97eddc2"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_SHA256_TruocChay.json",
+      "git_blob": "a2059fb348f3248412953b20fa17429ed93c2466",
+      "sha256": "ee69036bac7352d0904a3d45647220345b8369954e577dd7438239989a5387ac"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/MoiTruong.json",
+      "git_blob": "9465c443c71285132de520c8b3da1dc01a106bc0",
+      "sha256": "e52351a747fd62174d2b891119f99986c83dec6b513c76800455a18740e3981e"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/NhatKy_Chay.json",
+      "git_blob": "61645c5abab9d522a32b82c0d9d988493d618ecb",
+      "sha256": "d83c602a7cc81a93a65bdacedadf2400dd58a25f490dd75cfbb514560d9767cb"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/SHA256.json",
+      "git_blob": "b0e1dd38828e109d83114874a89223929e21f876",
+      "sha256": "c794b3e804d4308ae6fdbc79b34940d2622f9ae8a9947a3d2bb8dd6e5684677b"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/TongKet.json",
+      "git_blob": "046a82e2b884e61086143860bcdfd257ef758f91",
+      "sha256": "6afd9bc0bccf3aceca65e67d7107250580a6e75a149d45b137584ac6a48a13b5"
+    },
+    {
+      "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/XacMinh_LogCu.json",
+      "git_blob": "f726eeeae1bbf08017467312fec70f2f0bbbf7a7",
+      "sha256": "b4974e21b9fd66d6e63066bfdebff14a5143d4dfebe262258b7515112ceb1bd1"
     }
   ],
-  "reviewed_pr_head": "65d2b1e57865a96e55992a2365097cd00f652dc6",
-  "base_main": "09160bd4173d347fc2f7405a0adc15a7bbc849d9",
-  "note": "Excel được giữ nguyên từ bản đã duyệt. Hash không bao gồm chính manifest."
+  "note": "Hash tệp dữ liệu đã cập nhật và log retry. README/review và chính manifest không nằm trong danh sách SHA256 này."
 }

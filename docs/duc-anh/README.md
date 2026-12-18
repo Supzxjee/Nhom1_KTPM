@@ -1,10 +1,10 @@
 # Bàn giao kiểm thử của Đức Anh
 
-## Bản tổng hợp mới cho #13/#20
+## Bản tổng hợp mới cho #13/#20 sau bốn retry PR #36
 
-Đức Anh đã duyệt đăng bản tổng hợp 18/12/2026 sau review PR #36. Mở [Excel tổng hợp](HoSoKiemThu_DucAnh.xlsx), [RTM tổng CSV](tong-hop-13-20/RTM_TongHop.csv) và [hướng dẫn/kết quả chi tiết](tong-hop-13-20/README.md).
+Đã được Đức Anh duyệt đăng. Mở [Excel tổng hợp](HoSoKiemThu_DucAnh.xlsx), [RTM tổng](tong-hop-13-20/RTM_TongHop.csv) và [kết quả/log chi tiết](tong-hop-13-20/README.md).
 
-Đã nhận 81 mã ca chức năng và dữ liệu đủ 43 câu GQ. AI: 129 lượt chính + 1 retry, 112 Pass, 13 Fail nội dung, 5 Fail dịch vụ. GQ-12/14/21 thiếu tổng 4 phản hồi để đủ ba phản hồi mỗi câu. Các ca chạy tay, unit, API/UI và AI được thống kê riêng. PR #36 chưa merge.
+Giữ 81 mã ca chức năng. AI: **129 lượt chính + 5 retry = 134 lần thử**, **116 Pass, 13 Fail nội dung, 5 lỗi dịch vụ cũ**. Đủ **43/43 câu GQ** có ít nhất ba phản hồi để chấm. Bốn retry GQ-12/14/21 đều Pass, phiên mới trên website. Giữ nguyên log 503, chưa kết luận nguyên nhân đã được sửa. PR #36 chưa merge.
 
 ## Hồ sơ đợt trước, giữ làm lịch sử
 

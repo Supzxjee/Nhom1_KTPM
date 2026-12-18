@@ -1,5 +1,16 @@
 # Review PR #36 và cập nhật hồ sơ #13/#20
 
+## Bổ sung sau bốn retry đã được Đức Anh duyệt
+
+GQ-12-R02-RETRY1, GQ-14-R02-RETRY1, GQ-21-R01-RETRY1 và GQ-21-R02-RETRY1 đều HTTP 200, bốn thuộc tính Pass. Bốn phiên mới trên website, history_limit=0. Giữ nguyên bốn log 503.
+
+Phần Châu: 37 lần thử, 33 phản hồi Pass, 4 lỗi dịch vụ cũ. 11/11 câu đủ ba phản hồi. Toàn nhóm: 134 lần thử (129 chính + 5 retry), 116 Pass, 13 Fail nội dung, 5 lỗi dịch vụ giữ lại; 43/43 câu đủ ít nhất ba phản hồi.
+
+[Bảng chấm retry](retry-pr36/BangCham.csv), [log nguyên văn](retry-pr36/AI). Excel/RTM đã bổ sung retry riêng. Mục chạy bù trong review ban đầu đã được đáp ứng. Quy tắc Pass, metadata và cách mô tả xác minh nguồn vẫn cần sửa. Không khẳng định đã sửa nguyên nhân 503.
+
+## Nhận xét ban đầu, giữ làm lịch sử tại commit PR 65d2b1e
+
+
 Hồ sơ ngày 18/12/2026 đã được Lê Đức Anh duyệt đăng. Người phụ trách/reviewer: Lê Đức Anh. Codex đối chiếu hồ sơ. Phạm vi review là commit PR ghi bên dưới, PR chưa merge.
 
 ## Kết luận review
