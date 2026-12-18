@@ -1,0 +1,61 @@
+{
+  "id": "TC-DA-005",
+  "at": "2026-12-15T09:58:31.727+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "request": {
+    "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "history_limit": 0,
+    "session_id": "88752a2f-5f36-43d4-b59b-274f16f6d637"
+  },
+  "before": [],
+  "url": "http://testserver/api/chat",
+  "method": "POST",
+  "status": 200,
+  "response": {
+    "session_id": "88752a2f-5f36-43d4-b59b-274f16f6d637",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "QA-01",
+    "mode": "mock"
+  },
+  "calls": [
+    {
+      "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "history": [],
+      "segments": []
+    }
+  ],
+  "after": [
+    {
+      "message_id": "019ccfb1-1e44-4a8f-b76f-fbee7a200645",
+      "role": "user",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:31",
+      "citations": []
+    },
+    {
+      "message_id": "b103ef4c-48e6-495b-a8b9-3f454596b324",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:31",
+      "citations": []
+    }
+  ],
+  "checks": {
+    "HTTP": true,
+    "body": true,
+    "metadata": true,
+    "question": true,
+    "history": true,
+    "stored": true
+  },
+  "actual": "200. 500 ký tự. 0 tin cũ gửi đi. 1 lần gọi hàm trả lời. 2 tin sau thử.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:31.788+07:00"
+}

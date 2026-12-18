@@ -1,0 +1,27 @@
+{
+  "id": "TC-DA-020",
+  "at": "2026-12-15T09:58:32.134+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "url": "http://testserver/api/majors/714020%20?year=2026",
+  "method": "GET",
+  "status": 422,
+  "response": {
+    "error": {
+      "code": "INVALID_MAJOR_CODE",
+      "message": "Mã tra cứu phải là 7 chữ số ASCII.",
+      "field": "major_code"
+    }
+  },
+  "calls": [],
+  "checks": {
+    "HTTP": true,
+    "field": true,
+    "message": true,
+    "no_call": true
+  },
+  "actual": "422 INVALID_MAJOR_CODE (major_code). Mã tra cứu phải là 7 chữ số ASCII.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:32.142+07:00"
+}

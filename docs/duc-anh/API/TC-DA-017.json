@@ -1,0 +1,28 @@
+{
+  "id": "TC-DA-017",
+  "at": "2026-12-15T09:58:32.110+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "url": "http://testserver/api/majors/9999999?year=2026",
+  "method": "GET",
+  "status": 404,
+  "response": {
+    "error": {
+      "code": "MAJOR_NOT_FOUND",
+      "message": "Không tìm thấy mã ngành trong danh mục đang hỗ trợ.",
+      "field": "major_code"
+    }
+  },
+  "calls": [],
+  "checks": {
+    "HTTP": true,
+    "field": true,
+    "message": true,
+    "no_call": true,
+    "code": true
+  },
+  "actual": "404 MAJOR_NOT_FOUND (major_code). Không tìm thấy mã ngành trong danh mục đang hỗ trợ.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:32.118+07:00"
+}

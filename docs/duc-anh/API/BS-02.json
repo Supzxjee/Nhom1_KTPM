@@ -1,0 +1,169 @@
+{
+  "start": "2026-12-15T10:00:21.517+07:00",
+  "at": "2026-12-15T10:00:21.989+07:00",
+  "trace": [
+    {
+      "url": "http://testserver/api/sessions",
+      "method": "POST",
+      "status": 201,
+      "response": {
+        "session_id": "d33ef600-1735-48b2-af78-bed055824e27"
+      }
+    },
+    {
+      "url": "http://testserver/api/admin/documents",
+      "method": "POST",
+      "status": 201,
+      "response": {
+        "version_id": "DV-74B73A11F622",
+        "status": "draft",
+        "source_id": "QA-A",
+        "note": "Chưa được xác minh bởi quản trị viên."
+      }
+    },
+    {
+      "url": "http://testserver/api/admin/documents/DV-74B73A11F622/verify",
+      "method": "POST",
+      "status": 200,
+      "response": {
+        "version_id": "DV-74B73A11F622",
+        "status": "verified",
+        "note": "Được quản trị viên xác nhận; hệ thống không tự xác thực độ đúng của nguồn."
+      }
+    },
+    {
+      "url": "http://testserver/api/admin/documents/DV-74B73A11F622/activate",
+      "method": "POST",
+      "status": 200,
+      "response": {
+        "version_id": "DV-74B73A11F622",
+        "status": "active"
+      }
+    },
+    {
+      "url": "http://testserver/api/chat",
+      "method": "POST",
+      "status": 200,
+      "response": {
+        "session_id": "d33ef600-1735-48b2-af78-bed055824e27",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 QA-A",
+        "citations": [
+          {
+            "source_id": "QA-A",
+            "document_version_id": "DV-74B73A11F622",
+            "section": "Đoạn 1"
+          }
+        ],
+        "document_version_id": "DV-74B73A11F622",
+        "mode": "mock"
+      }
+    },
+    {
+      "url": "http://testserver/api/admin/documents",
+      "method": "POST",
+      "status": 201,
+      "response": {
+        "version_id": "DV-164DB9D95BAE",
+        "status": "draft",
+        "source_id": "QA-B",
+        "note": "Chưa được xác minh bởi quản trị viên."
+      }
+    },
+    {
+      "url": "http://testserver/api/admin/documents/DV-164DB9D95BAE/verify",
+      "method": "POST",
+      "status": 200,
+      "response": {
+        "version_id": "DV-164DB9D95BAE",
+        "status": "verified",
+        "note": "Được quản trị viên xác nhận; hệ thống không tự xác thực độ đúng của nguồn."
+      }
+    },
+    {
+      "url": "http://testserver/api/admin/documents/DV-164DB9D95BAE/activate",
+      "method": "POST",
+      "status": 200,
+      "response": {
+        "version_id": "DV-164DB9D95BAE",
+        "status": "active"
+      }
+    },
+    {
+      "url": "http://testserver/api/chat",
+      "method": "POST",
+      "status": 200,
+      "response": {
+        "session_id": "d33ef600-1735-48b2-af78-bed055824e27",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 QA-B",
+        "citations": [
+          {
+            "source_id": "QA-B",
+            "document_version_id": "DV-164DB9D95BAE",
+            "section": "Đoạn 1"
+          }
+        ],
+        "document_version_id": "DV-164DB9D95BAE",
+        "mode": "mock"
+      }
+    },
+    {
+      "url": "http://testserver/api/sessions/d33ef600-1735-48b2-af78-bed055824e27/messages",
+      "method": "GET",
+      "status": 200,
+      "response": {
+        "session_id": "d33ef600-1735-48b2-af78-bed055824e27",
+        "messages": [
+          {
+            "message_id": "f4366e33-b004-4f58-a7a5-004be5eb16b1",
+            "role": "user",
+            "content": "Toán 7140209",
+            "citations_json": "[]",
+            "document_version_id": "DV-74B73A11F622",
+            "created_at": "2026-12-15 03:00:21",
+            "citations": []
+          },
+          {
+            "message_id": "afa1efe0-c3f6-4968-a66c-cc3e3def541c",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 QA-A",
+            "citations_json": "[{\"source_id\": \"QA-A\", \"document_version_id\": \"DV-74B73A11F622\", \"section\": \"Đoạn 1\"}]",
+            "document_version_id": "DV-74B73A11F622",
+            "created_at": "2026-12-15 03:00:21",
+            "citations": [
+              {
+                "source_id": "QA-A",
+                "document_version_id": "DV-74B73A11F622",
+                "section": "Đoạn 1"
+              }
+            ]
+          },
+          {
+            "message_id": "3eca5e11-f1b7-40cb-b004-7fd084e48cd9",
+            "role": "user",
+            "content": "Toán 7140209",
+            "citations_json": "[]",
+            "document_version_id": "DV-164DB9D95BAE",
+            "created_at": "2026-12-15 03:00:21",
+            "citations": []
+          },
+          {
+            "message_id": "0dfeb622-98d9-4b05-b525-2bca7afb6a6d",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 QA-B",
+            "citations_json": "[{\"source_id\": \"QA-B\", \"document_version_id\": \"DV-164DB9D95BAE\", \"section\": \"Đoạn 1\"}]",
+            "document_version_id": "DV-164DB9D95BAE",
+            "created_at": "2026-12-15 03:00:21",
+            "citations": [
+              {
+                "source_id": "QA-B",
+                "document_version_id": "DV-164DB9D95BAE",
+                "section": "Đoạn 1"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "result": "Pass"
+}

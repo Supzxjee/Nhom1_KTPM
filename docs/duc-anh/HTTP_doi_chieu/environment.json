@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-15T10:16:59.717+07:00",
+  "base": "http://127.0.0.1:55430",
+  "version": "0.7.0",
+  "mode": "mock",
+  "framework": "uvicorn 0.54.0",
+  "fixture": "QA-01",
+  "app_ref": "24f3a0ec60efe67b2fca1639402e917d3ac34a56",
+  "hashes": {
+    "app/main.py": "c41216968e2a459e4caa9e374d8522a884bfa647c5eaeac71f6e1203a66d0ab8",
+    "app/validators.py": "af69e3c68a3392c36215553d534bd56c32222b755b7de183d789e55a46f9ca52",
+    "app/llm.py": "ee57f770e7ee20d6bc59c2a7ddcaf2c1206fc726efa0f9a0398bdc5c933647fa",
+    "outputs/duc_anh_15122026/ThietKe/EP_BVA.json": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4"
+  }
+}

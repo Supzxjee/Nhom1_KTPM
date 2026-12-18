@@ -1,0 +1,35 @@
+{
+  "id": "TC-DA-009",
+  "at": "2026-12-15T09:58:31.895+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "request": {
+    "question": null,
+    "history_limit": 0,
+    "session_id": "c7093314-164e-40d2-9fc9-e703e517e5b7"
+  },
+  "before": [],
+  "url": "http://testserver/api/chat",
+  "method": "POST",
+  "status": 422,
+  "response": {
+    "error": {
+      "code": "MISSING_INPUT",
+      "message": "Cần câu hỏi hoặc mã ngành.",
+      "field": "question"
+    }
+  },
+  "calls": [],
+  "after": [],
+  "checks": {
+    "HTTP": true,
+    "field": true,
+    "message": true,
+    "no_call": true,
+    "stored": true
+  },
+  "actual": "422 MISSING_INPUT (question). Cần câu hỏi hoặc mã ngành. 0 lần gọi hàm trả lời. 0 tin sau thử.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:31.929+07:00"
+}

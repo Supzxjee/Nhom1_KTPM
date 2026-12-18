@@ -1,0 +1,45 @@
+{
+  "id": "TC-DA-012",
+  "start": "2026-12-15T10:18:25.628+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": null,
+  "session": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions",
+    "body": {},
+    "status": 201,
+    "ms": 14.3,
+    "raw": "{\"session_id\":\"984f0e28-f2a3-4343-8128-3c0bcf9299f5\"}"
+  },
+  "before": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/984f0e28-f2a3-4343-8128-3c0bcf9299f5/messages",
+    "body": null,
+    "status": 200,
+    "ms": 26.56,
+    "raw": "{\"session_id\":\"984f0e28-f2a3-4343-8128-3c0bcf9299f5\",\"messages\":[]}"
+  },
+  "exchange": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/chat",
+    "body": {
+      "question": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaé",
+      "history_limit": 0,
+      "session_id": "984f0e28-f2a3-4343-8128-3c0bcf9299f5"
+    },
+    "status": 422,
+    "ms": 28.19,
+    "raw": "{\"error\":{\"code\":\"INVALID_QUESTION\",\"message\":\"Câu hỏi phải dài 1–500 ký tự sau trim.\",\"field\":\"question\"}}"
+  },
+  "answer_calls": [],
+  "after": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/984f0e28-f2a3-4343-8128-3c0bcf9299f5/messages",
+    "body": null,
+    "status": 200,
+    "ms": 16.42,
+    "raw": "{\"session_id\":\"984f0e28-f2a3-4343-8128-3c0bcf9299f5\",\"messages\":[]}"
+  },
+  "end": "2026-12-15T10:18:25.715+07:00"
+}

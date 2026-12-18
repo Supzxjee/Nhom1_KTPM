@@ -1,0 +1,45 @@
+{
+  "id": "TC-DA-010",
+  "start": "2026-12-15T10:18:13.915+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": null,
+  "session": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions",
+    "body": {},
+    "status": 201,
+    "ms": 48.86,
+    "raw": "{\"session_id\":\"fb10019c-326e-4e74-ba60-3b3b1c88853a\"}"
+  },
+  "before": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/fb10019c-326e-4e74-ba60-3b3b1c88853a/messages",
+    "body": null,
+    "status": 200,
+    "ms": 5.4,
+    "raw": "{\"session_id\":\"fb10019c-326e-4e74-ba60-3b3b1c88853a\",\"messages\":[]}"
+  },
+  "exchange": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/chat",
+    "body": {
+      "question": 123,
+      "history_limit": 0,
+      "session_id": "fb10019c-326e-4e74-ba60-3b3b1c88853a"
+    },
+    "status": 422,
+    "ms": 2.69,
+    "raw": "{\"error\":{\"code\":\"INVALID_TYPE\",\"message\":\"Câu hỏi phải là chuỗi.\",\"field\":\"question\"}}"
+  },
+  "answer_calls": [],
+  "after": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/fb10019c-326e-4e74-ba60-3b3b1c88853a/messages",
+    "body": null,
+    "status": 200,
+    "ms": 3.42,
+    "raw": "{\"session_id\":\"fb10019c-326e-4e74-ba60-3b3b1c88853a\",\"messages\":[]}"
+  },
+  "end": "2026-12-15T10:18:13.977+07:00"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "TC-DA-007",
+  "at": "2026-12-15T09:58:31.820+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "request": {
+    "question": " \t ",
+    "history_limit": 0,
+    "session_id": "24c6d32e-e713-4021-9413-f5dd9bfc53c7"
+  },
+  "before": [],
+  "url": "http://testserver/api/chat",
+  "method": "POST",
+  "status": 422,
+  "response": {
+    "error": {
+      "code": "INVALID_QUESTION",
+      "message": "Câu hỏi phải dài 1–500 ký tự sau trim.",
+      "field": "question"
+    }
+  },
+  "calls": [],
+  "after": [],
+  "checks": {
+    "HTTP": true,
+    "field": true,
+    "message": true,
+    "no_call": true,
+    "stored": true
+  },
+  "actual": "422 INVALID_QUESTION (question). Câu hỏi phải dài 1–500 ký tự sau trim. 0 lần gọi hàm trả lời. 0 tin sau thử.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:31.851+07:00"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "TC-DA-017",
+  "start": "2026-12-15T10:18:51.528+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": null,
+  "exchange": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/majors/9999999?year=2026",
+    "body": null,
+    "status": 404,
+    "ms": 31.09,
+    "raw": "{\"error\":{\"code\":\"MAJOR_NOT_FOUND\",\"message\":\"Không tìm thấy mã ngành trong danh mục đang hỗ trợ.\",\"field\":\"major_code\"}}"
+  },
+  "answer_calls": [],
+  "end": "2026-12-15T10:18:51.561+07:00"
+}

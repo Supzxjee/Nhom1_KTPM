@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-15T10:00:21.516+07:00",
+  "cases": [
+    [
+      "BS-01",
+      "FR-02.04",
+      "Mở danh mục SPS 2026 và trang tra cứu trên QA.",
+      "GET /api/majors rồi kiểm tra tệp UI trả về ở /.",
+      "200. Nhãn dự thảo trên API, mã giao diện nhắc kiểm tra thông báo chính thức."
+    ],
+    [
+      "BS-02",
+      "FR-05.06",
+      "Tạo phiên trống. Dùng hai tệp TXT giả có từ khóa Toán và nhãn QA-A, QA-B.",
+      "Nạp, xác nhận và kích hoạt A. Hỏi Toán. Lặp với B trong cùng phiên rồi đọc lịch sử.",
+      "Câu trả lời và trích dẫn dùng từng phiên bản tương ứng. Bốn tin nhắn giữ đúng thứ tự phiên bản A, A, B, B."
+    ],
+    [
+      "BS-03",
+      "NFR-05",
+      "Ghi nhận lịch sử và tài liệu B của BS-02.",
+      "Dừng ứng dụng QA, tạo lại ứng dụng trỏ cùng SQLite, đọc lịch sử rồi hỏi Toán.",
+      "Đủ bốn tin cũ cùng nguồn, câu mới vẫn trỏ bản B. Phạm vi chỉ gồm khởi động lại ứng dụng cục bộ."
+    ],
+    [
+      "BS-04",
+      "NFR-01",
+      "Dùng chuỗi thử ngẫu nhiên làm token quản trị trên QA.",
+      "Sau BS-02, kiểm tra các body JSON trả về, không đưa header vào log.",
+      "Không body nào chứa giá trị token thử."
+    ]
+  ]
+}

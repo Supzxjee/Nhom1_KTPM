@@ -1,0 +1,50 @@
+{
+  "id": "TC-DA-001",
+  "start": "2026-12-15T05:31:08.350Z",
+  "expected": "422. Nêu trường question và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+  "input": {
+    "question": "",
+    "history_limit": 0
+  },
+  "sid": "3486ffe5-8834-4cd7-b25f-e3b899d6f781",
+  "method": "Người dùng gửi từng ca và tự đánh giá. Công cụ tạo phiên, nạp dữ liệu mẫu, đọc trạng thái và lưu log.",
+  "path": "/api/chat",
+  "payload": {
+    "question": "",
+    "history_limit": 0,
+    "session_id": "3486ffe5-8834-4cd7-b25f-e3b899d6f781"
+  },
+  "state": "/api/sessions/3486ffe5-8834-4cd7-b25f-e3b899d6f781/messages",
+  "before": {
+    "session_id": "3486ffe5-8834-4cd7-b25f-e3b899d6f781",
+    "messages": []
+  },
+  "sent": "2026-12-15T05:32:40.722Z",
+  "exchange": {
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "INVALID_QUESTION",
+        "message": "Câu hỏi phải dài 1–500 ký tự sau trim.",
+        "field": "question"
+      }
+    },
+    "raw": "{\"error\":{\"code\":\"INVALID_QUESTION\",\"message\":\"Câu hỏi phải dài 1–500 ký tự sau trim.\",\"field\":\"question\"}}"
+  },
+  "ms": 40,
+  "calls": [],
+  "after": {
+    "session_id": "3486ffe5-8834-4cd7-b25f-e3b899d6f781",
+    "messages": []
+  },
+  "complete": true,
+  "status": "Pass",
+  "note": "Hệ thống trả về HTTP 422 (INVALID_QUESTION), thông báo câu hỏi phải dài 1–500 ký tự sau trim.",
+  "tester": "Lê Đức Anh",
+  "saved": "2026-12-15T12:34:12.305067+07:00",
+  "file": "TC-DA-001_20261215_123412_305067.json",
+  "version": "0.7.0",
+  "mode": "mock",
+  "source": "QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4"
+}

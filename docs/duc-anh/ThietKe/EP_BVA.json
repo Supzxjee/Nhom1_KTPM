@@ -1,0 +1,833 @@
+{
+  "created": "2026-12-15T09:57:54.253852+07:00",
+  "cases": [
+    {
+      "id": "TC-DA-001",
+      "group": "Q",
+      "title": "Câu hỏi – Rỗng",
+      "data": {
+        "question": "",
+        "history_limit": 0
+      },
+      "display": "question = \"\"\nhistory_limit = 0",
+      "tech": "BVA",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường question và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "question",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-002",
+      "group": "Q",
+      "title": "Câu hỏi – Biên dưới",
+      "data": {
+        "question": "A",
+        "history_limit": 0
+      },
+      "display": "question = \"A\"\nhistory_limit = 0",
+      "tech": "BVA",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "FR-01.01"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": null
+    },
+    {
+      "id": "TC-DA-003",
+      "group": "Q",
+      "title": "Câu hỏi – Trên biên dưới",
+      "data": {
+        "question": "AB",
+        "history_limit": 0
+      },
+      "display": "question = \"AB\"\nhistory_limit = 0",
+      "tech": "BVA",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "FR-01.01"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": null
+    },
+    {
+      "id": "TC-DA-004",
+      "group": "Q",
+      "title": "Câu hỏi – Dưới biên trên",
+      "data": {
+        "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "history_limit": 0
+      },
+      "display": "question = x × 499\nhistory_limit = 0",
+      "tech": "BVA",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "FR-01.01"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": null
+    },
+    {
+      "id": "TC-DA-005",
+      "group": "Q",
+      "title": "Câu hỏi – Biên trên",
+      "data": {
+        "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "history_limit": 0
+      },
+      "display": "question = x × 500\nhistory_limit = 0",
+      "tech": "BVA",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "FR-01.01"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": null
+    },
+    {
+      "id": "TC-DA-006",
+      "group": "Q",
+      "title": "Câu hỏi – Vượt biên trên",
+      "data": {
+        "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "history_limit": 0
+      },
+      "display": "question = x × 501\nhistory_limit = 0",
+      "tech": "BVA",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường question và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "question",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-007",
+      "group": "Q",
+      "title": "Câu hỏi – Chỉ có khoảng trắng",
+      "data": {
+        "question": " \t ",
+        "history_limit": 0
+      },
+      "display": "question = \" \\t \"\nhistory_limit = 0",
+      "tech": "EP",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường question và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "question",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-008",
+      "group": "Q",
+      "title": "Câu hỏi – Trim hai đầu, giữ khoảng trắng giữa",
+      "data": {
+        "question": "  Toán  SPS  ",
+        "history_limit": 0
+      },
+      "display": "question = \"  Toán  SPS  \"\nhistory_limit = 0",
+      "tech": "EP",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "FR-01.01"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": null
+    },
+    {
+      "id": "TC-DA-009",
+      "group": "Q",
+      "title": "Câu hỏi – Thiếu giá trị",
+      "data": {
+        "question": null,
+        "history_limit": 0
+      },
+      "display": "question = null\nhistory_limit = 0",
+      "tech": "EP",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường question và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "question",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-010",
+      "group": "Q",
+      "title": "Câu hỏi – Kiểu số",
+      "data": {
+        "question": 123,
+        "history_limit": 0
+      },
+      "display": "question = 123 (số)\nhistory_limit = 0",
+      "tech": "EP",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường question và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "question",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-011",
+      "group": "Q",
+      "title": "Câu hỏi – Emoji ở vị trí 500",
+      "data": {
+        "question": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa😊",
+        "history_limit": 0
+      },
+      "display": "question = a × 499 + 😊\nhistory_limit = 0",
+      "tech": "BVA",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "FR-01.01"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": null
+    },
+    {
+      "id": "TC-DA-012",
+      "group": "Q",
+      "title": "Câu hỏi – Dấu tổ hợp làm độ dài thành 501",
+      "data": {
+        "question": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaé",
+        "history_limit": 0
+      },
+      "display": "question = a × 499 + e + U+0301\nhistory_limit = 0",
+      "tech": "BVA",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường question và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "question",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-013",
+      "group": "Q",
+      "title": "Câu hỏi – Thừa trường JSON",
+      "data": {
+        "question": "Toán",
+        "history_limit": 0,
+        "extra": 1
+      },
+      "display": "question = \"Toán\", extra = 1\nhistory_limit = 0",
+      "tech": "EP",
+      "req": [
+        "VAL-01",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường extra và lý do. INVALID_REQUEST. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "extra",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-014",
+      "group": "M",
+      "title": "Mã ngành – 6 chữ số",
+      "data": {
+        "major_code": "714020"
+      },
+      "display": "major_code = \"714020\"\nyear = 2026",
+      "tech": "BVA",
+      "req": [
+        "VAL-02",
+        "FR-02.02",
+        "VAL-05"
+      ],
+      "pre": "Danh mục SPS 2026 có 7140209, thiếu 9999999.",
+      "steps": "1. Gửi GET /api/majors/714020?year=2026.\n2. So mã HTTP và từng trường phản hồi.",
+      "expected": "422. Nêu trường major_code và lý do.",
+      "route": "get",
+      "year": 2026,
+      "status": 422,
+      "field": "major_code",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-015",
+      "group": "M",
+      "title": "Mã ngành – 7 chữ số",
+      "data": {
+        "major_code": "7140209"
+      },
+      "display": "major_code = \"7140209\"\nyear = 2026",
+      "tech": "BVA",
+      "req": [
+        "VAL-02",
+        "FR-02.01"
+      ],
+      "pre": "Danh mục SPS 2026 có 7140209, thiếu 9999999.",
+      "steps": "1. Gửi GET /api/majors/7140209?year=2026.\n2. So mã HTTP và từng trường phản hồi.",
+      "expected": "200. Mã 7140209, Sư phạm Toán học, SPS, năm 2026. Có nhãn trạng thái dữ liệu.",
+      "route": "get",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": null
+    },
+    {
+      "id": "TC-DA-016",
+      "group": "M",
+      "title": "Mã ngành – 8 chữ số",
+      "data": {
+        "major_code": "71402090"
+      },
+      "display": "major_code = \"71402090\"\nyear = 2026",
+      "tech": "BVA",
+      "req": [
+        "VAL-02",
+        "FR-02.02",
+        "VAL-05"
+      ],
+      "pre": "Danh mục SPS 2026 có 7140209, thiếu 9999999.",
+      "steps": "1. Gửi GET /api/majors/71402090?year=2026.\n2. So mã HTTP và từng trường phản hồi.",
+      "expected": "422. Nêu trường major_code và lý do.",
+      "route": "get",
+      "year": 2026,
+      "status": 422,
+      "field": "major_code",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-017",
+      "group": "M",
+      "title": "Mã ngành – Đúng mẫu, chưa có",
+      "data": {
+        "major_code": "9999999"
+      },
+      "display": "major_code = \"9999999\"\nyear = 2026",
+      "tech": "EP",
+      "req": [
+        "VAL-02",
+        "FR-02.02"
+      ],
+      "pre": "Danh mục SPS 2026 có 7140209, thiếu 9999999.",
+      "steps": "1. Gửi GET /api/majors/9999999?year=2026.\n2. So mã HTTP và từng trường phản hồi.",
+      "expected": "404. MAJOR_NOT_FOUND. Nêu trường major_code và lý do.",
+      "route": "get",
+      "year": 2026,
+      "status": 404,
+      "field": "major_code",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-018",
+      "group": "M",
+      "title": "Mã ngành – Chứa chữ cái",
+      "data": {
+        "major_code": "71402A9"
+      },
+      "display": "major_code = \"71402A9\"\nyear = 2026",
+      "tech": "EP",
+      "req": [
+        "VAL-02",
+        "FR-02.02",
+        "VAL-05"
+      ],
+      "pre": "Danh mục SPS 2026 có 7140209, thiếu 9999999.",
+      "steps": "1. Gửi GET /api/majors/71402A9?year=2026.\n2. So mã HTTP và từng trường phản hồi.",
+      "expected": "422. Nêu trường major_code và lý do.",
+      "route": "get",
+      "year": 2026,
+      "status": 422,
+      "field": "major_code",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-019",
+      "group": "M",
+      "title": "Mã ngành – Chữ số toàn chiều rộng",
+      "data": {
+        "major_code": "７１４０２０９"
+      },
+      "display": "major_code = \"７１４０２０９\"\nyear = 2026",
+      "tech": "EP",
+      "req": [
+        "VAL-02",
+        "FR-02.02",
+        "VAL-05"
+      ],
+      "pre": "Danh mục SPS 2026 có 7140209, thiếu 9999999.",
+      "steps": "1. Gửi GET /api/majors/７１４０２０９?year=2026.\n2. So mã HTTP và từng trường phản hồi.",
+      "expected": "422. Nêu trường major_code và lý do.",
+      "route": "get",
+      "year": 2026,
+      "status": 422,
+      "field": "major_code",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-020",
+      "group": "M",
+      "title": "Mã ngành – Khoảng trắng cuối",
+      "data": {
+        "major_code": "714020 "
+      },
+      "display": "major_code = \"714020 \"\nyear = 2026",
+      "tech": "EP",
+      "req": [
+        "VAL-02",
+        "FR-02.02",
+        "VAL-05"
+      ],
+      "pre": "Danh mục SPS 2026 có 7140209, thiếu 9999999.",
+      "steps": "1. Gửi GET /api/majors/714020 ?year=2026.\n2. So mã HTTP và từng trường phản hồi.",
+      "expected": "422. Nêu trường major_code và lý do.",
+      "route": "get",
+      "year": 2026,
+      "status": 422,
+      "field": "major_code",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-021",
+      "group": "M",
+      "title": "Mã ngành – Mã có hậu tố",
+      "data": {
+        "major_code": "7140202SN"
+      },
+      "display": "major_code = \"7140202SN\"\nyear = 2026",
+      "tech": "EP",
+      "req": [
+        "VAL-02",
+        "FR-02.02",
+        "FR-02.03",
+        "VAL-05"
+      ],
+      "pre": "Danh mục SPS 2026 có 7140209, thiếu 9999999.",
+      "steps": "1. Gửi GET /api/majors/7140202SN?year=2026.\n2. So mã HTTP và từng trường phản hồi.",
+      "expected": "422. Nêu trường major_code và lý do. Nêu giới hạn 7 chữ số.",
+      "route": "get",
+      "year": 2026,
+      "status": 422,
+      "field": "major_code",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-022",
+      "group": "M",
+      "title": "Mã ngành – Sai năm",
+      "data": {
+        "major_code": "7140209"
+      },
+      "display": "major_code = \"7140209\"\nyear = 2025",
+      "tech": "EP",
+      "req": [
+        "VAL-03",
+        "FR-02.02",
+        "VAL-05"
+      ],
+      "pre": "Danh mục SPS 2026 có 7140209, thiếu 9999999.",
+      "steps": "1. Gửi GET /api/majors/7140209?year=2025.\n2. So mã HTTP và từng trường phản hồi.",
+      "expected": "422. Nêu trường admission_year và lý do.",
+      "route": "get",
+      "year": 2025,
+      "status": 422,
+      "field": "admission_year",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-023",
+      "group": "M",
+      "title": "Mã ngành – JSON kiểu số",
+      "data": {
+        "major_code": 7140209
+      },
+      "display": "major_code = 7140209",
+      "tech": "EP",
+      "req": [
+        "VAL-02",
+        "FR-03.02",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới, danh sách quan tâm rỗng.",
+      "steps": "1. Tạo phiên.\n2. POST /api/sessions/{sid}/favorites.\n3. Xem lỗi và GET favorites.",
+      "expected": "422. Nêu trường major_code và lý do. Danh sách vẫn rỗng.",
+      "route": "fav",
+      "year": 2026,
+      "status": 422,
+      "field": "major_code",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-024",
+      "group": "M",
+      "title": "Mã ngành – JSON rỗng",
+      "data": {
+        "major_code": ""
+      },
+      "display": "major_code = \"\"",
+      "tech": "EP",
+      "req": [
+        "VAL-02",
+        "FR-03.02",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới, danh sách quan tâm rỗng.",
+      "steps": "1. Tạo phiên.\n2. POST /api/sessions/{sid}/favorites.\n3. Xem lỗi và GET favorites.",
+      "expected": "422. Nêu trường major_code và lý do. Danh sách vẫn rỗng.",
+      "route": "fav",
+      "year": 2026,
+      "status": 422,
+      "field": "major_code",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-025",
+      "group": "H",
+      "title": "Giới hạn lịch sử – -1",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": -1
+      },
+      "display": "history_limit = -1\nChỉ tiêu Toán 7140209?",
+      "tech": "BVA",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường history_limit và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "history_limit",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-026",
+      "group": "H",
+      "title": "Giới hạn lịch sử – 0",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": 0
+      },
+      "display": "history_limit = 0\nChỉ tiêu Toán 7140209?",
+      "tech": "BVA",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "FR-04.04"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim. Gửi 0 tin cũ. Giữ đủ 12 tin cũ.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": 0
+    },
+    {
+      "id": "TC-DA-027",
+      "group": "H",
+      "title": "Giới hạn lịch sử – 1",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": 1
+      },
+      "display": "history_limit = 1\nChỉ tiêu Toán 7140209?",
+      "tech": "BVA",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "FR-04.04"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim. Gửi 1 tin cũ cuối theo thứ tự, từ M12 đến M12. Giữ đủ 12 tin cũ.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": 1
+    },
+    {
+      "id": "TC-DA-028",
+      "group": "H",
+      "title": "Giới hạn lịch sử – 9",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": 9
+      },
+      "display": "history_limit = 9\nChỉ tiêu Toán 7140209?",
+      "tech": "BVA",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "FR-04.04"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim. Gửi 9 tin cũ cuối theo thứ tự, từ M04 đến M12. Giữ đủ 12 tin cũ.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": 9
+    },
+    {
+      "id": "TC-DA-029",
+      "group": "H",
+      "title": "Giới hạn lịch sử – 10",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": 10
+      },
+      "display": "history_limit = 10\nChỉ tiêu Toán 7140209?",
+      "tech": "BVA",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "FR-04.04"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim. Gửi 10 tin cũ cuối theo thứ tự, từ M03 đến M12. Giữ đủ 12 tin cũ.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": 10
+    },
+    {
+      "id": "TC-DA-030",
+      "group": "H",
+      "title": "Giới hạn lịch sử – 11",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": 11
+      },
+      "display": "history_limit = 11\nChỉ tiêu Toán 7140209?",
+      "tech": "BVA",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường history_limit và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "history_limit",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-031",
+      "group": "H",
+      "title": "Giới hạn lịch sử – Mặc định",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?"
+      },
+      "display": "Bỏ history_limit\nChỉ tiêu Toán 7140209?",
+      "tech": "EP",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "FR-04.04"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "200. Đúng phiên, có câu trả lời, danh sách nguồn, phiên bản và mode. Lưu đúng cặp tin sau trim. Gửi 5 tin cũ cuối theo thứ tự, từ M08 đến M12. Giữ đủ 12 tin cũ.",
+      "route": "chat",
+      "year": 2026,
+      "status": 200,
+      "field": null,
+      "limit": 5
+    },
+    {
+      "id": "TC-DA-032",
+      "group": "H",
+      "title": "Giới hạn lịch sử – true",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": true
+      },
+      "display": "history_limit = true\nChỉ tiêu Toán 7140209?",
+      "tech": "EP",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường history_limit và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "history_limit",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-033",
+      "group": "H",
+      "title": "Giới hạn lịch sử – \"5\"",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": "5"
+      },
+      "display": "history_limit = \"5\"\nChỉ tiêu Toán 7140209?",
+      "tech": "EP",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường history_limit và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "history_limit",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-034",
+      "group": "H",
+      "title": "Giới hạn lịch sử – 2.5",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": 2.5
+      },
+      "display": "history_limit = 2.5\nChỉ tiêu Toán 7140209?",
+      "tech": "EP",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường history_limit và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "history_limit",
+      "limit": null
+    },
+    {
+      "id": "TC-DA-035",
+      "group": "H",
+      "title": "Giới hạn lịch sử – null",
+      "data": {
+        "question": "Chỉ tiêu Toán 7140209?",
+        "history_limit": null
+      },
+      "display": "history_limit = null\nChỉ tiêu Toán 7140209?",
+      "tech": "EP",
+      "req": [
+        "VAL-04",
+        "FR-01.08",
+        "VAL-05"
+      ],
+      "pre": "Phiên mới. Nguồn QA đang active. Có bộ ghi lời gọi mô hình giả. Có 12 tin cũ M01–M12.",
+      "steps": "1. Tạo phiên và gắn session_id vào JSON.\n2. Nạp M01–M12. POST /api/chat.\n3. Đọc HTTP, body, GET messages và nhật ký mô hình.",
+      "expected": "422. Nêu trường history_limit và lý do. Không gọi mô hình, lịch sử giữ nguyên.",
+      "route": "chat",
+      "year": 2026,
+      "status": 422,
+      "field": "history_limit",
+      "limit": null
+    }
+  ]
+}
