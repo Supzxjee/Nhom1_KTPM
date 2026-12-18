@@ -19,3 +19,8 @@ htmlcov/
 *.pdf
 !HCMUE_SPS_2026.pdf
 .DS_Store
+
+# Generated QA reports and local survey data
+reports/
+.local-test/
+qa_source.txt

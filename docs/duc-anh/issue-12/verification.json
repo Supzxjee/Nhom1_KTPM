@@ -1,0 +1,20 @@
+{
+  "application_tests": 73,
+  "application_pass": 73,
+  "branches_percent": 100,
+  "smoke_checks": 14,
+  "smoke_pass": 14,
+  "helper_checks": 4,
+  "secret_scan_files": 286,
+  "secret_findings": 0,
+  "new_workflow_static_checks": true,
+  "scripts_parse": true,
+  "existing_github_run_success": true,
+  "existing_github_run_artifacts": 0,
+  "new_github_workflow_executed": false,
+  "personal_survey_records_completed": 0,
+  "personal_survey_templates": 3,
+  "responsible": "Lê Đức Anh",
+  "github_modified": false,
+  "ready_for_preview": true
+}

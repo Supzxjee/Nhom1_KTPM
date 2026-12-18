@@ -66,3 +66,9 @@ Các số liệu 68 ca và Excel bàn giao phía trên giữ bản chụp trư�
 
 [Hồ sơ hộp trắng và unit test](issue-4/README.md) được Đức Anh nhận làm bổ sung phần Thảo, Codex hỗ trợ phân tích và thực thi. Có 103 test Pass gồm 40 test cũ và 63 test bổ sung. Hàm validate_query đạt 21/21 câu lệnh và 20/20 nhánh. CFG chính có V(G)=11 bằng hai cách, 11 đường thực thi độc lập. Bảng MC/DC có 10 điều kiện có cặp đạt và một điều kiện bất khả thi đã giải thích. Có CFG mở rộng short-circuit riêng và các báo cáo coverage gốc. Mã ứng dụng giữ nguyên.
 
+
+
+## Bổ sung hồ sơ môi trường và CI — issue #12
+
+Đức Anh tiếp nhận phần môi trường và CI. [Hồ sơ #12](issue-12/README.md) có kết quả cài môi trường sạch, 73 test ứng dụng đạt, 14 kiểm tra HTTP đạt, các script dùng chung với CI và [mẫu khảo sát của 3 thành viên](issue-12/MauKhaoSat/KhaoSat_3ThanhVien.md). Workflow mới tạo JUnit/coverage, quét tệp theo dõi và upload artifact. Kết quả chạy GitHub sau xuất bản được ghi trong issue #12. Các nhật ký khảo sát cá nhân chờ thành viên tự thực hiện và điền.
+

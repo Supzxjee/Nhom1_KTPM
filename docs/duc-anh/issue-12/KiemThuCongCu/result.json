@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "case": "Empty credentials with following comment",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "Synthetic provider key is blocked, value redacted",
+      "exit_code": 1,
+      "passed": true
+    },
+    {
+      "case": "Tracked .env is blocked",
+      "exit_code": 1,
+      "passed": true
+    },
+    {
+      "case": "Intentional failing test returns nonzero and keeps reports",
+      "exit_code": 1,
+      "passed": true,
+      "application_defect": false
+    }
+  ],
+  "passed": true,
+  "count_as_application_cases": false
+}
