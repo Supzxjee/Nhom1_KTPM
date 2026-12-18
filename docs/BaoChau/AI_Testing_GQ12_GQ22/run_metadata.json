@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-12-16T23:59:45.309651+07:00",
+  "base_url": "https://hcmuehub.online",
+  "health_status": 200,
+  "health": {
+    "ok": true,
+    "llm_mode": "gemini",
+    "llm_configured": true,
+    "dataset": "SPS_2026",
+    "dataset_verified": false
+  },
+  "application": "HCMUE Admissions Chatbot – SRS v1.1",
+  "application_version": "v0.7.0 (repo commit 7169a15)",
+  "model_name": "UNCONFIRMED_SERVER_GEMINI_MODEL (default_in_code: gemini-3.5-flash-lite)",
+  "model_version": "N/A",
+  "resume_mode": true,
+  "retry_errors": false
+}
