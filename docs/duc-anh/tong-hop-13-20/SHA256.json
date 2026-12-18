@@ -1,0 +1,43 @@
+{
+  "files": [
+    {
+      "name": "HoSoKiemThu_TongHop_13_20.xlsx",
+      "sha256": "dac778cdd9f2e5bd051a414ed737137551a05cf7ffbc8a269da5fd600708362d",
+      "git_blob": "94fe12129e264046cc87a829c39f743cdbcac1fa",
+      "bytes": 87934
+    },
+    {
+      "name": "RTM_TongHop.csv",
+      "sha256": "ef364787963c641ecc0d5207718c727b0f85c61e1fe4964a6f46ac84592daeea",
+      "git_blob": "de895aaebf05d4eb458d977cac84db8fb5bfdee1",
+      "bytes": 16900
+    },
+    {
+      "name": "Review_PR36.csv",
+      "sha256": "92297b80a4793397b8f3c2b3eb901e90767e0cd5a6fd7064b65a12d37f1a9add",
+      "git_blob": "b2770882fa16bc60edb96c05be9c34da4720fb62",
+      "bytes": 7997
+    },
+    {
+      "name": "Review_PR36.json",
+      "sha256": "ba6e9ef8ff27d785c803b5238e7fce7487a4e87cb1373c9f60d147cf866f6552",
+      "git_blob": "6e0ca07ca108cd5f0f816db5cb43bd54aa2108ce",
+      "bytes": 63132
+    },
+    {
+      "name": "KiemTra_HoSo.json",
+      "sha256": "97a2cf1f2664d0cf9ddbd4e30311fe43de571883bb5356790a3b4faade576982",
+      "git_blob": "334ddcdcc901e613d0fd3e6977c1aa229aaa539b",
+      "bytes": 857
+    },
+    {
+      "name": "NguonTXT_DoiChieu.txt",
+      "sha256": "a3270ca1410c4d37e9eaa3d25b0d90526fbedfea3c27f1ec9b51dbd9689ed9bd",
+      "git_blob": "700674bcd5aca5594d004af50a5c8c51d949c485",
+      "bytes": 13041
+    }
+  ],
+  "reviewed_pr_head": "65d2b1e57865a96e55992a2365097cd00f652dc6",
+  "base_main": "09160bd4173d347fc2f7405a0adc15a7bbc849d9",
+  "note": "Excel được giữ nguyên từ bản đã duyệt. Hash không bao gồm chính manifest."
+}

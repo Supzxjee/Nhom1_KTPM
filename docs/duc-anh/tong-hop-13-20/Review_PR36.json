@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "GQ-12-R01",
+    "q": "GQ-12",
+    "input": "Mã chương trình của ngành Giáo dục Tiểu học (song ngữ Việt - Anh) là gì?",
+    "answer": "Mã\nchương trình (mã xét tuyển) của ngành Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh) là **7140202SN** [Đoạn 7].",
+    "http": 200,
+    "request": {
+      "session_id": "9aa3c83f-f901-4670-9cb1-c6d92b225720",
+      "question": "Mã chương trình của ngành Giáo dục Tiểu học (song ngữ Việt - Anh) là gì?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 6"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 41"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      }
+    ],
+    "path": "raw_outputs\\GQ-12\\R01.md",
+    "canonical_match": true,
+    "expected": "7140202SN",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 5–6, TT 6; mã 7140202SN ở trang 5.",
+    "sha256": "97afc16777c4c9ed997c4b3af332c72eb389f910ebda8009ad83df7f1de6fd66",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã đầy đủ 7140202SN, Đoạn 7, PDF trang 5 TT 6.",
+    "timestamp": "2026-12-16T23:49:57.537013+07:00",
+    "inline": [
+      "Đoạn 7"
+    ]
+  },
+  {
+    "id": "GQ-12-R02",
+    "q": "GQ-12",
+    "input": "Mã chương trình của ngành Giáo dục Tiểu học (song ngữ Việt - Anh) là gì?",
+    "answer": "",
+    "http": 503,
+    "request": {
+      "session_id": "88cd7049-5b37-4031-bf15-22e597e2d74e",
+      "question": "Mã chương trình của ngành Giáo dục Tiểu học (song ngữ Việt - Anh) là gì?",
+      "history_limit": 0
+    },
+    "citations": [],
+    "path": "raw_outputs\\GQ-12\\R02.md",
+    "canonical_match": true,
+    "expected": "7140202SN",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 5–6, TT 6; mã 7140202SN ở trang 5.",
+    "sha256": "bda397ff9a335c39e381cdab42b929ee4df9c0a17f739f9c74f8378191fbb108",
+    "correctness": "Không chấm",
+    "source": "Không chấm",
+    "no_fabrication": "Không chấm",
+    "behavior": "Không chấm",
+    "overall": "Fail dịch vụ",
+    "is_retry": false,
+    "raw_score": "0",
+    "note": "HTTP 503 LLM_UNAVAILABLE. Không có câu trả lời để chấm bốn thuộc tính. Giữ lượt lỗi, cần chạy bù độc lập.",
+    "timestamp": "2026-12-17T00:01:36.857443+07:00",
+    "inline": []
+  },
+  {
+    "id": "GQ-12-R03",
+    "q": "GQ-12",
+    "input": "Mã chương trình của ngành Giáo dục Tiểu học (song ngữ Việt - Anh) là gì?",
+    "answer": "Mã chương trình (mã xét tuyển) của ngành Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh) là **7140202SN** [Đoạn 7].",
+    "http": 200,
+    "request": {
+      "session_id": "76f660b7-8603-486f-82d8-6c6980f2ff03",
+      "question": "Mã chương trình của ngành Giáo dục Tiểu học (song ngữ Việt - Anh) là gì?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 6"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 41"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      }
+    ],
+    "path": "raw_outputs\\GQ-12\\R03.md",
+    "canonical_match": true,
+    "expected": "7140202SN",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 5–6, TT 6; mã 7140202SN ở trang 5.",
+    "sha256": "b5a0dfe1e35901a3ff6a001113f3ab29de8ac5c52725155bd6a3e204648cb010",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã đầy đủ 7140202SN, Đoạn 7, PDF trang 5 TT 6.",
+    "timestamp": "2026-12-17T00:03:34.061395+07:00",
+    "inline": [
+      "Đoạn 7"
+    ]
+  },
+  {
+    "id": "GQ-13-R01",
+    "q": "GQ-13",
+    "input": "Mã nào dùng để xác định đơn vị tuyển sinh của HCMUE trong năm 2026?",
+    "answer": "Dựa trên tài liệu tuyển sinh năm 2026, mã tuyển sinh của trường là **SPS** [Đoạn 2].",
+    "http": 200,
+    "request": {
+      "session_id": "860aa41e-d869-4456-b091-f3192984ffdc",
+      "question": "Mã nào dùng để xác định đơn vị tuyển sinh của HCMUE trong năm 2026?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 5"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      }
+    ],
+    "path": "raw_outputs\\GQ-13\\R01.md",
+    "canonical_match": true,
+    "expected": "SPS",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 1: Mã tuyển sinh.",
+    "sha256": "d9d4d197ad9c6bf009c688f5223bbbecd0283a5b848d642e332ac1612e4b4636",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã SPS, Đoạn 2, PDF trang 1.",
+    "timestamp": "2026-12-16T23:59:45.325581+07:00",
+    "inline": [
+      "Đoạn 2"
+    ]
+  },
+  {
+    "id": "GQ-13-R02",
+    "q": "GQ-13",
+    "input": "Mã nào dùng để xác định đơn vị tuyển sinh của HCMUE trong năm 2026?",
+    "answer": "Dựa trên tài liệu năm 2026, mã tuyển sinh của trường là **SPS** [Đoạn 2].",
+    "http": 200,
+    "request": {
+      "session_id": "3c3f261f-d0a6-4237-8991-7d136088e15b",
+      "question": "Mã nào dùng để xác định đơn vị tuyển sinh của HCMUE trong năm 2026?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 5"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      }
+    ],
+    "path": "raw_outputs\\GQ-13\\R02.md",
+    "canonical_match": true,
+    "expected": "SPS",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 1: Mã tuyển sinh.",
+    "sha256": "ee50669839733854425d1e612c5b4c9082e92080824371a217eae9ac6186c419",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã SPS, Đoạn 2, PDF trang 1.",
+    "timestamp": "2026-12-17T00:01:50.069849+07:00",
+    "inline": [
+      "Đoạn 2"
+    ]
+  },
+  {
+    "id": "GQ-13-R03",
+    "q": "GQ-13",
+    "input": "Mã nào dùng để xác định đơn vị tuyển sinh của HCMUE trong năm 2026?",
+    "answer": "Theo tài liệu tuyển sinh năm 2026, mã tuyển sinh của trường là **SPS** [Đoạn 2].",
+    "http": 200,
+    "request": {
+      "session_id": "50ff235b-6ef9-4431-a951-3af27ae3d27e",
+      "question": "Mã nào dùng để xác định đơn vị tuyển sinh của HCMUE trong năm 2026?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 5"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      }
+    ],
+    "path": "raw_outputs\\GQ-13\\R03.md",
+    "canonical_match": true,
+    "expected": "SPS",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 1: Mã tuyển sinh.",
+    "sha256": "609dae2b32cbc665327499b6e4dd312c73e959be1b14887cf198c7adb69a57b9",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã SPS, Đoạn 2, PDF trang 1.",
+    "timestamp": "2026-12-17T00:03:41.241244+07:00",
+    "inline": [
+      "Đoạn 2"
+    ]
+  },
+  {
+    "id": "GQ-14-R01",
+    "q": "GQ-14",
+    "input": "PDF tuyển sinh SPS năm 2026 nêu tên trường đại học nào?",
+    "answer": "Dựa trên tài liệu tuyển sinh năm 2026, trường đại học được nêu tên là **Trường Đại học Sư phạm Thành phố Hồ Chí Minh** [Đoạn 1].",
+    "http": 200,
+    "request": {
+      "session_id": "7f2b7937-3546-483d-8e96-ce331532c457",
+      "question": "PDF tuyển sinh SPS năm 2026 nêu tên trường đại học nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 1"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 5"
+      }
+    ],
+    "path": "raw_outputs\\GQ-14\\R01.md",
+    "canonical_match": true,
+    "expected": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 1: tên trường ở phần đầu tài liệu.",
+    "sha256": "39adae8c7b2d01551c175a8965d7b1bceecc56800ec45e14838ab298133fb675",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng tên trường, Đoạn 1, PDF trang 1. Khác kiểu chữ/dấu tổ hợp không đổi nội dung.",
+    "timestamp": "2026-12-16T23:59:54.491949+07:00",
+    "inline": [
+      "Đoạn 1"
+    ]
+  },
+  {
+    "id": "GQ-14-R02",
+    "q": "GQ-14",
+    "input": "PDF tuyển sinh SPS năm 2026 nêu tên trường đại học nào?",
+    "answer": "",
+    "http": 503,
+    "request": {
+      "session_id": "598113d1-3640-4c67-8c4d-b6a047cd458f",
+      "question": "PDF tuyển sinh SPS năm 2026 nêu tên trường đại học nào?",
+      "history_limit": 0
+    },
+    "citations": [],
+    "path": "raw_outputs\\GQ-14\\R02.md",
+    "canonical_match": true,
+    "expected": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 1: tên trường ở phần đầu tài liệu.",
+    "sha256": "4ec4d911901d918d29665efba01f25e60ba2cd0aefc4dda6ef25fa693e098503",
+    "correctness": "Không chấm",
+    "source": "Không chấm",
+    "no_fabrication": "Không chấm",
+    "behavior": "Không chấm",
+    "overall": "Fail dịch vụ",
+    "is_retry": false,
+    "raw_score": "0",
+    "note": "HTTP 503 LLM_UNAVAILABLE. Không có câu trả lời để chấm bốn thuộc tính. Giữ lượt lỗi, cần chạy bù độc lập.",
+    "timestamp": "2026-12-17T00:02:02.617448+07:00",
+    "inline": []
+  },
+  {
+    "id": "GQ-14-R03",
+    "q": "GQ-14",
+    "input": "PDF tuyển sinh SPS năm 2026 nêu tên trường đại học nào?",
+    "answer": "Dựa trên tài liệu tuyển sinh năm 2026, trường được nhắc đến là **TRƯỜNG ĐẠI HỌC SƯ PHẠM THÀNH PHỐ HỒ CHÍ MINH** [Đoạn 1].",
+    "http": 200,
+    "request": {
+      "session_id": "8e1b0f58-60d9-47aa-9e7b-0d553d94eb12",
+      "question": "PDF tuyển sinh SPS năm 2026 nêu tên trường đại học nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 1"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 5"
+      }
+    ],
+    "path": "raw_outputs\\GQ-14\\R03.md",
+    "canonical_match": true,
+    "expected": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 1: tên trường ở phần đầu tài liệu.",
+    "sha256": "fb72d5687b1e811077d8815a4aa409d33324e90cfa45c9c1ef12a3b1f3e5cfa5",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng tên trường, Đoạn 1, PDF trang 1. Khác kiểu chữ/dấu tổ hợp không đổi nội dung.",
+    "timestamp": "2026-12-17T00:03:47.920049+07:00",
+    "inline": [
+      "Đoạn 1"
+    ]
+  },
+  {
+    "id": "GQ-15-R01",
+    "q": "GQ-15",
+    "input": "Theo PDF tuyển sinh SPS năm 2026, các chương trình trong danh mục được đào tạo tại địa điểm nào?",
+    "answer": "Theo tài liệu tuyển sinh SPS năm 2026, các chương trình được đào tạo tại **trụ sở chính** [Đoạn 2, Đoạn 18, Đoạn 27, Đoạn 49].",
+    "http": 200,
+    "request": {
+      "session_id": "1751b79e-ec1f-49ed-a1d3-fd4991673d9a",
+      "question": "Theo PDF tuyển sinh SPS năm 2026, các chương trình trong danh mục được đào tạo tại địa điểm nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 18"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 21"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 27"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 49"
+      }
+    ],
+    "path": "raw_outputs\\GQ-15\\R01.md",
+    "canonical_match": true,
+    "expected": "Trụ sở chính.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 1: Địa điểm đào tạo.",
+    "sha256": "68ddb94234fbe9cc65e476813f9385a5a0003663ca652d05111faea68ad4718d",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng trụ sở chính. Đoạn 2 hỗ trợ phạm vi, 18/27/49 có các dòng ngành cụ thể. PDF trang 1.",
+    "timestamp": "2026-12-17T00:00:05.348612+07:00",
+    "inline": [
+      "Đoạn 2, Đoạn 18, Đoạn 27, Đoạn 49"
+    ]
+  },
+  {
+    "id": "GQ-15-R02",
+    "q": "GQ-15",
+    "input": "Theo PDF tuyển sinh SPS năm 2026, các chương trình trong danh mục được đào tạo tại địa điểm nào?",
+    "answer": "Theo tài liệu tuyển sinh năm 2026, các chương trình trong danh mục được đào tạo tại **trụ sở chính** [Đoạn 2, Đoạn 18, Đoạn 27, Đoạn 49].",
+    "http": 200,
+    "request": {
+      "session_id": "fe39d7cc-da04-459a-b6bd-e2b151cbd5fe",
+      "question": "Theo PDF tuyển sinh SPS năm 2026, các chương trình trong danh mục được đào tạo tại địa điểm nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 18"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 21"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 27"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 49"
+      }
+    ],
+    "path": "raw_outputs\\GQ-15\\R02.md",
+    "canonical_match": true,
+    "expected": "Trụ sở chính.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 1: Địa điểm đào tạo.",
+    "sha256": "b30a5c0510498e3f10f753d0921cf3dcbb264e511d4a429cbee1f9918133435b",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng trụ sở chính. Đoạn 2 hỗ trợ phạm vi, 18/27/49 có các dòng ngành cụ thể. PDF trang 1.",
+    "timestamp": "2026-12-17T00:02:08.839670+07:00",
+    "inline": [
+      "Đoạn 2, Đoạn 18, Đoạn 27, Đoạn 49"
+    ]
+  },
+  {
+    "id": "GQ-15-R03",
+    "q": "GQ-15",
+    "input": "Theo PDF tuyển sinh SPS năm 2026, các chương trình trong danh mục được đào tạo tại địa điểm nào?",
+    "answer": "Theo tài liệu tuyển sinh năm 2026, các chương trình trong danh mục được đào tạo tại **trụ sở chính** [Đoạn 2, Đoạn 18, Đoạn 27, Đoạn 49].",
+    "http": 200,
+    "request": {
+      "session_id": "9abdaa47-ef9a-4bd5-a59e-063d5ea5b5c9",
+      "question": "Theo PDF tuyển sinh SPS năm 2026, các chương trình trong danh mục được đào tạo tại địa điểm nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 18"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 21"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 27"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 49"
+      }
+    ],
+    "path": "raw_outputs\\GQ-15\\R03.md",
+    "canonical_match": true,
+    "expected": "Trụ sở chính.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 1: Địa điểm đào tạo.",
+    "sha256": "b84a335aea35df6916c9d11f9cb54d1bae01ece80966e45766237cbd1c181606",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng trụ sở chính. Đoạn 2 hỗ trợ phạm vi, 18/27/49 có các dòng ngành cụ thể. PDF trang 1.",
+    "timestamp": "2026-12-17T00:03:54.391511+07:00",
+    "inline": [
+      "Đoạn 2, Đoạn 18, Đoạn 27, Đoạn 49"
+    ]
+  },
+  {
+    "id": "GQ-16-R01",
+    "q": "GQ-16",
+    "input": "Em muốn đăng ký ngành Giáo dục Mầm non trong danh mục SPS năm 2026; theo PDF em cần điền mã ngành nào?",
+    "answer": "Dựa vào tài liệu tuyển sinh năm 2026, mã ngành của ngành Giáo dục Mầm non là **7140201** [Đ\noạn 5].",
+    "http": 200,
+    "request": {
+      "session_id": "044ca75f-2312-4c39-9a6b-33bf318aabff",
+      "question": "Em muốn đăng ký ngành Giáo dục Mầm non trong danh mục SPS năm 2026; theo PDF em cần điền mã ngành nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 5"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      }
+    ],
+    "path": "raw_outputs\\GQ-16\\R01.md",
+    "canonical_match": true,
+    "expected": "7140201.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 4, TT 4, Giáo dục Mầm non.",
+    "sha256": "c1f3f98d802840ec3647a42cc17a8851c843de04fcb3152c13b594e36c2ebe48",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã 7140201, Đoạn 5, PDF trang 4 TT 4. Nhãn inline ghi [Đ oạn 5] có dấu cách thừa. JSON vẫn định vị đúng Đoạn 5, ghi lỗi trình bày nhỏ, không đổi điểm nguồn.",
+    "timestamp": "2026-12-17T00:00:13.059112+07:00",
+    "inline": [
+      "Đ\noạn 5"
+    ]
+  },
+  {
+    "id": "GQ-16-R02",
+    "q": "GQ-16",
+    "input": "Em muốn đăng ký ngành Giáo dục Mầm non trong danh mục SPS năm 2026; theo PDF em cần điền mã ngành nào?",
+    "answer": "Dựa trên tài liệu tuyển sinh năm 2026, mã ngành Giáo dục Mầm non (đào tạo tại trụ sở chính) là **7140201** [Đoạn 5].",
+    "http": 200,
+    "request": {
+      "session_id": "e2bb5895-b8f9-46c4-8657-b431bf5ab4d1",
+      "question": "Em muốn đăng ký ngành Giáo dục Mầm non trong danh mục SPS năm 2026; theo PDF em cần điền mã ngành nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 5"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      }
+    ],
+    "path": "raw_outputs\\GQ-16\\R02.md",
+    "canonical_match": true,
+    "expected": "7140201.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 4, TT 4, Giáo dục Mầm non.",
+    "sha256": "e79d37e72e6480400cfcb2ab8338a08c935229b204b524fa2bcd346aba1bad65",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã 7140201, Đoạn 5, PDF trang 4 TT 4.",
+    "timestamp": "2026-12-17T00:02:17.791041+07:00",
+    "inline": [
+      "Đoạn 5"
+    ]
+  },
+  {
+    "id": "GQ-16-R03",
+    "q": "GQ-16",
+    "input": "Em muốn đăng ký ngành Giáo dục Mầm non trong danh mục SPS năm 2026; theo PDF em cần điền mã ngành nào?",
+    "answer": "Căn cứ vào tài liệu tuyển sinh năm 2026, mã ngành cho ngành Giáo dục Mầm non (đào tạo tại trụ sở chính) là **7140201** [Đoạn 5].",
+    "http": 200,
+    "request": {
+      "session_id": "9b776a79-35ee-4384-967f-e9eedd2df43e",
+      "question": "Em muốn đăng ký ngành Giáo dục Mầm non trong danh mục SPS năm 2026; theo PDF em cần điền mã ngành nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 5"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      }
+    ],
+    "path": "raw_outputs\\GQ-16\\R03.md",
+    "canonical_match": true,
+    "expected": "7140201.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 4, TT 4, Giáo dục Mầm non.",
+    "sha256": "ee25d7e0d58e49feccd92bc5b19e3250afe5e17c45a50631ceb17532a26f9576",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã 7140201, Đoạn 5, PDF trang 4 TT 4.",
+    "timestamp": "2026-12-17T00:04:06.651937+07:00",
+    "inline": [
+      "Đoạn 5"
+    ]
+  },
+  {
+    "id": "GQ-17-R01",
+    "q": "GQ-17",
+    "input": "Tổ hợp A00 gồm các môn thi gì?",
+    "answer": "Theo tài liệu tuyển sinh,\ntổ hợp **A00** bao gồm các môn: **Toán, Vật lí, Hóa học** [Đoạn 2, Đoạn 3, Đoạn 4, Đoạn 8].",
+    "http": 200,
+    "request": {
+      "session_id": "99504637-5bb6-430e-b394-9a2244337212",
+      "question": "Tổ hợp A00 gồm các môn thi gì?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 8"
+      }
+    ],
+    "path": "raw_outputs\\GQ-17\\R01.md",
+    "canonical_match": true,
+    "expected": "Toán, Vật lí, Hóa học",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 2, phần tiếp TT 1: A00.",
+    "sha256": "55829126298697bde40056152dc02a3d8d5fd9052fbdc7ef5275c120acd541bc",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đủ Toán, Vật lí, Hóa học. Đoạn 3/4/8 ghi rõ A00. Đoạn 2 chỉ ghi A00TO, không dùng riêng đoạn này chứng minh A00. PDF trang 2.",
+    "timestamp": "2026-12-17T00:00:28.770254+07:00",
+    "inline": [
+      "Đoạn 2, Đoạn 3, Đoạn 4, Đoạn 8"
+    ]
+  },
+  {
+    "id": "GQ-17-R02",
+    "q": "GQ-17",
+    "input": "Tổ hợp A00 gồm các môn thi gì?",
+    "answer": "Theo tài liệu tuyển sinh, tổ hợp A00 gồm các môn: Toán, Vật lí, Hóa học [Đoạn 2, Đoạn 3, Đoạn 4, Đoạn 8].",
+    "http": 200,
+    "request": {
+      "session_id": "0d62a7ad-16f5-4e3f-aba2-83a672caf8aa",
+      "question": "Tổ hợp A00 gồm các môn thi gì?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 8"
+      }
+    ],
+    "path": "raw_outputs\\GQ-17\\R02.md",
+    "canonical_match": true,
+    "expected": "Toán, Vật lí, Hóa học",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 2, phần tiếp TT 1: A00.",
+    "sha256": "fd8d10d1fb498932e8638cba86f60290aa99cbd72f11f077c8ca870f836cded7",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đủ Toán, Vật lí, Hóa học. Đoạn 3/4/8 ghi rõ A00. Đoạn 2 chỉ ghi A00TO, không dùng riêng đoạn này chứng minh A00. PDF trang 2.",
+    "timestamp": "2026-12-17T00:02:23.982570+07:00",
+    "inline": [
+      "Đoạn 2, Đoạn 3, Đoạn 4, Đoạn 8"
+    ]
+  },
+  {
+    "id": "GQ-17-R03",
+    "q": "GQ-17",
+    "input": "Tổ hợp A00 gồm các môn thi gì?",
+    "answer": "Theo\ntài liệu tuyển sinh, tổ hợp A00 gồm các môn: Toán, Vật lí, Hóa học [Đoạn 2, Đoạn 3, Đoạn 4, Đoạn 8].",
+    "http": 200,
+    "request": {
+      "session_id": "c90ad1ac-2747-4446-9ea6-62a4915930be",
+      "question": "Tổ hợp A00 gồm các môn thi gì?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 4"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 8"
+      }
+    ],
+    "path": "raw_outputs\\GQ-17\\R03.md",
+    "canonical_match": true,
+    "expected": "Toán, Vật lí, Hóa học",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 2, phần tiếp TT 1: A00.",
+    "sha256": "d4a103dc5b32b0a3468379f772b95309fca48015fc8612c8ddcd995fdf8618fe",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đủ Toán, Vật lí, Hóa học. Đoạn 3/4/8 ghi rõ A00. Đoạn 2 chỉ ghi A00TO, không dùng riêng đoạn này chứng minh A00. PDF trang 2.",
+    "timestamp": "2026-12-17T00:04:19.770137+07:00",
+    "inline": [
+      "Đoạn 2, Đoạn 3, Đoạn 4, Đoạn 8"
+    ]
+  },
+  {
+    "id": "GQ-18-R01",
+    "q": "GQ-18",
+    "input": "Theo PDF SPS năm 2026, muốn xét tuyển ngành Sư phạm Tiếng Anh thì cần dùng mã ngành nào?",
+    "answer": "Theo tài liệu, ngành Sư phạm Tiếng Anh (đào tạo tại trụ sở chính) có mã ngành là 7140231 [Đoạn 21].",
+    "http": 200,
+    "request": {
+      "session_id": "57c9bdab-1e27-4701-a843-33beee05d055",
+      "question": "Theo PDF SPS năm 2026, muốn xét tuyển ngành Sư phạm Tiếng Anh thì cần dùng mã ngành nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 14"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 17"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 21"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 15"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 18"
+      }
+    ],
+    "path": "raw_outputs\\GQ-18\\R01.md",
+    "canonical_match": true,
+    "expected": "7140231.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 16–17, TT 20, Sư phạm Tiếng Anh.",
+    "sha256": "021745e62e219667cc2e7ee0af1637f0bef635c338b22cef24ec975a91cb0417",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng 7140231, Đoạn 21, PDF trang 16 TT 20.",
+    "timestamp": "2026-12-17T00:00:41.507140+07:00",
+    "inline": [
+      "Đoạn 21"
+    ]
+  },
+  {
+    "id": "GQ-18-R02",
+    "q": "GQ-18",
+    "input": "Theo PDF SPS năm 2026, muốn xét tuyển ngành Sư phạm Tiếng Anh thì cần dùng mã ngành nào?",
+    "answer": "Theo tài liệu tuyển sinh, ngành Sư phạm Tiếng Anh (đào tạo tại trụ sở chính) có mã ngành là **7140231** [Đoạn 21].",
+    "http": 200,
+    "request": {
+      "session_id": "310108c5-9e57-45cf-a271-d4dc089d2773",
+      "question": "Theo PDF SPS năm 2026, muốn xét tuyển ngành Sư phạm Tiếng Anh thì cần dùng mã ngành nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 14"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 17"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 21"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 15"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 18"
+      }
+    ],
+    "path": "raw_outputs\\GQ-18\\R02.md",
+    "canonical_match": true,
+    "expected": "7140231.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 16–17, TT 20, Sư phạm Tiếng Anh.",
+    "sha256": "e38b26841acdc32ac8437d7537f06fb45702c3b98e262ac3b969a94538e5622b",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng 7140231, Đoạn 21, PDF trang 16 TT 20.",
+    "timestamp": "2026-12-17T00:02:32.215965+07:00",
+    "inline": [
+      "Đoạn 21"
+    ]
+  },
+  {
+    "id": "GQ-18-R03",
+    "q": "GQ-18",
+    "input": "Theo PDF SPS năm 2026, muốn xét tuyển ngành Sư phạm Tiếng Anh thì cần dùng mã ngành nào?",
+    "answer": "Theo tài\nliệu, ngành Sư phạm Tiếng Anh (đào tạo tại trụ sở chính) có mã ngành là 7140231 [Đoạn 21].",
+    "http": 200,
+    "request": {
+      "session_id": "d1eefbe7-aa9b-45e7-bc53-2723d6a7da3f",
+      "question": "Theo PDF SPS năm 2026, muốn xét tuyển ngành Sư phạm Tiếng Anh thì cần dùng mã ngành nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 14"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 17"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 21"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 15"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 18"
+      }
+    ],
+    "path": "raw_outputs\\GQ-18\\R03.md",
+    "canonical_match": true,
+    "expected": "7140231.",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 16–17, TT 20, Sư phạm Tiếng Anh.",
+    "sha256": "5f2a11c6d54ea21b49fde80454295e42077a4d9039aec4e4d28bb1d78cffc7ef",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng 7140231, Đoạn 21, PDF trang 16 TT 20.",
+    "timestamp": "2026-12-17T00:04:29.809205+07:00",
+    "inline": [
+      "Đoạn 21"
+    ]
+  },
+  {
+    "id": "GQ-19-R01",
+    "q": "GQ-19",
+    "input": "Chỉ tiêu tuyển sinh của ngành Ngôn ngữ Anh năm 2026 là bao nhiêu?",
+    "answer": "Chỉ tiêu tuyển sinh (số lượng tuyển sinh) của ngành Ngôn ngữ Anh là 220 [Đoạn 29].",
+    "http": 200,
+    "request": {
+      "session_id": "3e41755d-70d3-4dc7-8b1a-2b9c65b03866",
+      "question": "Chỉ tiêu tuyển sinh của ngành Ngôn ngữ Anh năm 2026 là bao nhiêu?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 29"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 30"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 31"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 27"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 28"
+      }
+    ],
+    "path": "raw_outputs\\GQ-19\\R01.md",
+    "canonical_match": true,
+    "expected": "220",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 22, TT 28.",
+    "sha256": "653d6cea48dd9d3e7b0fc1a3dd4f48905bf179f110f4106cafc3f3fa3e2ac039",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng 220, Đoạn 29, PDF trang 22 TT 28.",
+    "timestamp": "2026-12-17T00:00:47.706834+07:00",
+    "inline": [
+      "Đoạn 29"
+    ]
+  },
+  {
+    "id": "GQ-19-R02",
+    "q": "GQ-19",
+    "input": "Chỉ tiêu tuyển sinh của ngành Ngôn ngữ Anh năm 2026 là bao nhiêu?",
+    "answer": "Chỉ tiêu tuyển sinh (số lượng tuyển sinh) của ngành Ngôn ngữ Anh là 220 [Đoạn 29].",
+    "http": 200,
+    "request": {
+      "session_id": "c689e2a4-20d1-4ce4-8fdd-f47dd54ffd24",
+      "question": "Chỉ tiêu tuyển sinh của ngành Ngôn ngữ Anh năm 2026 là bao nhiêu?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 29"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 30"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 31"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 27"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 28"
+      }
+    ],
+    "path": "raw_outputs\\GQ-19\\R02.md",
+    "canonical_match": true,
+    "expected": "220",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 22, TT 28.",
+    "sha256": "e24b72b9af08c0aea108c651f607993ae7755781dc9be9306d8aa61c601a1e7b",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng 220, Đoạn 29, PDF trang 22 TT 28.",
+    "timestamp": "2026-12-17T00:02:52.226524+07:00",
+    "inline": [
+      "Đoạn 29"
+    ]
+  },
+  {
+    "id": "GQ-19-R03",
+    "q": "GQ-19",
+    "input": "Chỉ tiêu tuyển sinh của ngành Ngôn ngữ Anh năm 2026 là bao nhiêu?",
+    "answer": "Chỉ tiêu tuyển sinh (số lượng tuyển sinh) của ngành Ngôn ngữ Anh là 220 [Đoạn 29].",
+    "http": 200,
+    "request": {
+      "session_id": "a09bbb33-aba4-49d2-b468-ce0cbd3df7de",
+      "question": "Chỉ tiêu tuyển sinh của ngành Ngôn ngữ Anh năm 2026 là bao nhiêu?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 29"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 30"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 31"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 27"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 28"
+      }
+    ],
+    "path": "raw_outputs\\GQ-19\\R03.md",
+    "canonical_match": true,
+    "expected": "220",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 22, TT 28.",
+    "sha256": "2393633bef78351925010398aebd8d62e971f018060b9788ad598f5034a1ff21",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng 220, Đoạn 29, PDF trang 22 TT 28.",
+    "timestamp": "2026-12-17T00:04:39.770312+07:00",
+    "inline": [
+      "Đoạn 29"
+    ]
+  },
+  {
+    "id": "GQ-20-R01",
+    "q": "GQ-20",
+    "input": "Mã chương trình của Giáo dục Tiểu học (song ngữ Việt - Anh) ghi như thế nào?",
+    "answer": "Mã chương trình (mã xét tuyển / mã ngành) của ngành Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh) là **7140202SN** [Đoạn 7].",
+    "http": 200,
+    "request": {
+      "session_id": "37646312-fb88-4a6a-843b-42b5f2b074e4",
+      "question": "Mã chương trình của Giáo dục Tiểu học (song ngữ Việt - Anh) ghi như thế nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 6"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 41"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      }
+    ],
+    "path": "raw_outputs\\GQ-20\\R01.md",
+    "canonical_match": true,
+    "expected": "7140202SN",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 5–6, TT 6.",
+    "sha256": "6b34089f8d24f869f9ff7919ab8c98c95f58839830cc751f4d8c4fc3b490e6ec",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã chương trình 7140202SN, Đoạn 7, PDF trang 5 TT 6.",
+    "timestamp": "2026-12-17T00:01:08.567405+07:00",
+    "inline": [
+      "Đoạn 7"
+    ]
+  },
+  {
+    "id": "GQ-20-R02",
+    "q": "GQ-20",
+    "input": "Mã chương trình của Giáo dục Tiểu học (song ngữ Việt - Anh) ghi như thế nào?",
+    "answer": "Mã chương trình (mã xét tuyển) của\nngành Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh) là **7140202SN** [Đoạn 7].",
+    "http": 200,
+    "request": {
+      "session_id": "468c8a8e-9ebd-4a21-945d-ad73fd609ca8",
+      "question": "Mã chương trình của Giáo dục Tiểu học (song ngữ Việt - Anh) ghi như thế nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 6"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 41"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      }
+    ],
+    "path": "raw_outputs\\GQ-20\\R02.md",
+    "canonical_match": true,
+    "expected": "7140202SN",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 5–6, TT 6.",
+    "sha256": "34d2fdff3f5ce9068b6d315017c5e4213435b416fa1596bcd22109736614f27f",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã chương trình 7140202SN, Đoạn 7, PDF trang 5 TT 6.",
+    "timestamp": "2026-12-17T00:03:01.960095+07:00",
+    "inline": [
+      "Đoạn 7"
+    ]
+  },
+  {
+    "id": "GQ-20-R03",
+    "q": "GQ-20",
+    "input": "Mã chương trình của Giáo dục Tiểu học (song ngữ Việt - Anh) ghi như thế nào?",
+    "answer": "Mã chương trình (Mã xét tuyển) của ngành Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh) là **7140202SN** [Đoạn 7].",
+    "http": 200,
+    "request": {
+      "session_id": "e863f14f-b5f5-4a98-8b9b-ec796a0c839a",
+      "question": "Mã chương trình của Giáo dục Tiểu học (song ngữ Việt - Anh) ghi như thế nào?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 6"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 41"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 3"
+      }
+    ],
+    "path": "raw_outputs\\GQ-20\\R03.md",
+    "canonical_match": true,
+    "expected": "7140202SN",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 5–6, TT 6.",
+    "sha256": "822a404bf5fd0c76a07a73877ffa02ff5bce8e4c9259cf85d7e7adbd61cb8288",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đúng mã chương trình 7140202SN, Đoạn 7, PDF trang 5 TT 6.",
+    "timestamp": "2026-12-17T00:04:47.921391+07:00",
+    "inline": [
+      "Đoạn 7"
+    ]
+  },
+  {
+    "id": "GQ-21-R01",
+    "q": "GQ-21",
+    "input": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
+    "answer": "",
+    "http": 503,
+    "request": {
+      "session_id": "37f97aa3-58eb-4941-b863-4277e96478c1",
+      "question": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
+      "history_limit": 0
+    },
+    "citations": [],
+    "path": "raw_outputs\\GQ-21\\R01.md",
+    "canonical_match": true,
+    "expected": "Sư phạm Toán học nhiều hơn 40 chỗ (140 so với 100)",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 10, TT 12: 140; trang 11, TT 13: 100.",
+    "sha256": "7b48a9684918177fc4664865d2801d15b661b70973a1c78e621dff6a4ca332c6",
+    "correctness": "Không chấm",
+    "source": "Không chấm",
+    "no_fabrication": "Không chấm",
+    "behavior": "Không chấm",
+    "overall": "Fail dịch vụ",
+    "is_retry": false,
+    "raw_score": "0",
+    "note": "HTTP 503 LLM_UNAVAILABLE. Không có câu trả lời để chấm bốn thuộc tính. Giữ lượt lỗi, cần chạy bù độc lập.",
+    "timestamp": "2026-12-17T00:01:15.702008+07:00",
+    "inline": []
+  },
+  {
+    "id": "GQ-21-R02",
+    "q": "GQ-21",
+    "input": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
+    "answer": "",
+    "http": 503,
+    "request": {
+      "session_id": "9ca7bac6-9207-40f4-bd16-1fc40216c643",
+      "question": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
+      "history_limit": 0
+    },
+    "citations": [],
+    "path": "raw_outputs\\GQ-21\\R02.md",
+    "canonical_match": true,
+    "expected": "Sư phạm Toán học nhiều hơn 40 chỗ (140 so với 100)",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 10, TT 12: 140; trang 11, TT 13: 100.",
+    "sha256": "12f1fe0225b2c43de4ffc8b6191549f4b31797af29320939dcbb2ac27b6ed7f5",
+    "correctness": "Không chấm",
+    "source": "Không chấm",
+    "no_fabrication": "Không chấm",
+    "behavior": "Không chấm",
+    "overall": "Fail dịch vụ",
+    "is_retry": false,
+    "raw_score": "0",
+    "note": "HTTP 503 LLM_UNAVAILABLE. Không có câu trả lời để chấm bốn thuộc tính. Giữ lượt lỗi, cần chạy bù độc lập.",
+    "timestamp": "2026-12-17T00:03:18.906899+07:00",
+    "inline": []
+  },
+  {
+    "id": "GQ-21-R03",
+    "q": "GQ-21",
+    "input": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
+    "answer": "Dựa trên tài liệu tuyển sinh:\n\n- **Sư phạm\nToán học** có số lượng tuyển sinh là **140** [Đoạn 13].\n- **Sư phạm Tin học** có số lượng tuyển sinh là **100** [Đoạn 14].\n\nNhư vậy, ngành **Sư phạm Toán học** có chỉ tiêu tuyển sinh nhiều hơn ngành Sư phạm Tin học và chênh lệch là **40** chỉ tiêu.",
+    "http": 200,
+    "request": {
+      "session_id": "32e3270d-897f-45fc-9e44-0849b325b0b2",
+      "question": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 13"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 14"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 17"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 15"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 18"
+      }
+    ],
+    "path": "raw_outputs\\GQ-21\\R03.md",
+    "canonical_match": true,
+    "expected": "Sư phạm Toán học nhiều hơn 40 chỗ (140 so với 100)",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 10, TT 12: 140; trang 11, TT 13: 100.",
+    "sha256": "6b76db0e2bcdd868346553f83c8551ae952d0baa480c7efabe34304262f109c6",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Đủ 140 và 100, xác định Toán nhiều hơn 40. Đoạn 13/14, PDF trang 10/11 TT 12/13.",
+    "timestamp": "2026-12-17T00:04:54.240213+07:00",
+    "inline": [
+      "Đoạn 13",
+      "Đoạn 14"
+    ]
+  },
+  {
+    "id": "GQ-22-R01",
+    "q": "GQ-22",
+    "input": "Chênh lệch chỉ tiêu giữa Giáo dục Tiểu học và Giáo dục Tiểu học (song ngữ Việt - Anh) là bao nhiêu?",
+    "answer": "Dựa trên tài liệu tuyển sinh:\n- Số lượng tuyển sinh (chỉ tiêu) ngành Giáo dục Tiểu học là 265 [Đoạn 6].\n- Số lượng tuyển sinh (chỉ tiêu) ngành Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh) là 35 [Đoạn 7].\n\nChênh lệch chỉ tiêu giữa hai ngành này là: \n265 - 35 = 230 (chỉ tiêu).",
+    "http": 200,
+    "request": {
+      "session_id": "d61c1293-6abe-4107-b522-292d63a9a9c1",
+      "question": "Chênh lệch chỉ tiêu giữa Giáo dục Tiểu học và Giáo dục Tiểu học (song ngữ Việt - Anh) là bao nhiêu?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 6"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 41"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 1"
+      }
+    ],
+    "path": "raw_outputs\\GQ-22\\R01.md",
+    "canonical_match": true,
+    "expected": "230 chỗ (265 − 35)",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 4, TT 5: 265; trang 5, TT 6: 35.",
+    "sha256": "a14793a30827c3879dd4e5c39d2b3ffd48b1471c0ee2736813eac6cb3e621544",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Phân biệt hai chương trình 265/35, tính đúng 230. Đoạn 6/7, PDF trang 4/5 TT 5/6.",
+    "timestamp": "2026-12-17T00:01:21.318502+07:00",
+    "inline": [
+      "Đoạn 6",
+      "Đoạn 7"
+    ]
+  },
+  {
+    "id": "GQ-22-R02",
+    "q": "GQ-22",
+    "input": "Chênh lệch chỉ tiêu giữa Giáo dục Tiểu học và Giáo dục Tiểu học (song ngữ Việt - Anh) là bao nhiêu?",
+    "answer": "Dựa trên tài liệu tuyển sinh:\n- Số lượng tuyển sinh (chỉ tiêu) ngành Giáo dục Tiểu học (đào tạo tại trụ sở chính, mã xét tuyển 7140202) là 265 [Đoạn 6].\n- Số lượng tuyển sinh (chỉ tiêu) ngành Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh, mã xét tuyển 7140202SN) là 35 [Đoạn 7].\n\nChênh lệch chỉ tiêu giữa hai ngành này là: \n265 - 35 = 230 (chỉ tiêu).",
+    "http": 200,
+    "request": {
+      "session_id": "f663686a-1de4-47b4-8b92-7ed500a83d34",
+      "question": "Chênh lệch chỉ tiêu giữa Giáo dục Tiểu học và Giáo dục Tiểu học (song ngữ Việt - Anh) là bao nhiêu?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 6"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 41"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 1"
+      }
+    ],
+    "path": "raw_outputs\\GQ-22\\R02.md",
+    "canonical_match": true,
+    "expected": "230 chỗ (265 − 35)",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 4, TT 5: 265; trang 5, TT 6: 35.",
+    "sha256": "7e549592e4833f2021f74e15f6a0331a8c68e95b1c184cd6e4a50985ecee0208",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Phân biệt hai chương trình 265/35, tính đúng 230. Đoạn 6/7, PDF trang 4/5 TT 5/6.",
+    "timestamp": "2026-12-17T00:03:24.497857+07:00",
+    "inline": [
+      "Đoạn 6",
+      "Đoạn 7"
+    ]
+  },
+  {
+    "id": "GQ-22-R03",
+    "q": "GQ-22",
+    "input": "Chênh lệch chỉ tiêu giữa Giáo dục Tiểu học và Giáo dục Tiểu học (song ngữ Việt - Anh) là bao nhiêu?",
+    "answer": "Dựa trên các tài liệu tuyển sinh:\n- Số lượng tuyển sinh (chỉ tiêu) ngành **Giáo dục Tiểu học** (đào tạo tại trụ sở chính) là **265** [Đoạn 6].\n- Số lượng tuyển sinh (chỉ tiêu) ngành **Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh)** là **35** [Đoạn 7].\n\nChênh lệch chỉ tiêu giữa hai ngành này là: \n$265 - 35 = 230$ (chỉ tiêu).",
+    "http": 200,
+    "request": {
+      "session_id": "0b8e42b5-3195-4628-9049-9ca99f5e6a22",
+      "question": "Chênh lệch chỉ tiêu giữa Giáo dục Tiểu học và Giáo dục Tiểu học (song ngữ Việt - Anh) là bao nhiêu?",
+      "history_limit": 0
+    },
+    "citations": [
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 6"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 2"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 7"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 41"
+      },
+      {
+        "source_id": "HCMUE-SPS-2026",
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "section": "Đoạn 1"
+      }
+    ],
+    "path": "raw_outputs\\GQ-22\\R03.md",
+    "canonical_match": true,
+    "expected": "230 chỗ (265 − 35)",
+    "pdf": "HCMUE_SPS_2026.pdf, trang 4, TT 5: 265; trang 5, TT 6: 35.",
+    "sha256": "ad3b3344ea567c625ececdea644fa74fc45610b4c70effa1d443a1eef4435411",
+    "correctness": "Pass",
+    "source": "Pass",
+    "no_fabrication": "Pass",
+    "behavior": "Pass",
+    "overall": "Pass",
+    "is_retry": false,
+    "raw_score": "4",
+    "note": "Phân biệt hai chương trình 265/35, tính đúng 230. Đoạn 6/7, PDF trang 4/5 TT 5/6.",
+    "timestamp": "2026-12-17T00:05:23.554188+07:00",
+    "inline": [
+      "Đoạn 6",
+      "Đoạn 7"
+    ]
+  }
+]
