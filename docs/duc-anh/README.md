@@ -1,6 +1,6 @@
 # Bàn giao kiểm thử của Đức Anh
 
-Cập nhật ngày 18/12/2026. Bản xem trước, chờ Đức Anh duyệt trước khi đăng GitHub.
+Cập nhật ngày 18/12/2026. Đã được Đức Anh duyệt và đăng lên GitHub.
 
 ## Kết quả đã có minh chứng
 
@@ -18,17 +18,17 @@ Cập nhật ngày 18/12/2026. Bản xem trước, chờ Đức Anh duyệt trư
 
 Mở TongKet. Dòng 24–28 đối chiếu ca có xác nhận chạy tay. Dòng 45–56 và 59–91 là 33 lượt của Đức Anh. Dòng 100–135 là 30 lượt Lâm và ghi chú nguồn. Dòng 138–142 tổng hợp hai tập. Dòng 145–156 thống kê GQ-34…43.
 
-TestCase cột K là kết quả theo log ban đầu. Cột Q–T dành cho lượt người dùng xác nhận, hiện có TC-DA-001. RTM ghi ca liên kết và mức minh chứng. BaoCaoLoi giữ hai issue GitHub #28/#29, còn bốn DA-AI là bản nháp chưa đăng. RuiRo và UocLuong giữ nguyên mẫu.
+TestCase cột K là kết quả theo log ban đầu. Cột Q–T dành cho lượt người dùng xác nhận, hiện có TC-DA-001. RTM ghi ca liên kết và mức minh chứng. BaoCaoLoi giữ hai issue GitHub #28/#29, bốn DA-AI trong Excel là bản chụp khi duyệt, đã được tạo thành issue #31–#34 theo liên kết bên dưới. RuiRo và UocLuong giữ nguyên mẫu.
 
 Tất cả hyperlink cũ trong Excel được giữ. Một số minh chứng mới hiển thị dưới dạng đường dẫn tương đối. Giữ các thư mục cùng cấp với Excel để tra file.
 
-## Hồ sơ xem trước
+## Hồ sơ bàn giao
 
 - [Excel](HoSoKiemThu_DucAnh.xlsx).
 - [Review 33 lượt](AI/REVIEW_33_LUOT.md).
 - [Review 30 lượt Lâm](AI_Lam_vong2/REVIEW.md).
 - [Rà yêu cầu và RTM](ThietKe/Review_SRS_RTM.md).
-- [Bốn bug report chuẩn bị đăng](DuThaoIssue/).
+- [Bản nội dung bốn bug report đã duyệt](DuThaoIssue/).
 - [Danh sách thay đổi GitHub](XEM_TRUOC_GITHUB.md).
 
 ## Phần nhóm cần bàn giao tiếp
@@ -42,3 +42,13 @@ Bộ này hoàn tất phần rà soát và tổng hợp hiện có của Đức 
 Tỷ lệ chung tính theo bốn thuộc tính áp dụng, không cộng điểm 0–4 giữa hai bảng chấm. Tập của Đức Anh dùng ứng dụng cục bộ và đã ghi modelVersion từ nhà cung cấp. Tập của Lâm dùng website, chỉ quan sát được mode=gemini. /health không công bố tên model.
 
 Các tệp JSON response/context, request và thời điểm được giữ nguyên. HCMUE_SPS_2026.pdf là căn cứ nội dung. SRS 1.2 trong ThietKe là bản làm việc, các câu hỏi làm rõ vẫn được ghi trong review. Bản báo cáo Google Docs không được thay đổi trong lần chuẩn bị này.
+
+
+## Các issue lỗi đã tạo
+
+- [[DA-AI-01] Không trả lời được mã tuyển sinh và tên trường dù có trong tài liệu](https://github.com/Supzxjee/Nhom1_KTPM/issues/31)
+- [[DA-AI-02] Không xác định được tổng 48 mục theo TT trong danh mục tuyển sinh](https://github.com/Supzxjee/Nhom1_KTPM/issues/32)
+- [[DA-AI-03] Câu trả lời dẫn Đoạn 20 ngoài ngữ cảnh và danh sách nguồn của lượt chạy](https://github.com/Supzxjee/Nhom1_KTPM/issues/33)
+- [[DA-AI-04] Chưa hỏi làm rõ ngành khi câu hỏi chỉ nêu tiếng Anh](https://github.com/Supzxjee/Nhom1_KTPM/issues/34)
+
+Các tệp `XEM_TRUOC_GITHUB.md`, `DuThaoIssue/`, `manifest_github.json` và `SHA256.txt` lưu bản đã duyệt trước khi đăng. README này cập nhật trạng thái xuất bản. Nội dung và hash của các minh chứng được giữ nguyên.
