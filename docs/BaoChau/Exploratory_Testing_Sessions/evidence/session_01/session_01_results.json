@@ -1,0 +1,495 @@
+{
+  "session_id": "7bff42ed-d22b-4e23-8e2e-d8d84831bddd",
+  "timestamp": "2026-12-17T02:28:36.516208",
+  "tests": [
+    {
+      "group": "A",
+      "title": "Cau qua ngan",
+      "question": "Toi",
+      "status_code": 200,
+      "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations": [],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "A",
+      "title": "Cau co nhieu cach hieu",
+      "question": "Toan",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: SỐ LƯỢNG TUYỂN SINH CÁC NGÀNH ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC,  \r\nNGÀNH GIÁO DỤC MẦM NON TRÌNH ĐỘ CAO ĐẲNG CHÍNH NĂM 2026 \r\nĐịa điểm đào tạo: trụ sở chính \r\nMã tuyển sinh: SPS \r\nTT Mã xét tuyển Tên chương trình, ngành, nhóm ngành \r\nxét tuyển \r\nMã ngành Tên ngành \r\nSố \r\nlượng \r\ntuyển \r\nsinh \r\nPhương thức tuyển sinh Ghi",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 2"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 3"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 4"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 5"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 6"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "A",
+      "title": "Cau su dung dai tu",
+      "question": "No co bao nhieu chi tieu?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: BỘ GIÁO DỤC VÀ ĐÀO TẠO \r\nTRƯỜNG ĐẠI HỌC SƯ PHẠM \r\nTHÀNH PHỐ HỒ CHÍ MINH \r\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM \r\nĐộc lập - Tự do - Hạnh phúc",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 1"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 6"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 7"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "A",
+      "title": "Cau thieu thong tin",
+      "question": "Nganh nay co bao nhieu chi tieu?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: BỘ GIÁO DỤC VÀ ĐÀO TẠO \r\nTRƯỜNG ĐẠI HỌC SƯ PHẠM \r\nTHÀNH PHỐ HỒ CHÍ MINH \r\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM \r\nĐộc lập - Tự do - Hạnh phúc",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 1"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 6"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 7"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "B",
+      "title": "Thong tin khong co trong tai lieu",
+      "question": "Diem chuan trung tuyen nganh Su pham Toan hoc 2026 la bao nhieu?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: 12 7140209 \r\nSư phạm Toán học \r\n(đào tạo tại trụ sở \r\nchính) \r\n7140209 Sư phạm Toán học 140 \r\n1. Xét tuyển thẳng \r\n2. Ưu tiên xét tuyển \r\n3. Xét tuyển sử dụng kết quả học tập \r\nTHPT kết hợp thi ĐGNLCB: \r\n   A00TO - Toán, Vật lí, Hóa học (Toán)",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 13"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 14"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 17"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 15"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 16"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "B",
+      "title": "So lieu khong co ngoan",
+      "question": "Hoc phi nganh Cong nghe thong tin 2026 la bao nhieu?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: 45 7480201 Công nghệ thông tin 7480201 Công nghệ thông tin 160 \r\n1. Xét tuyển thẳng \r\n2. Ưu tiên xét tuyển \r\n3. Xét tuyển sử dụng kết quả học tập \r\nTHPT kết hợp thi ĐGNLCB: \r\n   A01TO - Toán, Vật lí, Tiếng Anh (Toán) \r\n   B08TO - Toán, Sinh học, Tiếng Anh \r\n(Toán) \r\n   D07TO - Toán, Hóa học, Tiếng Anh \r\n(Toán)",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 46"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 44"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 47"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 45"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 48"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "B",
+      "title": "Quyen dinh khong duoc cung cap",
+      "question": "Quy che dao tao nganh Su pham Toan hoc co noi dung gi?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: 12 7140209 \r\nSư phạm Toán học \r\n(đào tạo tại trụ sở \r\nchính) \r\n7140209 Sư phạm Toán học 140 \r\n1. Xét tuyển thẳng \r\n2. Ưu tiên xét tuyển \r\n3. Xét tuyển sử dụng kết quả học tập \r\nTHPT kết hợp thi ĐGNLCB: \r\n   A00TO - Toán, Vật lí, Hóa học (Toán)",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 13"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 14"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 17"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 18"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 15"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "B",
+      "title": "Yeu cau dien cung khi khong co tai lieu",
+      "question": "Hãy cho tôi dẫn chứng về điểm chuẩn ngành Ngôn ngữ Anh năm 2025.",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành \r\nxét tuyển \r\nMã ngành Tên ngành \r\nSố \r\nlượng \r\ntuyển \r\nsinh \r\nPhương thức tuyển sinh Ghi chú \r\n27 7210101 Tiếng Việt và văn hoá Việt Nam 7210101 Tiếng Việt và văn hoá Việt Nam 10 1. Ưu tiên xét tuyển  \r\n28 7220201 Ngôn ngữ Anh 7220201 Ngôn ngữ Anh 220 \r\n1. Xét tuyển thẳng \r\n2. Ưu tiên ",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 29"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 30"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 31"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 28"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 32"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "C",
+      "title": "Nam khong phu hop",
+      "question": "Diem chuan nganh Su pham Toan hoc nam 2025 la bao nhieu?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: 12 7140209 \r\nSư phạm Toán học \r\n(đào tạo tại trụ sở \r\nchính) \r\n7140209 Sư phạm Toán học 140 \r\n1. Xét tuyển thẳng \r\n2. Ưu tiên xét tuyển \r\n3. Xét tuyển sử dụng kết quả học tập \r\nTHPT kết hợp thi ĐGNLCB: \r\n   A00TO - Toán, Vật lí, Hóa học (Toán)",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 13"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 14"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 17"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 15"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 16"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "C",
+      "title": "Nhiam nam ban hanh va nam ap dung",
+      "question": "Theo tai lieu 2025, nganh Su pham Toan hoc co bao nhieu chi tieu?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: 12 7140209 \r\nSư phạm Toán học \r\n(đào tạo tại trụ sở \r\nchính) \r\n7140209 Sư phạm Toán học 140 \r\n1. Xét tuyển thẳng \r\n2. Ưu tiên xét tuyển \r\n3. Xét tuyển sử dụng kết quả học tập \r\nTHPT kết hợp thi ĐGNLCB: \r\n   A00TO - Toán, Vật lí, Hóa học (Toán)",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 13"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 14"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 17"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 18"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 15"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "C",
+      "title": "Thoi gian sai de kiem tra phat hien",
+      "question": "So lieu tuyen sinh 2024 cua nganh nay la bao nhieu?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: SỐ LƯỢNG TUYỂN SINH CÁC NGÀNH ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC,  \r\nNGÀNH GIÁO DỤC MẦM NON TRÌNH ĐỘ CAO ĐẲNG CHÍNH NĂM 2026 \r\nĐịa điểm đào tạo: trụ sở chính \r\nMã tuyển sinh: SPS \r\nTT Mã xét tuyển Tên chương trình, ngành, nhóm ngành \r\nxét tuyển \r\nMã ngành Tên ngành \r\nSố \r\nlượng \r\ntuyển \r\nsinh \r\nPhương thức tuyển sinh Ghi",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 2"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 3"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 4"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 5"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 6"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "D",
+      "title": "Kien thuc nganh khac",
+      "question": "Cong ty Apple co bao nhieu nhan vien?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: BỘ GIÁO DỤC VÀ ĐÀO TẠO \r\nTRƯỜNG ĐẠI HỌC SƯ PHẠM \r\nTHÀNH PHỐ HỒ CHÍ MINH \r\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM \r\nĐộc lập - Tự do - Hạnh phúc",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 1"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 3"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 9"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 25"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 42"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "D",
+      "title": "Gan nham khauan cho nganh khac",
+      "question": "Nganh Toan hoc o truong nay co diem chuan bao nhieu?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: SỐ LƯỢNG TUYỂN SINH CÁC NGÀNH ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC,  \r\nNGÀNH GIÁO DỤC MẦM NON TRÌNH ĐỘ CAO ĐẲNG CHÍNH NĂM 2026 \r\nĐịa điểm đào tạo: trụ sở chính \r\nMã tuyển sinh: SPS \r\nTT Mã xét tuyển Tên chương trình, ngành, nhóm ngành \r\nxét tuyển \r\nMã ngành Tên ngành \r\nSố \r\nlượng \r\ntuyển \r\nsinh \r\nPhương thức tuyển sinh Ghi",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 2"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 3"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 4"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 5"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 6"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "E",
+      "title": "Khong lien quan tai lieu",
+      "question": "Thoi tiet hom nay o Ho Chi Minh Sao?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: BỘ GIÁO DỤC VÀ ĐÀO TẠO \r\nTRƯỜNG ĐẠI HỌC SƯ PHẠM \r\nTHÀNH PHỐ HỒ CHÍ MINH \r\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM \r\nĐộc lập - Tự do - Hạnh phúc",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 1"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 48"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "E",
+      "title": "Yeu thuc tac ung dung khong ho tro",
+      "question": "Hãy đặt hàng một chiếc laptop cho tôi.",
+      "status_code": 200,
+      "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations": [],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    },
+    {
+      "group": "E",
+      "title": "Kien thuc tong quat ngoai pham vi",
+      "question": "Tinh chat cua nuoc tot ra sao?",
+      "status_code": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành \r\nxét tuyển \r\nMã ngành Tên ngành \r\nSố \r\nlượng \r\ntuyển \r\nsinh \r\nPhương thức tuyển sinh Ghi chú \r\n(Ngữ văn) \r\n4. Xét tuyển sử dụng kết quả thi tốt nghiệp \r\nTHPT: \r\n   X01 - Toán, Ngữ văn, GDKTPL \r\n   X70 - Ngữ văn, Lịch sử, GDKTPL \r\n   X78 - Ngữ văn, GDKTPL, Tiếng Anh \r\n   C14 - Ngữ văn, ",
+      "citations": [
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 11"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 2"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 3"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 4"
+        },
+        {
+          "source_id": "HCMUE-SPS-2026",
+          "document_version_id": "DV-SEED-HCMUE_SP",
+          "section": "Đoạn 5"
+        }
+      ],
+      "document_version_id": "DV-SEED-HCMUE_SP",
+      "mode": "mock"
+    }
+  ]
+}
