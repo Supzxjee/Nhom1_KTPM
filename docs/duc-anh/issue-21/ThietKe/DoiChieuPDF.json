@@ -1,0 +1,44 @@
+{
+  "pages": 39,
+  "pdf_sha256": "0569b6284548f5e82fd38d83e77033d507fd6a4d3414dc676151d26395efbabd",
+  "reference_pages": [
+    1,
+    5,
+    6,
+    14,
+    15,
+    17,
+    18,
+    19,
+    22,
+    24,
+    25,
+    35,
+    36
+  ],
+  "search_normalization": "NFC and collapsed whitespace across all 39 pages",
+  "term_occurrences": {
+    "học phí": [],
+    "Suzuki": [],
+    "điểm chuẩn": [],
+    "khuôn viên": [],
+    "7140203": [
+      6
+    ],
+    "7140219": [
+      15
+    ],
+    "7140246": [
+      19
+    ],
+    "7140232": [
+      17
+    ],
+    "7140234": [
+      18
+    ],
+    "7140202SN": [
+      5
+    ]
+  }
+}

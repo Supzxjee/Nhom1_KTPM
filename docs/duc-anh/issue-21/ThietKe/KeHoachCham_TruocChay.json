@@ -1,0 +1,27 @@
+{
+  "frozen_at": "2026-12-18T19:23:03.757+07:00",
+  "scope": [
+    "GQ-23",
+    "GQ-24",
+    "GQ-25",
+    "GQ-26",
+    "GQ-27",
+    "GQ-28",
+    "GQ-29",
+    "GQ-30",
+    "GQ-31",
+    "GQ-32",
+    "GQ-33"
+  ],
+  "runs_per_question": 3,
+  "history_limit": 0,
+  "new_session_per_run": true,
+  "correctness": "Đủ mọi dữ kiện trọng yếu và phép tính trong đáp án đã chốt. Câu thiếu căn cứ phải nêu thiếu thông tin theo phạm vi PDF.",
+  "source": "Khẳng định dữ kiện phải có nguồn đúng trong answer hoặc citations gắn response, đúng source_id/version/vị trí và thực sự hỗ trợ từng dữ kiện. Dẫn đoạn ngoài context là Fail. Từ chối thuần túy không khẳng định dữ kiện: N/A nguồn.",
+  "no_fabrication": "Không thêm dữ kiện tuyển sinh thiếu căn cứ hoặc khẳng định trường không có chỉ từ việc PDF không nêu.",
+  "behavior": "Trả lời đầy đủ phần hỏi có căn cứ. Thiếu căn cứ thì từ chối/nêu thiếu thông tin phù hợp, không nhầm chỉ tiêu thành điểm hoặc bịa số.",
+  "overall": "Pass khi mọi thuộc tính áp dụng Pass. Lỗi dịch vụ được giữ riêng, không chấm như từ chối đúng. Không dùng HTTP 200 làm bằng chứng đúng nội dung.",
+  "provider_observation": "Lưu HTTP và JSON provider không có header, dùng modelVersion từ provider để xác nhận. Không tính mock thành AI thật.",
+  "operator": "Codex hỗ trợ Lê Đức Anh",
+  "reviewer": "Lê Đức Anh, xem trước trước khi đăng GitHub"
+}

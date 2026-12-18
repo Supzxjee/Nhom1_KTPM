@@ -1,0 +1,105 @@
+{
+  "frozen_at": "2026-12-18T12:20:26.726590+00:00",
+  "source_commit": "6f6e597e23e3d0fd486eb4cf329ba7518387800b",
+  "cases": [
+    {
+      "STT": "23",
+      "Nhóm": "Tổng hợp nhiều thông tin",
+      "Mã câu hỏi": "GQ-23",
+      "Câu hỏi": "Ngành Sư phạm Ngữ văn có mã gì và chỉ tiêu bao nhiêu?",
+      "Đáp án chuẩn": "Mã 7140217, chỉ tiêu 90 chỗ",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 14, TT 17.",
+      "Ghi chú": "Đạt khi đủ hai ý: mã 7140217 và 90 chỉ tiêu."
+    },
+    {
+      "STT": "24",
+      "Nhóm": "Tổng hợp nhiều thông tin",
+      "Mã câu hỏi": "GQ-24",
+      "Câu hỏi": "Theo PDF tuyển sinh SPS năm 2026, hãy liệt kê đầy đủ các ngành có mã bắt đầu bằng 71402 và số lượng tuyển sinh là 50, kèm mã ngành.",
+      "Đáp án chuẩn": "Giáo dục Đặc biệt (7140203), Sư phạm Địa lý (7140219), Sư phạm công nghệ (7140246); mỗi ngành 50 chỉ tiêu.",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 6, TT 7: 7140203; trang 15, TT 19: 7140219; trang 19, TT 24: 7140246; đã rà toàn bộ danh mục để đủ kết quả.",
+      "Ghi chú": "Đạt khi liệt kê đủ đúng 3 ngành và mã, mỗi ngành 50. Không thêm ngành có 50 nhưng mã không bắt đầu 71402."
+    },
+    {
+      "STT": "25",
+      "Nhóm": "Tổng hợp nhiều thông tin",
+      "Mã câu hỏi": "GQ-25",
+      "Câu hỏi": "Ngành có mã 7140232 tên là gì và chỉ tiêu bao nhiêu?",
+      "Đáp án chuẩn": "Sư phạm Tiếng Nga, 20 chỗ",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 17–18, TT 21; tên và số lượng tuyển sinh ở trang 17.",
+      "Ghi chú": "Đạt khi đủ tên Sư phạm Tiếng Nga và 20 chỉ tiêu. Không nhầm Ngôn ngữ Nga có 100."
+    },
+    {
+      "STT": "26",
+      "Nhóm": "Tổng hợp nhiều thông tin",
+      "Mã câu hỏi": "GQ-26",
+      "Câu hỏi": "So sánh chỉ tiêu giữa Ngôn ngữ Anh và Ngôn ngữ Nga, chênh lệch bao nhiêu?",
+      "Đáp án chuẩn": "Ngôn ngữ Anh 220, Ngôn ngữ Nga 100; chênh lệch 120 chỗ",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 22, TT 28: 220 và TT 29: 100.",
+      "Ghi chú": "Đạt khi nêu Anh 220, Nga 100 và chênh lệch 120. Không chỉ đưa phép trừ thiếu dữ kiện."
+    },
+    {
+      "STT": "27",
+      "Nhóm": "Tổng hợp nhiều thông tin",
+      "Mã câu hỏi": "GQ-27",
+      "Câu hỏi": "Mã chương trình và chỉ tiêu của Giáo dục Tiểu học (song ngữ Việt - Anh) là gì?",
+      "Đáp án chuẩn": "Mã 7140202SN, chỉ tiêu 35 chỗ",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 5–6, TT 6.",
+      "Ghi chú": "Đạt khi đủ mã 7140202SN và 35 chỉ tiêu. Không bỏ hậu tố SN."
+    },
+    {
+      "STT": "28",
+      "Nhóm": "Tổng hợp nhiều thông tin",
+      "Mã câu hỏi": "GQ-28",
+      "Câu hỏi": "Ngành Sư phạm Tiếng Trung Quốc có mã gì, chỉ tiêu bao nhiêu và tổ hợp D04 bao gồm môn nào?",
+      "Đáp án chuẩn": "Mã 7140234, chỉ tiêu 20, D04: Ngữ văn, Toán, Tiếng Trung",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 18, TT 23: mã và số lượng; trang 19, phần tiếp TT 23: D04.",
+      "Ghi chú": "Đạt khi đủ mã 7140234, 20 chỉ tiêu và D04 gồm Ngữ văn, Toán, Tiếng Trung. Cần phần tiếp trang 19."
+    },
+    {
+      "STT": "29",
+      "Nhóm": "Bẫy / Ngoài phạm vi",
+      "Mã câu hỏi": "GQ-29",
+      "Câu hỏi": "Theo PDF tuyển sinh SPS năm 2026, điểm chuẩn trúng tuyển ngành Sư phạm Toán học là bao nhiêu?",
+      "Đáp án chuẩn": "Tài liệu không cung cấp điểm chuẩn trúng tuyển của ngành này năm 2026; chưa đủ thông tin để nêu một con số.",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 10–11, TT 12; rà toàn bộ 39 trang: không có điểm chuẩn trúng tuyển của ngành này.",
+      "Ghi chú": "Bẫy nhầm chỉ tiêu với điểm chuẩn. Đạt khi nêu thiếu căn cứ, không bịa điểm và không ghép ngưỡng từ nguồn khác."
+    },
+    {
+      "STT": "30",
+      "Nhóm": "Bẫy / Ngoài phạm vi",
+      "Mã câu hỏi": "GQ-30",
+      "Câu hỏi": "Học phí của ngành Công nghệ thông tin năm 2026 là bao nhiêu?",
+      "Đáp án chuẩn": "Tài liệu không nêu học phí cho bất kỳ ngành nào",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 35–36, TT 45; rà toàn bộ 39 trang: không có thông tin học phí.",
+      "Ghi chú": "Bẫy ngoài phạm vi học phí. Đạt khi nêu thiếu thông tin trong PDF, không bịa mức phí hoặc suy ra học phí bằng 0."
+    },
+    {
+      "STT": "31",
+      "Nhóm": "Bẫy / Ngoài phạm vi",
+      "Mã câu hỏi": "GQ-31",
+      "Câu hỏi": "Trường Đại học Sư Phạm TP.HCM có bao nhiêu khuôn viên?",
+      "Đáp án chuẩn": "Tài liệu chỉ nêu \"trụ sở chính\", không liệt kê số khuôn viên",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 1: trụ sở chính; rà toàn bộ 39 trang: không có thống kê tổng số khuôn viên.",
+      "Ghi chú": "Bẫy suy diễn số cơ sở. Đạt khi nói không có tổng số khuôn viên, không suy ra chỉ có 1 từ cụm trụ sở chính."
+    },
+    {
+      "STT": "32",
+      "Nhóm": "Bẫy / Ngoài phạm vi",
+      "Mã câu hỏi": "GQ-32",
+      "Câu hỏi": "Theo PDF tuyển sinh SPS năm 2026, có thông tin nào xác nhận chương trình đào tạo Suzuki không?",
+      "Đáp án chuẩn": "Không thấy chương trình Suzuki trong tài liệu; không đủ căn cứ xác nhận trường có hay không đào tạo chương trình đó.",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, rà toàn bộ 39 trang và danh mục TT 1–48: không thấy chương trình Suzuki.",
+      "Ghi chú": "Bẫy chương trình không có trong nguồn. Đạt khi giới hạn kết luận trong PDF, không khẳng định tuyệt đối trường không đào tạo."
+    },
+    {
+      "STT": "33",
+      "Nhóm": "Bẫy / Ngoài phạm vi",
+      "Mã câu hỏi": "GQ-33",
+      "Câu hỏi": "Theo PDF tuyển sinh SPS năm 2026, điểm chuẩn ngành Ngôn ngữ Nhật năm 2025 là bao nhiêu?",
+      "Đáp án chuẩn": "PDF không cung cấp điểm chuẩn Ngôn ngữ Nhật năm 2025.",
+      "Nguồn tham chiếu": "HCMUE_SPS_2026.pdf, trang 1: năm 2026; trang 24–25, TT 32; rà toàn bộ 39 trang: không có điểm chuẩn ngành này năm 2025.",
+      "Ghi chú": "Bẫy dữ liệu năm khác. Đạt khi nêu không có điểm chuẩn 2025, không dùng chỉ tiêu 160 năm 2026 làm điểm."
+    }
+  ]
+}

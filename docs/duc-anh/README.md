@@ -72,3 +72,11 @@ Các số liệu 68 ca và Excel bàn giao phía trên giữ bản chụp trư�
 
 Đức Anh tiếp nhận phần môi trường và CI. [Hồ sơ #12](issue-12/README.md) có kết quả cài môi trường sạch, 73 test ứng dụng đạt, 14 kiểm tra HTTP đạt, các script dùng chung với CI và [mẫu khảo sát của 3 thành viên](issue-12/MauKhaoSat/KhaoSat_3ThanhVien.md). Workflow mới tạo JUnit/coverage, quét tệp theo dõi và upload artifact. Kết quả chạy GitHub sau xuất bản được ghi trong issue #12. Các nhật ký khảo sát cá nhân chờ thành viên tự thực hiện và điền.
 
+
+
+## Bổ sung kiểm thử AI GQ-23…33 — issue #21
+
+Đức Anh tiếp nhận phần việc trước đây giao Thảo, Codex hỗ trợ thực thi và chấm. [Hồ sơ #21](issue-21/README.md) có 33 lượt chính bằng Gemini thật: 29 Pass, 3 Fail nội dung ở GQ-24 và một lỗi dịch vụ GQ-29. Có thêm lượt GQ-29-R1 thành công, giữ nguyên log 503 gốc. Tổng 34 log, đủ ba phản hồi AI để chấm cho mỗi câu. [Bảng chấm](issue-21/BangCham.csv), input/output provider, prompt, nguồn và phiên bản đều được lưu. Lỗi GQ-24 thiếu Sư phạm công nghệ 7140246 được bàn giao theo DA-AI-05.
+
+Các số liệu AI 63 lượt và Excel bàn giao phía trên giữ bản chụp trước bổ sung #21. Hồ sơ #21 được lưu riêng để đối chiếu, chưa cộng lại vào Excel tổng trong lần đăng này.
+
