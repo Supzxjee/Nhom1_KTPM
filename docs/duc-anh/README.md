@@ -33,7 +33,7 @@ Tất cả hyperlink cũ trong Excel được giữ. Một số minh chứng m�
 
 ## Phần nhóm cần bàn giao tiếp
 
-Còn thiếu 13 TC-SESSION của Thảo và 66 lượt GQ-12…33 của Châu/Thảo. Chưa có đủ nhật ký hai phiên thăm dò, hồ sơ hộp trắng, retest trước/sau sửa và 5 Whys. Hai lỗi #28/#29 vẫn mở theo lần kiểm tra GitHub.
+Đã bổ sung hồ sơ 13 TC-SESSION tại [issue #17](issue-17/README.md). Còn thiếu 66 lượt GQ-12…33 của Châu/Thảo. Chưa có đủ nhật ký hai phiên thăm dò, hồ sơ hộp trắng, retest trước/sau sửa và 5 Whys. Hai lỗi #28/#29 vẫn mở theo lần kiểm tra GitHub.
 
 Bộ này hoàn tất phần rà soát và tổng hợp hiện có của Đức Anh. Việc nhận bàn giao và tổng hợp toàn nhóm tiếp tục theo các mã còn thiếu. Không điền Actual thay người thực hiện.
 
@@ -52,3 +52,11 @@ Các tệp JSON response/context, request và thời điểm được giữ nguy
 - [[DA-AI-04] Chưa hỏi làm rõ ngành khi câu hỏi chỉ nêu tiếng Anh](https://github.com/Supzxjee/Nhom1_KTPM/issues/34)
 
 Các tệp `XEM_TRUOC_GITHUB.md`, `DuThaoIssue/`, `manifest_github.json` và `SHA256.txt` lưu bản đã duyệt trước khi đăng. README này cập nhật trạng thái xuất bản. Nội dung và hash của các minh chứng được giữ nguyên.
+
+
+## Bổ sung hồ sơ issue #17
+
+Đức Anh đã nhận làm bổ sung phần phiên, lịch sử và đăng nhập. [Hồ sơ #17](issue-17/README.md) có 13 ca TC-SESSION-001…013 đạt ở đợt API cục bộ, kèm 8 kiểm tra UI xác nhận xóa đạt cho cùng ca 008. Có [Excel riêng](issue-17/HoSo_SESSION_17.xlsx), log request/response, ảnh UI và snapshot dữ liệu. Codex thực thi hỗ trợ Đức Anh, dùng DB QA tạm và mô hình mock. Không cộng phần UI thành ca thứ 14 hay ghi thành 13 lượt sinh viên tự chạy tay.
+
+Các số liệu 68 ca và Excel bàn giao phía trên giữ bản chụp trước bổ sung #17. Hồ sơ bổ sung được lưu riêng để đối chiếu.
+

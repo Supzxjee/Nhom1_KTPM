@@ -1,0 +1,36 @@
+{
+  "started_at": "2026-12-18T10:58:11.706346+07:00",
+  "ended_at": "2026-12-18T10:58:14.787830+07:00",
+  "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "fastapi": "0.162.7",
+    "httpx": "0.28.1",
+    "pydantic": "2.14.3",
+    "starlette": "1.10.0",
+    "python-dotenv": "1.2.4",
+    "pypdf": "6.21.4"
+  },
+  "execution": "TestClient ASGI cục bộ, DB tạm riêng từng ca, mô hình mock, có spy tại ranh giới answer",
+  "production_requests": 0,
+  "provider_requests": 0,
+  "manual_cases_executed": 0,
+  "operator": "Codex hỗ trợ Lê Đức Anh",
+  "real_credentials_used": false,
+  "source_files": {
+    "requirements.txt": "25de813ca1fcda3a6aa38cfeaeee81357b687a63c61c0b706eceedb001e51829",
+    "app/config.py": "0871d1698672c5a26d4157f9888b754445f1f7cf520924cac16745d214d79e94",
+    "app/database.py": "9239b998a608ba761997482e5ee33386da7a4f9a547df741239af75265d2f279",
+    "app/index.html": "f9517f781e351379b2173d7bba66de13fac11e24015f5016eef6bd20c260468e",
+    "app/llm.py": "91663ccdd54cbde06e703344ebcdb87c02d206858668660320c391a9e9db46ed",
+    "app/main.py": "06a747fa930c2c5c05c91c3212df6c8eaea506192ba69c805aad6b0546bc83d5",
+    "app/retrieval.py": "cf5b859721792b5446536f585e43b5acb44c167a7d199b894e6cb7e5d029b1f0",
+    "app/validators.py": "8f1dca4570888b74c3192206f50f372a32c96243c34069a5cc7b604f3d034af3",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/golden_questions_TEMPLATE.csv": "a5dfae1dc0aba8a85bb1da2669c6e76e2e757993842b1d2a7de1f07ec5e888d8",
+    "data/HCMUE_SPS_2026.txt": "fdc467cd5036e87d0444e170bc7ec595d45beefa9eb8fc8e874f5f7946861f1c",
+    "data/majors_2026_HCMUE_SPS_DU_THAO.csv": "e69b9f27693dac91213bebdba17a745d0dbec5c0a50583a62b25a6fb5a0aea8f",
+    "data/source_manifest_HCMUE_2026.csv": "983d5b376dbd1f21efda9147b433764c10e1b27f538fc819b90a4ab7cbed420c",
+    "data/source_sample_TEST_ONLY.txt": "d0b74368567b757bdcefa3014c3e3fee5e0218461617e7369ab49ce286238d71"
+  }
+}

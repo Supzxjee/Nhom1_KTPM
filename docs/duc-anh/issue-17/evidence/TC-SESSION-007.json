@@ -1,0 +1,1791 @@
+{
+  "id": "TC-SESSION-007",
+  "title": "Mặc định 5, giới hạn 10 và ít tin hơn giới hạn",
+  "requirements": "FR-04.04; VAL-04",
+  "priority": "Medium",
+  "preconditions": "Mỗi lượt con dùng phiên riêng. Tài khoản nhóm thử đã bật, DB tạm riêng cho ca, nguồn QA tổng hợp active.",
+  "steps": "Chuẩn bị 8 tin rồi bỏ history_limit, chuẩn bị 12 tin rồi đặt 10, chuẩn bị 2 tin rồi đặt 10.",
+  "expected": "Ba chat 200. history lần lượt đúng 5, 10 và 2 tin cuối theo thứ tự cũ→mới. Không thêm tin giả khi số tin cũ ít hơn giới hạn.",
+  "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
+  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "reviewer": "Lê Đức Anh",
+  "manual_status": "Not Run",
+  "started_at": "2026-12-18T10:58:13.336919+07:00",
+  "ended_at": "2026-12-18T10:58:13.747154+07:00",
+  "status": "Pass",
+  "checks": [
+    {
+      "assertion": "Chuẩn bị nguồn QA 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Chuẩn bị verify 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chuẩn bị activate 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Giới hạn None, đúng 5 tin",
+      "passed": true,
+      "actual": 5
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Giới hạn không xóa lịch sử",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Giới hạn 10, đúng 10 tin",
+      "passed": true,
+      "actual": 10
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Giới hạn không xóa lịch sử",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chat HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Giới hạn 10, đúng 2 tin",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Giới hạn không xóa lịch sử",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "requests": [
+    {
+      "time": "2026-12-18T10:58:13.390324+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": "qa_source.txt",
+      "status": 201,
+      "elapsed_ms": 13.359,
+      "response": {
+        "version_id": "DV-27EFFB5869BE",
+        "status": "draft",
+        "source_id": "QA-SESSION-17",
+        "note": "Chưa được xác minh bởi quản trị viên."
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 137
+    },
+    {
+      "time": "2026-12-18T10:58:13.406798+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents/DV-27EFFB5869BE/verify",
+      "auth_mode": "valid",
+      "json": {
+        "confirmed": true
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 16.44,
+      "response": {
+        "version_id": "DV-27EFFB5869BE",
+        "status": "verified",
+        "note": "Được quản trị viên xác nhận; hệ thống không tự xác thực độ đúng của nguồn."
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 167
+    },
+    {
+      "time": "2026-12-18T10:58:13.418865+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents/DV-27EFFB5869BE/activate",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 12.049,
+      "response": {
+        "version_id": "DV-27EFFB5869BE",
+        "status": "active"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 50
+    },
+    {
+      "time": "2026-12-18T10:58:13.430145+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.244,
+      "response": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:13.446417+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "question": "Sư phạm Toán học lượt N4-1",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 16.251,
+      "response": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.463547+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "question": "Sư phạm Toán học lượt N4-2",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 17.077,
+      "response": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.479549+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "question": "Sư phạm Toán học lượt N4-3",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 15.968,
+      "response": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.495495+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "question": "Sư phạm Toán học lượt N4-4",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 15.911,
+      "response": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.505204+07:00",
+      "method": "GET",
+      "url": "/api/sessions/d07ced96-b784-4d20-b771-e8d66aef9e1d/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 9.664,
+      "response": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "messages": [
+          {
+            "message_id": "9e1a7b38-87f1-4405-b2c5-b810a8346211",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N4-1",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "48ae0e6e-cf75-4929-90cb-b3548e62a019",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "4f1c5d63-488a-409d-8492-0a93cf3fda13",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N4-2",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "967633fc-e430-4319-95af-d3a220fb6365",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "1a7d953e-2dc2-4836-bad3-6f86db056d03",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N4-3",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "784a623e-f27e-4760-948a-1dab6b47cdf5",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "38c01511-affe-4e7f-9fdc-565bf743a749",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N4-4",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "99a3a0de-47da-4e23-9b3d-42484dfce51b",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          }
+        ]
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 3930
+    },
+    {
+      "time": "2026-12-18T10:58:13.520608+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "question": "Sư phạm Toán học kiểm tra mặc định"
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 15.309,
+      "response": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.530259+07:00",
+      "method": "GET",
+      "url": "/api/sessions/d07ced96-b784-4d20-b771-e8d66aef9e1d/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 9.586,
+      "response": {
+        "session_id": "d07ced96-b784-4d20-b771-e8d66aef9e1d",
+        "messages": [
+          {
+            "message_id": "9e1a7b38-87f1-4405-b2c5-b810a8346211",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N4-1",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "48ae0e6e-cf75-4929-90cb-b3548e62a019",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "4f1c5d63-488a-409d-8492-0a93cf3fda13",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N4-2",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "967633fc-e430-4319-95af-d3a220fb6365",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "1a7d953e-2dc2-4836-bad3-6f86db056d03",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N4-3",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "784a623e-f27e-4760-948a-1dab6b47cdf5",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "38c01511-affe-4e7f-9fdc-565bf743a749",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N4-4",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "99a3a0de-47da-4e23-9b3d-42484dfce51b",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "189d42fd-cadd-4683-b97d-17a174b70af9",
+            "role": "user",
+            "content": "Sư phạm Toán học kiểm tra mặc định",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "f1f9c649-2f5e-4182-ade1-9447db26ce95",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          }
+        ]
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 4908
+    },
+    {
+      "time": "2026-12-18T10:58:13.540440+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 10.008,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:13.559206+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "question": "Sư phạm Toán học lượt N6-1",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 18.741,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.577402+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "question": "Sư phạm Toán học lượt N6-2",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 18.146,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.594252+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "question": "Sư phạm Toán học lượt N6-3",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 16.807,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.609976+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "question": "Sư phạm Toán học lượt N6-4",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 15.684,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.630160+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "question": "Sư phạm Toán học lượt N6-5",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 20.156,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.650453+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "question": "Sư phạm Toán học lượt N6-6",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 20.229,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.660135+07:00",
+      "method": "GET",
+      "url": "/api/sessions/f3ae6834-24e7-4dbf-9ec2-07d6d13bce22/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 9.644,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "messages": [
+          {
+            "message_id": "30c7f66d-f439-4995-9f96-b833381e298e",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-1",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "4deab249-8e74-4501-88dd-3b4a5d9fb69c",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "459df5aa-b50d-418d-b001-a81292ce692e",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-2",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "a7368704-8598-4285-bd74-979c7f617dc9",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "0fabfa12-7dbd-4aee-b160-6e4e359a2050",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-3",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "66c09bc7-b008-4dd2-ac78-3ad88f89ab88",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "0f898a82-86d3-4eec-b20d-7aac1e22d8ba",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-4",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "2b3793fa-05d7-46ef-bed4-fd1525107fa8",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "bd99657d-2100-461c-a8b6-a9775335353c",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-5",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "307bd232-8397-48c5-a33a-4aaf0c2f5950",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "83bfd5d3-e686-4a90-9c5b-9c9fe703831f",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-6",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "2fd599e7-7140-4b65-be8f-a4ec5cc3fdbb",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          }
+        ]
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 5862
+    },
+    {
+      "time": "2026-12-18T10:58:13.675443+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "question": "Sư phạm Toán học kiểm tra mặc định",
+        "history_limit": 10
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 15.204,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.685532+07:00",
+      "method": "GET",
+      "url": "/api/sessions/f3ae6834-24e7-4dbf-9ec2-07d6d13bce22/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 9.993,
+      "response": {
+        "session_id": "f3ae6834-24e7-4dbf-9ec2-07d6d13bce22",
+        "messages": [
+          {
+            "message_id": "30c7f66d-f439-4995-9f96-b833381e298e",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-1",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "4deab249-8e74-4501-88dd-3b4a5d9fb69c",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "459df5aa-b50d-418d-b001-a81292ce692e",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-2",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "a7368704-8598-4285-bd74-979c7f617dc9",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "0fabfa12-7dbd-4aee-b160-6e4e359a2050",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-3",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "66c09bc7-b008-4dd2-ac78-3ad88f89ab88",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "0f898a82-86d3-4eec-b20d-7aac1e22d8ba",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-4",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "2b3793fa-05d7-46ef-bed4-fd1525107fa8",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "bd99657d-2100-461c-a8b6-a9775335353c",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-5",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "307bd232-8397-48c5-a33a-4aaf0c2f5950",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "83bfd5d3-e686-4a90-9c5b-9c9fe703831f",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N6-6",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "2fd599e7-7140-4b65-be8f-a4ec5cc3fdbb",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "93641d8f-8a99-4503-8ff8-502def72011e",
+            "role": "user",
+            "content": "Sư phạm Toán học kiểm tra mặc định",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "a9357923-2f5c-4b3b-9dba-b265c8569ff6",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          }
+        ]
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 6840
+    },
+    {
+      "time": "2026-12-18T10:58:13.695993+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 10.346,
+      "response": {
+        "session_id": "226abaf9-6fa0-4735-9d3a-7fa8a0f2377e"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:13.711535+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "226abaf9-6fa0-4735-9d3a-7fa8a0f2377e",
+        "question": "Sư phạm Toán học lượt N1-1",
+        "history_limit": 0
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 15.517,
+      "response": {
+        "session_id": "226abaf9-6fa0-4735-9d3a-7fa8a0f2377e",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.720469+07:00",
+      "method": "GET",
+      "url": "/api/sessions/226abaf9-6fa0-4735-9d3a-7fa8a0f2377e/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 8.889,
+      "response": {
+        "session_id": "226abaf9-6fa0-4735-9d3a-7fa8a0f2377e",
+        "messages": [
+          {
+            "message_id": "19ecedb3-861f-4b95-ac23-16835bbc519a",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N1-1",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "bb6b276c-c8e4-474c-b7e0-cf7e2ab1c4e2",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          }
+        ]
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 1032
+    },
+    {
+      "time": "2026-12-18T10:58:13.735076+07:00",
+      "method": "POST",
+      "url": "/api/chat",
+      "auth_mode": "valid",
+      "json": {
+        "session_id": "226abaf9-6fa0-4735-9d3a-7fa8a0f2377e",
+        "question": "Sư phạm Toán học kiểm tra mặc định",
+        "history_limit": 10
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 14.538,
+      "response": {
+        "session_id": "226abaf9-6fa0-4735-9d3a-7fa8a0f2377e",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+        "citations": [
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 1"
+          },
+          {
+            "source_id": "QA-SESSION-17",
+            "document_version_id": "DV-27EFFB5869BE",
+            "section": "Đoạn 2"
+          }
+        ],
+        "document_version_id": "DV-27EFFB5869BE",
+        "mode": "mock"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 456
+    },
+    {
+      "time": "2026-12-18T10:58:13.743978+07:00",
+      "method": "GET",
+      "url": "/api/sessions/226abaf9-6fa0-4735-9d3a-7fa8a0f2377e/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 8.859,
+      "response": {
+        "session_id": "226abaf9-6fa0-4735-9d3a-7fa8a0f2377e",
+        "messages": [
+          {
+            "message_id": "19ecedb3-861f-4b95-ac23-16835bbc519a",
+            "role": "user",
+            "content": "Sư phạm Toán học lượt N1-1",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "bb6b276c-c8e4-474c-b7e0-cf7e2ab1c4e2",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          },
+          {
+            "message_id": "d2359f27-8ae7-4a1c-bbc0-d986f8a98f37",
+            "role": "user",
+            "content": "Sư phạm Toán học kiểm tra mặc định",
+            "citations_json": "[]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": []
+          },
+          {
+            "message_id": "a9d73baa-89dc-4004-92c0-53992f87f084",
+            "role": "assistant",
+            "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.",
+            "citations_json": "[{\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 1\"}, {\"source_id\": \"QA-SESSION-17\", \"document_version_id\": \"DV-27EFFB5869BE\", \"section\": \"Đoạn 2\"}]",
+            "document_version_id": "DV-27EFFB5869BE",
+            "created_at": "2026-12-18 03:58:13",
+            "citations": [
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 1"
+              },
+              {
+                "source_id": "QA-SESSION-17",
+                "document_version_id": "DV-27EFFB5869BE",
+                "section": "Đoạn 2"
+              }
+            ]
+          }
+        ]
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 2010
+    }
+  ],
+  "model_boundary_calls": [
+    {
+      "time": "2026-12-18T10:58:13.439677+07:00",
+      "question": "Sư phạm Toán học lượt N4-1",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.455964+07:00",
+      "question": "Sư phạm Toán học lượt N4-2",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.472932+07:00",
+      "question": "Sư phạm Toán học lượt N4-3",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.488832+07:00",
+      "question": "Sư phạm Toán học lượt N4-4",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.513682+07:00",
+      "question": "Sư phạm Toán học kiểm tra mặc định",
+      "history": [
+        {
+          "role": "assistant",
+          "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp."
+        },
+        {
+          "role": "user",
+          "content": "Sư phạm Toán học lượt N4-3"
+        },
+        {
+          "role": "assistant",
+          "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp."
+        },
+        {
+          "role": "user",
+          "content": "Sư phạm Toán học lượt N4-4"
+        },
+        {
+          "role": "assistant",
+          "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp."
+        }
+      ],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.552287+07:00",
+      "question": "Sư phạm Toán học lượt N6-1",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.570605+07:00",
+      "question": "Sư phạm Toán học lượt N6-2",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.587354+07:00",
+      "question": "Sư phạm Toán học lượt N6-3",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.603617+07:00",
+      "question": "Sư phạm Toán học lượt N6-4",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.622757+07:00",
+      "question": "Sư phạm Toán học lượt N6-5",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.642753+07:00",
+      "question": "Sư phạm Toán học lượt N6-6",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.668506+07:00",
+      "question": "Sư phạm Toán học kiểm tra mặc định",
+      "history": [
+        {
+          "role": "user",
+          "content": "Sư phạm Toán học lượt N6-2"
+        },
+        {
+          "role": "assistant",
+          "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp."
+        },
+        {
+          "role": "user",
+          "content": "Sư phạm Toán học lượt N6-3"
+        },
+        {
+          "role": "assistant",
+          "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp."
+        },
+        {
+          "role": "user",
+          "content": "Sư phạm Toán học lượt N6-4"
+        },
+        {
+          "role": "assistant",
+          "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp."
+        },
+        {
+          "role": "user",
+          "content": "Sư phạm Toán học lượt N6-5"
+        },
+        {
+          "role": "assistant",
+          "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp."
+        },
+        {
+          "role": "user",
+          "content": "Sư phạm Toán học lượt N6-6"
+        },
+        {
+          "role": "assistant",
+          "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp."
+        }
+      ],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.704833+07:00",
+      "question": "Sư phạm Toán học lượt N1-1",
+      "history": [],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-18T10:58:13.728764+07:00",
+      "question": "Sư phạm Toán học kiểm tra mặc định",
+      "history": [
+        {
+          "role": "user",
+          "content": "Sư phạm Toán học lượt N1-1"
+        },
+        {
+          "role": "assistant",
+          "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp."
+        }
+      ],
+      "mode": "mock"
+    }
+  ],
+  "error": null,
+  "actual": "Đạt 32 kiểm tra. 26 request, 14 lần gọi hàm answer ở chế độ mock."
+}

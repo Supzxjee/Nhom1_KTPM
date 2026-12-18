@@ -1,0 +1,1588 @@
+{
+  "id": "TC-SESSION-002",
+  "title": "Tạo nhiều phiên không trùng mã",
+  "requirements": "FR-04.01",
+  "priority": "Medium",
+  "preconditions": "DB riêng cho ca. Tài khoản nhóm thử đã bật, DB tạm riêng cho ca, nguồn QA tổng hợp active.",
+  "steps": "Tạo liên tiếp 20 phiên, kiểm tra UUID, mã duy nhất và dữ liệu rỗng của từng phiên.",
+  "expected": "20 lần trả 201, 20 UUID phân biệt, mọi lịch sử và danh sách quan tâm đều rỗng.",
+  "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
+  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "reviewer": "Lê Đức Anh",
+  "manual_status": "Not Run",
+  "started_at": "2026-12-18T10:58:11.950289+07:00",
+  "ended_at": "2026-12-18T10:58:12.547318+07:00",
+  "status": "Pass",
+  "checks": [
+    {
+      "assertion": "Chuẩn bị nguồn QA 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Chuẩn bị verify 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chuẩn bị activate 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "20 mã khác nhau",
+      "passed": true,
+      "actual": [
+        "a3857561-7d46-4a34-8be3-479c11d2e704",
+        "877f8c15-436f-4c49-8f8f-4f17a6ab59cf",
+        "03389d67-5f47-42d7-b846-27b4b718c17e",
+        "edc7b503-4f85-4507-b6b8-5f3446be25a2",
+        "a37b0b92-059d-411d-9f01-3c2e2d141298",
+        "de00d1bb-f8a6-4d33-a056-2627bdde54fb",
+        "4ef9f105-df24-4713-abe8-01934d76fc20",
+        "f6a08d97-3e67-4400-a9a1-facf3dcff420",
+        "24429e24-2905-4cdc-b182-c3f1d250899a",
+        "978d147e-fdde-4377-bd39-28098e09d90b",
+        "0569d8d2-4db8-4e40-b088-789ff4916717",
+        "ed4e0cc5-0066-40e6-b58e-3d958aa25b0b",
+        "3638f149-3846-4b66-afe8-64e1b8034d70",
+        "df45b213-c18b-4b4c-a346-1208aa3727cb",
+        "89f9b6ab-8621-4fa5-9d79-b378e3d1366d",
+        "e1674726-4aec-45f9-9f45-449dae752698",
+        "e7fe0282-38b1-413a-b317-3fee64c990d1",
+        "fb45d19d-52a7-4b5b-8d75-863dfe4cf5a7",
+        "ea93bfaf-0e74-41e0-8a4b-ab587038f544",
+        "5e87064c-0039-4a44-8544-9e26e7fcce61"
+      ]
+    },
+    {
+      "assertion": "20 UUID hợp lệ",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "a3857561-7d46-4a34-8be3-479c11d2e704"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "877f8c15-436f-4c49-8f8f-4f17a6ab59cf"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "03389d67-5f47-42d7-b846-27b4b718c17e"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "edc7b503-4f85-4507-b6b8-5f3446be25a2"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "a37b0b92-059d-411d-9f01-3c2e2d141298"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "de00d1bb-f8a6-4d33-a056-2627bdde54fb"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "4ef9f105-df24-4713-abe8-01934d76fc20"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "f6a08d97-3e67-4400-a9a1-facf3dcff420"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "24429e24-2905-4cdc-b182-c3f1d250899a"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "978d147e-fdde-4377-bd39-28098e09d90b"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "0569d8d2-4db8-4e40-b088-789ff4916717"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "ed4e0cc5-0066-40e6-b58e-3d958aa25b0b"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "3638f149-3846-4b66-afe8-64e1b8034d70"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "df45b213-c18b-4b4c-a346-1208aa3727cb"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "89f9b6ab-8621-4fa5-9d79-b378e3d1366d"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "e1674726-4aec-45f9-9f45-449dae752698"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "e7fe0282-38b1-413a-b317-3fee64c990d1"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "fb45d19d-52a7-4b5b-8d75-863dfe4cf5a7"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "ea93bfaf-0e74-41e0-8a4b-ab587038f544"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Phiên mới không có dữ liệu",
+      "passed": true,
+      "actual": "5e87064c-0039-4a44-8544-9e26e7fcce61"
+    }
+  ],
+  "requests": [
+    {
+      "time": "2026-12-18T10:58:12.011238+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": "qa_source.txt",
+      "status": 201,
+      "elapsed_ms": 18.127,
+      "response": {
+        "version_id": "DV-535F7B113FF7",
+        "status": "draft",
+        "source_id": "QA-SESSION-17",
+        "note": "Chưa được xác minh bởi quản trị viên."
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 137
+    },
+    {
+      "time": "2026-12-18T10:58:12.029098+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents/DV-535F7B113FF7/verify",
+      "auth_mode": "valid",
+      "json": {
+        "confirmed": true
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 17.805,
+      "response": {
+        "version_id": "DV-535F7B113FF7",
+        "status": "verified",
+        "note": "Được quản trị viên xác nhận; hệ thống không tự xác thực độ đúng của nguồn."
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 167
+    },
+    {
+      "time": "2026-12-18T10:58:12.043902+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents/DV-535F7B113FF7/activate",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 14.766,
+      "response": {
+        "version_id": "DV-535F7B113FF7",
+        "status": "active"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 50
+    },
+    {
+      "time": "2026-12-18T10:58:12.057670+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 13.726,
+      "response": {
+        "session_id": "a3857561-7d46-4a34-8be3-479c11d2e704"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.068586+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 10.888,
+      "response": {
+        "session_id": "877f8c15-436f-4c49-8f8f-4f17a6ab59cf"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.080127+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.5,
+      "response": {
+        "session_id": "03389d67-5f47-42d7-b846-27b4b718c17e"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.091695+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.539,
+      "response": {
+        "session_id": "edc7b503-4f85-4507-b6b8-5f3446be25a2"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.102478+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 10.753,
+      "response": {
+        "session_id": "a37b0b92-059d-411d-9f01-3c2e2d141298"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.113534+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.033,
+      "response": {
+        "session_id": "de00d1bb-f8a6-4d33-a056-2627bdde54fb"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.125149+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.579,
+      "response": {
+        "session_id": "4ef9f105-df24-4713-abe8-01934d76fc20"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.136050+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 10.874,
+      "response": {
+        "session_id": "f6a08d97-3e67-4400-a9a1-facf3dcff420"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.148067+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.988,
+      "response": {
+        "session_id": "24429e24-2905-4cdc-b182-c3f1d250899a"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.160473+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 12.392,
+      "response": {
+        "session_id": "978d147e-fdde-4377-bd39-28098e09d90b"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.171430+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 10.915,
+      "response": {
+        "session_id": "0569d8d2-4db8-4e40-b088-789ff4916717"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.183194+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.734,
+      "response": {
+        "session_id": "ed4e0cc5-0066-40e6-b58e-3d958aa25b0b"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.194189+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 10.965,
+      "response": {
+        "session_id": "3638f149-3846-4b66-afe8-64e1b8034d70"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.205655+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.447,
+      "response": {
+        "session_id": "df45b213-c18b-4b4c-a346-1208aa3727cb"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.217113+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.433,
+      "response": {
+        "session_id": "89f9b6ab-8621-4fa5-9d79-b378e3d1366d"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.229343+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 12.179,
+      "response": {
+        "session_id": "e1674726-4aec-45f9-9f45-449dae752698"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.239665+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 10.294,
+      "response": {
+        "session_id": "e7fe0282-38b1-413a-b317-3fee64c990d1"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.251177+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.495,
+      "response": {
+        "session_id": "fb45d19d-52a7-4b5b-8d75-863dfe4cf5a7"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.262804+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.591,
+      "response": {
+        "session_id": "ea93bfaf-0e74-41e0-8a4b-ab587038f544"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.273774+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 10.932,
+      "response": {
+        "session_id": "5e87064c-0039-4a44-8544-9e26e7fcce61"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:12.282335+07:00",
+      "method": "GET",
+      "url": "/api/sessions/a3857561-7d46-4a34-8be3-479c11d2e704/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 8.443,
+      "response": {
+        "session_id": "a3857561-7d46-4a34-8be3-479c11d2e704",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.289240+07:00",
+      "method": "GET",
+      "url": "/api/sessions/a3857561-7d46-4a34-8be3-479c11d2e704/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.869,
+      "response": {
+        "session_id": "a3857561-7d46-4a34-8be3-479c11d2e704",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.296649+07:00",
+      "method": "GET",
+      "url": "/api/sessions/877f8c15-436f-4c49-8f8f-4f17a6ab59cf/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 7.374,
+      "response": {
+        "session_id": "877f8c15-436f-4c49-8f8f-4f17a6ab59cf",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.303042+07:00",
+      "method": "GET",
+      "url": "/api/sessions/877f8c15-436f-4c49-8f8f-4f17a6ab59cf/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.37,
+      "response": {
+        "session_id": "877f8c15-436f-4c49-8f8f-4f17a6ab59cf",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.309266+07:00",
+      "method": "GET",
+      "url": "/api/sessions/03389d67-5f47-42d7-b846-27b4b718c17e/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.199,
+      "response": {
+        "session_id": "03389d67-5f47-42d7-b846-27b4b718c17e",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.316410+07:00",
+      "method": "GET",
+      "url": "/api/sessions/03389d67-5f47-42d7-b846-27b4b718c17e/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 7.122,
+      "response": {
+        "session_id": "03389d67-5f47-42d7-b846-27b4b718c17e",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.323066+07:00",
+      "method": "GET",
+      "url": "/api/sessions/edc7b503-4f85-4507-b6b8-5f3446be25a2/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.62,
+      "response": {
+        "session_id": "edc7b503-4f85-4507-b6b8-5f3446be25a2",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.329582+07:00",
+      "method": "GET",
+      "url": "/api/sessions/edc7b503-4f85-4507-b6b8-5f3446be25a2/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.488,
+      "response": {
+        "session_id": "edc7b503-4f85-4507-b6b8-5f3446be25a2",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.335865+07:00",
+      "method": "GET",
+      "url": "/api/sessions/a37b0b92-059d-411d-9f01-3c2e2d141298/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.256,
+      "response": {
+        "session_id": "a37b0b92-059d-411d-9f01-3c2e2d141298",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.342318+07:00",
+      "method": "GET",
+      "url": "/api/sessions/a37b0b92-059d-411d-9f01-3c2e2d141298/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.434,
+      "response": {
+        "session_id": "a37b0b92-059d-411d-9f01-3c2e2d141298",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.349186+07:00",
+      "method": "GET",
+      "url": "/api/sessions/de00d1bb-f8a6-4d33-a056-2627bdde54fb/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.843,
+      "response": {
+        "session_id": "de00d1bb-f8a6-4d33-a056-2627bdde54fb",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.356040+07:00",
+      "method": "GET",
+      "url": "/api/sessions/de00d1bb-f8a6-4d33-a056-2627bdde54fb/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.822,
+      "response": {
+        "session_id": "de00d1bb-f8a6-4d33-a056-2627bdde54fb",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.362647+07:00",
+      "method": "GET",
+      "url": "/api/sessions/4ef9f105-df24-4713-abe8-01934d76fc20/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.584,
+      "response": {
+        "session_id": "4ef9f105-df24-4713-abe8-01934d76fc20",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.368814+07:00",
+      "method": "GET",
+      "url": "/api/sessions/4ef9f105-df24-4713-abe8-01934d76fc20/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.136,
+      "response": {
+        "session_id": "4ef9f105-df24-4713-abe8-01934d76fc20",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.375944+07:00",
+      "method": "GET",
+      "url": "/api/sessions/f6a08d97-3e67-4400-a9a1-facf3dcff420/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 7.112,
+      "response": {
+        "session_id": "f6a08d97-3e67-4400-a9a1-facf3dcff420",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.382755+07:00",
+      "method": "GET",
+      "url": "/api/sessions/f6a08d97-3e67-4400-a9a1-facf3dcff420/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.784,
+      "response": {
+        "session_id": "f6a08d97-3e67-4400-a9a1-facf3dcff420",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.390075+07:00",
+      "method": "GET",
+      "url": "/api/sessions/24429e24-2905-4cdc-b182-c3f1d250899a/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 7.295,
+      "response": {
+        "session_id": "24429e24-2905-4cdc-b182-c3f1d250899a",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.396600+07:00",
+      "method": "GET",
+      "url": "/api/sessions/24429e24-2905-4cdc-b182-c3f1d250899a/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.48,
+      "response": {
+        "session_id": "24429e24-2905-4cdc-b182-c3f1d250899a",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.402987+07:00",
+      "method": "GET",
+      "url": "/api/sessions/978d147e-fdde-4377-bd39-28098e09d90b/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.338,
+      "response": {
+        "session_id": "978d147e-fdde-4377-bd39-28098e09d90b",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.409717+07:00",
+      "method": "GET",
+      "url": "/api/sessions/978d147e-fdde-4377-bd39-28098e09d90b/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.696,
+      "response": {
+        "session_id": "978d147e-fdde-4377-bd39-28098e09d90b",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.416536+07:00",
+      "method": "GET",
+      "url": "/api/sessions/0569d8d2-4db8-4e40-b088-789ff4916717/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.781,
+      "response": {
+        "session_id": "0569d8d2-4db8-4e40-b088-789ff4916717",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.423223+07:00",
+      "method": "GET",
+      "url": "/api/sessions/0569d8d2-4db8-4e40-b088-789ff4916717/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.659,
+      "response": {
+        "session_id": "0569d8d2-4db8-4e40-b088-789ff4916717",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.429289+07:00",
+      "method": "GET",
+      "url": "/api/sessions/ed4e0cc5-0066-40e6-b58e-3d958aa25b0b/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.038,
+      "response": {
+        "session_id": "ed4e0cc5-0066-40e6-b58e-3d958aa25b0b",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.436191+07:00",
+      "method": "GET",
+      "url": "/api/sessions/ed4e0cc5-0066-40e6-b58e-3d958aa25b0b/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.877,
+      "response": {
+        "session_id": "ed4e0cc5-0066-40e6-b58e-3d958aa25b0b",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.442454+07:00",
+      "method": "GET",
+      "url": "/api/sessions/3638f149-3846-4b66-afe8-64e1b8034d70/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.242,
+      "response": {
+        "session_id": "3638f149-3846-4b66-afe8-64e1b8034d70",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.448819+07:00",
+      "method": "GET",
+      "url": "/api/sessions/3638f149-3846-4b66-afe8-64e1b8034d70/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.343,
+      "response": {
+        "session_id": "3638f149-3846-4b66-afe8-64e1b8034d70",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.456446+07:00",
+      "method": "GET",
+      "url": "/api/sessions/df45b213-c18b-4b4c-a346-1208aa3727cb/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 7.598,
+      "response": {
+        "session_id": "df45b213-c18b-4b4c-a346-1208aa3727cb",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.462807+07:00",
+      "method": "GET",
+      "url": "/api/sessions/df45b213-c18b-4b4c-a346-1208aa3727cb/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.335,
+      "response": {
+        "session_id": "df45b213-c18b-4b4c-a346-1208aa3727cb",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.469414+07:00",
+      "method": "GET",
+      "url": "/api/sessions/89f9b6ab-8621-4fa5-9d79-b378e3d1366d/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.569,
+      "response": {
+        "session_id": "89f9b6ab-8621-4fa5-9d79-b378e3d1366d",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.476410+07:00",
+      "method": "GET",
+      "url": "/api/sessions/89f9b6ab-8621-4fa5-9d79-b378e3d1366d/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.978,
+      "response": {
+        "session_id": "89f9b6ab-8621-4fa5-9d79-b378e3d1366d",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.483462+07:00",
+      "method": "GET",
+      "url": "/api/sessions/e1674726-4aec-45f9-9f45-449dae752698/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 7.027,
+      "response": {
+        "session_id": "e1674726-4aec-45f9-9f45-449dae752698",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.490200+07:00",
+      "method": "GET",
+      "url": "/api/sessions/e1674726-4aec-45f9-9f45-449dae752698/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.698,
+      "response": {
+        "session_id": "e1674726-4aec-45f9-9f45-449dae752698",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.496822+07:00",
+      "method": "GET",
+      "url": "/api/sessions/e7fe0282-38b1-413a-b317-3fee64c990d1/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.601,
+      "response": {
+        "session_id": "e7fe0282-38b1-413a-b317-3fee64c990d1",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.503479+07:00",
+      "method": "GET",
+      "url": "/api/sessions/e7fe0282-38b1-413a-b317-3fee64c990d1/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.624,
+      "response": {
+        "session_id": "e7fe0282-38b1-413a-b317-3fee64c990d1",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.509748+07:00",
+      "method": "GET",
+      "url": "/api/sessions/fb45d19d-52a7-4b5b-8d75-863dfe4cf5a7/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.246,
+      "response": {
+        "session_id": "fb45d19d-52a7-4b5b-8d75-863dfe4cf5a7",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.516575+07:00",
+      "method": "GET",
+      "url": "/api/sessions/fb45d19d-52a7-4b5b-8d75-863dfe4cf5a7/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.806,
+      "response": {
+        "session_id": "fb45d19d-52a7-4b5b-8d75-863dfe4cf5a7",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.523421+07:00",
+      "method": "GET",
+      "url": "/api/sessions/ea93bfaf-0e74-41e0-8a4b-ab587038f544/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.817,
+      "response": {
+        "session_id": "ea93bfaf-0e74-41e0-8a4b-ab587038f544",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.530108+07:00",
+      "method": "GET",
+      "url": "/api/sessions/ea93bfaf-0e74-41e0-8a4b-ab587038f544/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.661,
+      "response": {
+        "session_id": "ea93bfaf-0e74-41e0-8a4b-ab587038f544",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    },
+    {
+      "time": "2026-12-18T10:58:12.537502+07:00",
+      "method": "GET",
+      "url": "/api/sessions/5e87064c-0039-4a44-8544-9e26e7fcce61/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 7.354,
+      "response": {
+        "session_id": "5e87064c-0039-4a44-8544-9e26e7fcce61",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:12.544282+07:00",
+      "method": "GET",
+      "url": "/api/sessions/5e87064c-0039-4a44-8544-9e26e7fcce61/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.758,
+      "response": {
+        "session_id": "5e87064c-0039-4a44-8544-9e26e7fcce61",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    }
+  ],
+  "model_boundary_calls": [],
+  "error": null,
+  "actual": "Đạt 85 kiểm tra. 63 request, 0 lần gọi hàm answer ở chế độ mock."
+}

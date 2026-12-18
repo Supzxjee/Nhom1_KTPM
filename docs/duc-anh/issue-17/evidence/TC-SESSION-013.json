@@ -1,0 +1,196 @@
+{
+  "id": "TC-SESSION-013",
+  "title": "Health công khai và không lộ bí mật",
+  "requirements": "NFR-02; NFR-01; NFR-03",
+  "priority": "Medium",
+  "preconditions": "Bật tài khoản nhóm QA và token quản trị giả. Tài khoản nhóm thử đã bật, DB tạm riêng cho ca, nguồn QA tổng hợp active.",
+  "steps": "GET /health không đăng nhập và bằng header sai. Đối chiếu JSON với cấu hình thử.",
+  "expected": "Cả hai trả 200, ok=true, llm_mode=mock, llm_configured=true. Không chứa giá trị mật khẩu/token hoặc trường khóa bí mật. Không đổi DB và không gọi answer.",
+  "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
+  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "reviewer": "Lê Đức Anh",
+  "manual_status": "Not Run",
+  "started_at": "2026-12-18T10:58:14.687244+07:00",
+  "ended_at": "2026-12-18T10:58:14.786736+07:00",
+  "status": "Pass",
+  "checks": [
+    {
+      "assertion": "Chuẩn bị nguồn QA 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Chuẩn bị verify 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chuẩn bị activate 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Health công khai HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Health phản ánh chế độ mock",
+      "passed": true,
+      "actual": {
+        "ok": true,
+        "llm_mode": "mock",
+        "llm_configured": true,
+        "dataset": "SPS_2026",
+        "dataset_verified": false
+      }
+    },
+    {
+      "assertion": "Không lộ giá trị bí mật giả",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "assertion": "Không trả trường bí mật",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "assertion": "Health công khai HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Health phản ánh chế độ mock",
+      "passed": true,
+      "actual": {
+        "ok": true,
+        "llm_mode": "mock",
+        "llm_configured": true,
+        "dataset": "SPS_2026",
+        "dataset_verified": false
+      }
+    },
+    {
+      "assertion": "Không lộ giá trị bí mật giả",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "assertion": "Không trả trường bí mật",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "assertion": "Health không đổi dữ liệu và không gọi answer",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "requests": [
+    {
+      "time": "2026-12-18T10:58:14.743782+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": "qa_source.txt",
+      "status": 201,
+      "elapsed_ms": 12.111,
+      "response": {
+        "version_id": "DV-F44B5E719628",
+        "status": "draft",
+        "source_id": "QA-SESSION-17",
+        "note": "Chưa được xác minh bởi quản trị viên."
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 137
+    },
+    {
+      "time": "2026-12-18T10:58:14.756785+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents/DV-F44B5E719628/verify",
+      "auth_mode": "valid",
+      "json": {
+        "confirmed": true
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 12.967,
+      "response": {
+        "version_id": "DV-F44B5E719628",
+        "status": "verified",
+        "note": "Được quản trị viên xác nhận; hệ thống không tự xác thực độ đúng của nguồn."
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 167
+    },
+    {
+      "time": "2026-12-18T10:58:14.768768+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents/DV-F44B5E719628/activate",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 11.955,
+      "response": {
+        "version_id": "DV-F44B5E719628",
+        "status": "active"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 50
+    },
+    {
+      "time": "2026-12-18T10:58:14.777059+07:00",
+      "method": "GET",
+      "url": "/health",
+      "auth_mode": "missing",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 5.543,
+      "response": {
+        "ok": true,
+        "llm_mode": "mock",
+        "llm_configured": true,
+        "dataset": "SPS_2026",
+        "dataset_verified": false
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 97
+    },
+    {
+      "time": "2026-12-18T10:58:14.782091+07:00",
+      "method": "GET",
+      "url": "/health",
+      "auth_mode": "missing",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 4.915,
+      "response": {
+        "ok": true,
+        "llm_mode": "mock",
+        "llm_configured": true,
+        "dataset": "SPS_2026",
+        "dataset_verified": false
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 97
+    }
+  ],
+  "model_boundary_calls": [],
+  "error": null,
+  "actual": "Đạt 12 kiểm tra. 5 request, 0 lần gọi hàm answer ở chế độ mock."
+}
