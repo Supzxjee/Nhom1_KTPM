@@ -1,0 +1,11 @@
+{
+  "commit": "24139cd6a7cbaa47751ee00077fa74c6db61250d",
+  "mode": "mock",
+  "server": "http://127.0.0.1:18717",
+  "auth": "disabled for disposable loopback UI fixture",
+  "production_requests": 0,
+  "operator": "Codex hỗ trợ Lê Đức Anh",
+  "source": "frozen main snapshot, no application changes",
+  "scope": "TC-SESSION-008 UI supplement, not 13 human manual runs",
+  "started_at": "2026-12-18T11:04:51.023558+07:00"
+}

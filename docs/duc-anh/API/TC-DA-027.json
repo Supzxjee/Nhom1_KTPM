@@ -1,0 +1,237 @@
+{
+  "id": "TC-DA-027",
+  "at": "2026-12-15T09:58:32.300+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "request": {
+    "question": "Chỉ tiêu Toán 7140209?",
+    "history_limit": 1,
+    "session_id": "569893e9-f8ed-44d3-83b9-a24738ff9301"
+  },
+  "before": [
+    {
+      "role": "user",
+      "content": "M01"
+    },
+    {
+      "role": "assistant",
+      "content": "M02"
+    },
+    {
+      "role": "user",
+      "content": "M03"
+    },
+    {
+      "role": "assistant",
+      "content": "M04"
+    },
+    {
+      "role": "user",
+      "content": "M05"
+    },
+    {
+      "role": "assistant",
+      "content": "M06"
+    },
+    {
+      "role": "user",
+      "content": "M07"
+    },
+    {
+      "role": "assistant",
+      "content": "M08"
+    },
+    {
+      "role": "user",
+      "content": "M09"
+    },
+    {
+      "role": "assistant",
+      "content": "M10"
+    },
+    {
+      "role": "user",
+      "content": "M11"
+    },
+    {
+      "role": "assistant",
+      "content": "M12"
+    }
+  ],
+  "url": "http://testserver/api/chat",
+  "method": "POST",
+  "status": 200,
+  "response": {
+    "session_id": "569893e9-f8ed-44d3-83b9-a24738ff9301",
+    "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+    "citations": [
+      {
+        "source_id": "QA",
+        "document_version_id": "QA-01",
+        "section": "Đoạn 1"
+      }
+    ],
+    "document_version_id": "QA-01",
+    "mode": "mock"
+  },
+  "calls": [
+    {
+      "question": "Chỉ tiêu Toán 7140209?",
+      "history": [
+        {
+          "role": "assistant",
+          "content": "M12"
+        }
+      ],
+      "segments": [
+        "Đoạn 1"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "message_id": "a15c43fc-549c-4f1f-8cc8-0d272ea90021",
+      "role": "user",
+      "content": "M01",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "b931df72-43ee-4e20-80eb-150cb0d8b863",
+      "role": "assistant",
+      "content": "M02",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "94278b5e-c865-4605-9372-8533f4eeacc7",
+      "role": "user",
+      "content": "M03",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "fba655d1-fc4a-448a-ab14-28972b17a235",
+      "role": "assistant",
+      "content": "M04",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "2f797b1a-7257-4e0f-a667-703ad697e67c",
+      "role": "user",
+      "content": "M05",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "e6d93784-83a6-474a-97e3-44e382023bd8",
+      "role": "assistant",
+      "content": "M06",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "2ed3dbad-9c60-409b-a773-79c462b375a9",
+      "role": "user",
+      "content": "M07",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "1c454088-f57c-4b4b-8471-690af9430b3c",
+      "role": "assistant",
+      "content": "M08",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "eb024c89-5986-4353-be93-e255d8c399f1",
+      "role": "user",
+      "content": "M09",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "90610f2f-c601-4924-8fbd-468daa3d9abb",
+      "role": "assistant",
+      "content": "M10",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "00615c8e-69a8-43da-a983-089b9d49cbac",
+      "role": "user",
+      "content": "M11",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "a6259500-43f4-4f0b-bec4-de5b05117d25",
+      "role": "assistant",
+      "content": "M12",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "f88d538d-aa7b-4e9c-94d4-a8433cad1c4f",
+      "role": "user",
+      "content": "Chỉ tiêu Toán 7140209?",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:32",
+      "citations": []
+    },
+    {
+      "message_id": "0d9a0c7b-7272-420f-a04b-7526f28724d9",
+      "role": "assistant",
+      "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+      "citations_json": "[{\"source_id\": \"QA\", \"document_version_id\": \"QA-01\", \"section\": \"Đoạn 1\"}]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:32",
+      "citations": [
+        {
+          "source_id": "QA",
+          "document_version_id": "QA-01",
+          "section": "Đoạn 1"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "HTTP": true,
+    "body": true,
+    "metadata": true,
+    "question": true,
+    "history": true,
+    "stored": true
+  },
+  "actual": "200. 22 ký tự. 1 tin cũ gửi đi (M12…M12). 1 lần gọi hàm trả lời. 14 tin sau thử.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:32.350+07:00"
+}

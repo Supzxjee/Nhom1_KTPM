@@ -1,0 +1,16 @@
+{
+  "cases": 13,
+  "pass": 13,
+  "fail": 0,
+  "checks": 319,
+  "request_count": 209,
+  "expected_frozen_before_run": true,
+  "source_hashes_match": true,
+  "workbook_saved_reopened_and_recalculated": true,
+  "manual_cases_executed": 0,
+  "ui_confirmation_tested": true,
+  "ui_checks": 8,
+  "ui_pass": 8,
+  "ui_counts_as_new_case": false,
+  "github_modified": false
+}

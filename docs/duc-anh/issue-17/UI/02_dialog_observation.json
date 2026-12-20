@@ -1,0 +1,14 @@
+{
+  "observed_via": "CUA getAXState and getJsDialog",
+  "type": "confirm",
+  "message": "Xóa tất cả tin nhắn của cuộc trò chuyện hiện tại? Phiên sẽ được giữ lại.",
+  "buttons": [
+    "Cancel",
+    "OK"
+  ],
+  "actions_executed": [
+    "dismiss",
+    "accept"
+  ],
+  "recorded_at": "2026-12-18T11:09:03.460209+07:00"
+}

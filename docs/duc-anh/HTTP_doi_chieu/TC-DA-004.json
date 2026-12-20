@@ -1,0 +1,52 @@
+{
+  "id": "TC-DA-004",
+  "start": "2026-12-15T10:17:44.173+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": null,
+  "session": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions",
+    "body": {},
+    "status": 201,
+    "ms": 46.25,
+    "raw": "{\"session_id\":\"4c059a51-01fd-4491-88db-5a8d5db6f869\"}"
+  },
+  "before": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/4c059a51-01fd-4491-88db-5a8d5db6f869/messages",
+    "body": null,
+    "status": 200,
+    "ms": 5.85,
+    "raw": "{\"session_id\":\"4c059a51-01fd-4491-88db-5a8d5db6f869\",\"messages\":[]}"
+  },
+  "exchange": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/chat",
+    "body": {
+      "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "history_limit": 0,
+      "session_id": "4c059a51-01fd-4491-88db-5a8d5db6f869"
+    },
+    "status": 200,
+    "ms": 34.35,
+    "raw": "{\"session_id\":\"4c059a51-01fd-4491-88db-5a8d5db6f869\",\"answer\":\"Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.\",\"citations\":[],\"document_version_id\":\"QA-01\",\"mode\":\"mock\"}"
+  },
+  "answer_calls": [
+    {
+      "at": "2026-12-15T10:17:44.264+07:00",
+      "question": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "sections": [],
+      "history": []
+    }
+  ],
+  "after": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/4c059a51-01fd-4491-88db-5a8d5db6f869/messages",
+    "body": null,
+    "status": 200,
+    "ms": 6.42,
+    "raw": "{\"session_id\":\"4c059a51-01fd-4491-88db-5a8d5db6f869\",\"messages\":[{\"message_id\":\"915b82de-2e34-4bd9-907d-5d0c0b5665d3\",\"role\":\"user\",\"content\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-12-15 03:17:44\",\"citations\":[]},{\"message_id\":\"9325c8cb-6cb2-4977-9f16-23882af6c6d7\",\"role\":\"assistant\",\"content\":\"Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-12-15 03:17:44\",\"citations\":[]}]}"
+  },
+  "end": "2026-12-15T10:17:44.284+07:00"
+}

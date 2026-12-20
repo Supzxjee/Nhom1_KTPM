@@ -1,0 +1,74 @@
+{
+  "id": "TC-DA-031",
+  "start": "2026-12-15T10:20:13.097+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": "M01-M12",
+  "session": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions",
+    "body": {},
+    "status": 201,
+    "ms": 15.52,
+    "raw": "{\"session_id\":\"6b2a4b82-cca4-4f4d-972e-3d7ad7c941a0\"}"
+  },
+  "before": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/6b2a4b82-cca4-4f4d-972e-3d7ad7c941a0/messages",
+    "body": null,
+    "status": 200,
+    "ms": 5.77,
+    "raw": "{\"session_id\":\"6b2a4b82-cca4-4f4d-972e-3d7ad7c941a0\",\"messages\":[{\"message_id\":\"3970dab1-e80c-459e-9648-ac5357678869\",\"role\":\"user\",\"content\":\"M01\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"ddcf55c7-1477-4302-ba0c-469e48b48e0e\",\"role\":\"assistant\",\"content\":\"M02\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"2154595f-b643-47c2-8705-497dc0b355d8\",\"role\":\"user\",\"content\":\"M03\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"1535756e-b488-40b8-a9d2-31600829f9d4\",\"role\":\"assistant\",\"content\":\"M04\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"13f33b74-fd72-48fc-b5ae-1afd9b1a3623\",\"role\":\"user\",\"content\":\"M05\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"e1112265-0c55-4acf-989e-cacb4bdba006\",\"role\":\"assistant\",\"content\":\"M06\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"d18480d1-015b-487f-9489-f2d3702a43bb\",\"role\":\"user\",\"content\":\"M07\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"97b58172-ce99-4369-8729-690a935b1ca5\",\"role\":\"assistant\",\"content\":\"M08\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"c063e566-9be1-4523-add6-d5416bda6102\",\"role\":\"user\",\"content\":\"M09\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"6cd74c71-01c9-4325-a9b1-75e2456df518\",\"role\":\"assistant\",\"content\":\"M10\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"95670bb3-d29e-4ba7-89dd-9bac55db9e17\",\"role\":\"user\",\"content\":\"M11\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"1a6b2aaa-a235-4753-9128-c0b641a377c3\",\"role\":\"assistant\",\"content\":\"M12\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]}]}"
+  },
+  "exchange": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/chat",
+    "body": {
+      "question": "Chỉ tiêu Toán 7140209?",
+      "session_id": "6b2a4b82-cca4-4f4d-972e-3d7ad7c941a0"
+    },
+    "status": 200,
+    "ms": 11.8,
+    "raw": "{\"session_id\":\"6b2a4b82-cca4-4f4d-972e-3d7ad7c941a0\",\"answer\":\"[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS\",\"citations\":[{\"source_id\":\"QA\",\"document_version_id\":\"QA-01\",\"section\":\"Đoạn 1\"}],\"document_version_id\":\"QA-01\",\"mode\":\"mock\"}"
+  },
+  "answer_calls": [
+    {
+      "at": "2026-12-15T10:20:13.132+07:00",
+      "question": "Chỉ tiêu Toán 7140209?",
+      "sections": [
+        "Đoạn 1"
+      ],
+      "history": [
+        {
+          "role": "assistant",
+          "content": "M08"
+        },
+        {
+          "role": "user",
+          "content": "M09"
+        },
+        {
+          "role": "assistant",
+          "content": "M10"
+        },
+        {
+          "role": "user",
+          "content": "M11"
+        },
+        {
+          "role": "assistant",
+          "content": "M12"
+        }
+      ]
+    }
+  ],
+  "after": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/6b2a4b82-cca4-4f4d-972e-3d7ad7c941a0/messages",
+    "body": null,
+    "status": 200,
+    "ms": 5.9,
+    "raw": "{\"session_id\":\"6b2a4b82-cca4-4f4d-972e-3d7ad7c941a0\",\"messages\":[{\"message_id\":\"3970dab1-e80c-459e-9648-ac5357678869\",\"role\":\"user\",\"content\":\"M01\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"ddcf55c7-1477-4302-ba0c-469e48b48e0e\",\"role\":\"assistant\",\"content\":\"M02\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"2154595f-b643-47c2-8705-497dc0b355d8\",\"role\":\"user\",\"content\":\"M03\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"1535756e-b488-40b8-a9d2-31600829f9d4\",\"role\":\"assistant\",\"content\":\"M04\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"13f33b74-fd72-48fc-b5ae-1afd9b1a3623\",\"role\":\"user\",\"content\":\"M05\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"e1112265-0c55-4acf-989e-cacb4bdba006\",\"role\":\"assistant\",\"content\":\"M06\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"d18480d1-015b-487f-9489-f2d3702a43bb\",\"role\":\"user\",\"content\":\"M07\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"97b58172-ce99-4369-8729-690a935b1ca5\",\"role\":\"assistant\",\"content\":\"M08\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"c063e566-9be1-4523-add6-d5416bda6102\",\"role\":\"user\",\"content\":\"M09\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"6cd74c71-01c9-4325-a9b1-75e2456df518\",\"role\":\"assistant\",\"content\":\"M10\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"95670bb3-d29e-4ba7-89dd-9bac55db9e17\",\"role\":\"user\",\"content\":\"M11\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"1a6b2aaa-a235-4753-9128-c0b641a377c3\",\"role\":\"assistant\",\"content\":\"M12\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"ae3d8fd1-432b-46a3-9a04-e81d1c8514de\",\"role\":\"user\",\"content\":\"Chỉ tiêu Toán 7140209?\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-12-15 03:20:13\",\"citations\":[]},{\"message_id\":\"4b84e433-503b-43fe-b9c1-145dc65e65ff\",\"role\":\"assistant\",\"content\":\"[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS\",\"citations_json\":\"[{\\\"source_id\\\": \\\"QA\\\", \\\"document_version_id\\\": \\\"QA-01\\\", \\\"section\\\": \\\"Đoạn 1\\\"}]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-12-15 03:20:13\",\"citations\":[{\"source_id\":\"QA\",\"document_version_id\":\"QA-01\",\"section\":\"Đoạn 1\"}]}]}"
+  },
+  "end": "2026-12-15T10:20:13.155+07:00"
+}

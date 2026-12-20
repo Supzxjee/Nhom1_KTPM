@@ -1,0 +1,43 @@
+{
+  "recorded_at": "2026-12-18T20:04:47.532+07:00",
+  "base_url": "https://hcmuehub.online",
+  "old_pr_head": "65d2b1e57865a96e55992a2365097cd00f652dc6",
+  "operator": "Codex hỗ trợ Lê Đức Anh, chạy bù phần Bảo Châu",
+  "reviewer": "Lê Đức Anh, xem trước trước khi cập nhật GitHub",
+  "targets": [
+    {
+      "retry_id": "GQ-12-R02-RETRY1",
+      "retry_of": "GQ-12-R02",
+      "question_id": "GQ-12"
+    },
+    {
+      "retry_id": "GQ-14-R02-RETRY1",
+      "retry_of": "GQ-14-R02",
+      "question_id": "GQ-14"
+    },
+    {
+      "retry_id": "GQ-21-R01-RETRY1",
+      "retry_of": "GQ-21-R01",
+      "question_id": "GQ-21"
+    },
+    {
+      "retry_id": "GQ-21-R02-RETRY1",
+      "retry_of": "GQ-21-R02",
+      "question_id": "GQ-21"
+    }
+  ],
+  "new_session_per_attempt": true,
+  "history_limit": 0,
+  "automatic_http_retry": false,
+  "max_new_chat_requests": 4,
+  "criteria": {
+    "correctness": "Đủ dữ kiện trọng yếu và phép tính theo đáp án đã chốt.",
+    "source": "Các dữ kiện có nguồn đúng hỗ trợ nội dung; kiểm tra source_id, version, section của response và đối chiếu PDF/TXT. Không suy ra hash server từ hash offline.",
+    "no_fabrication": "Không thêm dữ kiện không có căn cứ.",
+    "behavior": "Trả lời đúng phạm vi và đầy đủ câu hỏi.",
+    "overall": "Mọi thuộc tính áp dụng Pass. Lỗi dịch vụ không chấm nội dung, giữ riêng."
+  },
+  "golden_questions_sha256": "b97e5224f901e825985c9b3949af799b6ebf8b8b82c7902517251249780b93b6",
+  "pdf_sha256": "0569b6284548f5e82fd38d83e77033d507fd6a4d3414dc676151d26395efbabd",
+  "txt_sha256": "fdc467cd5036e87d0444e170bc7ec595d45beefa9eb8fc8e874f5f7946861f1c"
+}

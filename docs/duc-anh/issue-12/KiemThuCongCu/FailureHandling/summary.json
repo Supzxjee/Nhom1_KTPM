@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-12-18T11:46:06.980715+00:00",
+  "finished_at": "2026-12-18T11:46:16.474557+00:00",
+  "pytest_exit_code": 1,
+  "tests": 74,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "branch_percent": 100.0,
+  "branch_target": 80,
+  "success": false,
+  "report_errors": [],
+  "collection": "tests/ only, archived evidence not included"
+}

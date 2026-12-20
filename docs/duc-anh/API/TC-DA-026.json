@@ -1,0 +1,232 @@
+{
+  "id": "TC-DA-026",
+  "at": "2026-12-15T09:58:32.252+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "request": {
+    "question": "Chỉ tiêu Toán 7140209?",
+    "history_limit": 0,
+    "session_id": "855547ac-8848-4f73-889d-eb72ee26498b"
+  },
+  "before": [
+    {
+      "role": "user",
+      "content": "M01"
+    },
+    {
+      "role": "assistant",
+      "content": "M02"
+    },
+    {
+      "role": "user",
+      "content": "M03"
+    },
+    {
+      "role": "assistant",
+      "content": "M04"
+    },
+    {
+      "role": "user",
+      "content": "M05"
+    },
+    {
+      "role": "assistant",
+      "content": "M06"
+    },
+    {
+      "role": "user",
+      "content": "M07"
+    },
+    {
+      "role": "assistant",
+      "content": "M08"
+    },
+    {
+      "role": "user",
+      "content": "M09"
+    },
+    {
+      "role": "assistant",
+      "content": "M10"
+    },
+    {
+      "role": "user",
+      "content": "M11"
+    },
+    {
+      "role": "assistant",
+      "content": "M12"
+    }
+  ],
+  "url": "http://testserver/api/chat",
+  "method": "POST",
+  "status": 200,
+  "response": {
+    "session_id": "855547ac-8848-4f73-889d-eb72ee26498b",
+    "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+    "citations": [
+      {
+        "source_id": "QA",
+        "document_version_id": "QA-01",
+        "section": "Đoạn 1"
+      }
+    ],
+    "document_version_id": "QA-01",
+    "mode": "mock"
+  },
+  "calls": [
+    {
+      "question": "Chỉ tiêu Toán 7140209?",
+      "history": [],
+      "segments": [
+        "Đoạn 1"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "message_id": "24e7d41a-5012-454b-9923-0d259523ce2c",
+      "role": "user",
+      "content": "M01",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "f5c4f5ae-6c3b-4f3a-95e7-90e5e8f5a2af",
+      "role": "assistant",
+      "content": "M02",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "10f151de-f2b3-484d-8e84-b91e4e474fad",
+      "role": "user",
+      "content": "M03",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "1f04cab4-9853-4c9b-ab94-784bf2a90cc7",
+      "role": "assistant",
+      "content": "M04",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "8dcac5ab-6ea4-434a-9622-9af8f469203f",
+      "role": "user",
+      "content": "M05",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "addf3e07-47fe-4641-9d82-745084425e27",
+      "role": "assistant",
+      "content": "M06",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "374ec28a-0bc3-4804-8805-6ce6c97c3f24",
+      "role": "user",
+      "content": "M07",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "ef14464d-f85f-4cbd-ba2d-b90ec833278f",
+      "role": "assistant",
+      "content": "M08",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "cd5522b5-3319-4efb-b271-d329b25a179e",
+      "role": "user",
+      "content": "M09",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "808d6bce-db8e-4f84-b9f2-4057ead6caf7",
+      "role": "assistant",
+      "content": "M10",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "d5a1c2c5-b00c-4bef-966c-2c4b43de4724",
+      "role": "user",
+      "content": "M11",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "200bfbd2-f461-4b37-b3f1-09b387b78d7e",
+      "role": "assistant",
+      "content": "M12",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "e4133a69-774d-4ad3-86a9-f86532534d3c",
+      "role": "user",
+      "content": "Chỉ tiêu Toán 7140209?",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:32",
+      "citations": []
+    },
+    {
+      "message_id": "b19b50e6-1162-41b1-926a-e9a1919b3f78",
+      "role": "assistant",
+      "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+      "citations_json": "[{\"source_id\": \"QA\", \"document_version_id\": \"QA-01\", \"section\": \"Đoạn 1\"}]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:32",
+      "citations": [
+        {
+          "source_id": "QA",
+          "document_version_id": "QA-01",
+          "section": "Đoạn 1"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "HTTP": true,
+    "body": true,
+    "metadata": true,
+    "question": true,
+    "history": true,
+    "stored": true
+  },
+  "actual": "200. 22 ký tự. 0 tin cũ gửi đi. 1 lần gọi hàm trả lời. 14 tin sau thử.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:32.299+07:00"
+}

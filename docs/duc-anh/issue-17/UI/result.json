@@ -1,0 +1,75 @@
+{
+  "case_id": "TC-SESSION-008",
+  "supplement": "UI xác nhận xóa theo FR-04.03",
+  "status": "Pass",
+  "operator": "Codex hỗ trợ Lê Đức Anh",
+  "reviewer": "Lê Đức Anh, chờ review",
+  "recorded_at": "2026-12-18T11:09:03.461459+07:00",
+  "execution": "Cua browser UI trên http://127.0.0.1:18717, mã main cố định, DB QA tạm, LLM mock. Đăng nhập tắt riêng cho fixture loopback.",
+  "dialog_message": "Xóa tất cả tin nhắn của cuộc trò chuyện hiện tại? Phiên sẽ được giữ lại.",
+  "sessions": {
+    "A": "9a5292fc-5915-4e03-ad23-57ab65484a05",
+    "B": "afe6a62c-ffd3-4fed-bb62-6f31f9c75987"
+  },
+  "checks": [
+    {
+      "check": "Hộp confirm xuất hiện trước xóa",
+      "expected": "Có Cancel và OK, nêu xóa tất cả tin nhắn hiện tại và giữ phiên.",
+      "actual": "Quan sát confirm với thông báo “Xóa tất cả tin nhắn của cuộc trò chuyện hiện tại? Phiên sẽ được giữ lại.”, có Cancel và OK.",
+      "passed": true,
+      "evidence": "02_dialog_observation.json"
+    },
+    {
+      "check": "Hủy xóa giữ nguyên dữ liệu",
+      "expected": "Giữ nguyên phiên, tin nhắn và ngành đã lưu.",
+      "actual": "DB trước/sau Cancel giống nhau. Còn 2 phiên, 4 tin và 1 ngành.",
+      "passed": true,
+      "evidence": "03_after_cancel.json"
+    },
+    {
+      "check": "Hủy không gửi DELETE",
+      "expected": "Không phát sinh request DELETE.",
+      "actual": "Số DELETE trước và sau Cancel là 0 và 0.",
+      "passed": true,
+      "evidence": "03_after_cancel.json"
+    },
+    {
+      "check": "Xác nhận gửi DELETE đúng phiên",
+      "expected": "Đúng 1 DELETE vào lịch sử phiên A, trả 204.",
+      "actual": "[{\"time\": \"2026-12-18T11:06:21.161551+07:00\", \"method\": \"DELETE\", \"path\": \"/api/sessions/9a5292fc-5915-4e03-ad23-57ab65484a05/messages\", \"status\": 204}]",
+      "passed": true,
+      "evidence": "04_after_confirm.json"
+    },
+    {
+      "check": "Xác nhận xóa hết tin và giữ phiên",
+      "expected": "A không còn tin, hai mã phiên giữ nguyên.",
+      "actual": "A còn 0 tin. Bảng sessions giống trước xóa. Giao diện hiển thị màn hình chào.",
+      "passed": true,
+      "evidence": "04_after_confirm.json; 04_after_confirm.jpg"
+    },
+    {
+      "check": "Giữ ngành quan tâm",
+      "expected": "Danh sách ngành không thay đổi.",
+      "actual": "Bảng favorites trước/sau xóa giống nhau. Giao diện Đã lưu (1/5) còn Sư phạm Toán học, mã 7140209.",
+      "passed": true,
+      "evidence": "04_after_confirm.json; 05_favorite_retained.jpg"
+    },
+    {
+      "check": "Không ảnh hưởng phiên B",
+      "expected": "Mọi tin nhắn của B giữ nguyên.",
+      "actual": "Hai tin B giữ nguyên nội dung, ID, nguồn, phiên bản và thời điểm trong DB. UI tải lại vẫn hiện hội thoại B.",
+      "passed": true,
+      "evidence": "10_final.json; 07_other_session_retained.jpg; 08_after_reload.jpg"
+    },
+    {
+      "check": "Chat tiếp và tải lại trên cùng phiên A",
+      "expected": "Dùng lại mã A, lưu đúng hai tin mới, tin cũ không quay lại.",
+      "actual": "Cùng mã A có đúng user “Sư phạm Toán học — QA UI17 phiên A sau xóa” và một tin assistant mới. Sau tải lại UI chỉ hiện hai tin mới.",
+      "passed": true,
+      "evidence": "10_final.json; 06_continue_same_session.jpg; 09_A_after_reload.jpg"
+    }
+  ],
+  "count_as_new_test_case": false,
+  "human_manual_run": false,
+  "github_modified": false
+}

@@ -1,0 +1,281 @@
+{
+  "checked_at": "2026-12-18",
+  "repository": "Supzxjee/Nhom1_KTPM",
+  "issues": [
+    {
+      "number": 29,
+      "title": "[BUG] Auto-seed kích hoạt tài liệu bỏ qua Nháp → Đã kiểm tra (FR-05)",
+      "state": "open",
+      "updated_at": "2026-12-14T16:42:47Z",
+      "assignees": []
+    },
+    {
+      "number": 28,
+      "title": "[BUG] - Lưu ngành đồng thời vượt giới hạn 5 ngành (FR-03)",
+      "state": "open",
+      "updated_at": "2026-12-14T16:44:41Z",
+      "assignees": []
+    },
+    {
+      "number": 26,
+      "title": "[Kiến Lâm] Tổng hợp lỗi, retest và kiểm thử hồi quy",
+      "state": "open",
+      "updated_at": "2026-12-15T06:40:26Z",
+      "assignees": [
+        "LeoChau7569"
+      ]
+    },
+    {
+      "number": 25,
+      "title": "[Kiến Lâm] Kiểm thử AI với câu GQ-34 đến GQ-43",
+      "state": "open",
+      "updated_at": "2026-12-15T06:40:35Z",
+      "assignees": [
+        "LeoChau7569"
+      ]
+    },
+    {
+      "number": 24,
+      "title": "[Kiến Lâm] Hoàn thiện và chạy kiểm thử tự động UI/API",
+      "state": "open",
+      "updated_at": "2026-12-15T06:40:19Z",
+      "assignees": [
+        "LeoChau7569"
+      ]
+    },
+    {
+      "number": 23,
+      "title": "[Bảo Châu] Tổ chức 2 phiên kiểm thử thăm dò",
+      "state": "open",
+      "updated_at": "2026-12-10T16:03:04Z",
+      "assignees": [
+        "vtbc0906"
+      ]
+    },
+    {
+      "number": 22,
+      "title": "[Bảo Châu] Kiểm thử AI với câu GQ-12 đến GQ-22",
+      "state": "open",
+      "updated_at": "2026-12-10T16:03:02Z",
+      "assignees": [
+        "vtbc0906"
+      ]
+    },
+    {
+      "number": 21,
+      "title": "[Hoàng Thảo] Kiểm thử AI với câu GQ-23 đến GQ-33",
+      "state": "open",
+      "updated_at": "2026-12-10T16:02:57Z",
+      "assignees": [
+        "Kana-lvht"
+      ]
+    },
+    {
+      "number": 20,
+      "title": "[Đức Anh] Tổng hợp kết quả các đợt kiểm thử",
+      "state": "closed",
+      "updated_at": "2026-12-15T06:27:49Z",
+      "assignees": [
+        "Supzxjee"
+      ]
+    },
+    {
+      "number": 19,
+      "title": "[Đức Anh] Kiểm thử AI với câu GQ-01 đến GQ-11",
+      "state": "closed",
+      "updated_at": "2026-12-15T06:22:38Z",
+      "assignees": [
+        "Supzxjee"
+      ]
+    },
+    {
+      "number": 18,
+      "title": "[Bảo Châu] Kiểm thử giao diện chat và xử lý lỗi",
+      "state": "closed",
+      "updated_at": "2026-12-15T06:23:11Z",
+      "assignees": [
+        "vtbc0906"
+      ]
+    },
+    {
+      "number": 17,
+      "title": "[Hoàng Thảo] Kiểm thử phiên, lịch sử và đăng nhập",
+      "state": "open",
+      "updated_at": "2026-12-10T16:02:40Z",
+      "assignees": [
+        "Kana-lvht"
+      ]
+    },
+    {
+      "number": 16,
+      "title": "[COMP1307][T06] Ước lượng ba điểm cho 3 công việc chính",
+      "state": "closed",
+      "updated_at": "2026-12-10T16:04:43Z",
+      "assignees": [
+        "Kana-lvht"
+      ]
+    },
+    {
+      "number": 15,
+      "title": "[COMP1307][T05] Hoàn thiện kế hoạch 5–8 trang và ma trận ≥6 rủi ro",
+      "state": "closed",
+      "updated_at": "2026-12-10T16:04:40Z",
+      "assignees": [
+        "Supzxjee"
+      ]
+    },
+    {
+      "number": 14,
+      "title": "[COMP1307][T04] Đối chiếu và cố định nguồn PDF tuyển sinh SPS 2026",
+      "state": "closed",
+      "updated_at": "2026-12-10T16:04:38Z",
+      "assignees": [
+        "vtbc0906"
+      ]
+    },
+    {
+      "number": 13,
+      "title": "[Đức Anh] Review yêu cầu và lập bảng RTM",
+      "state": "closed",
+      "updated_at": "2026-12-15T06:42:59Z",
+      "assignees": [
+        "Supzxjee"
+      ]
+    },
+    {
+      "number": 12,
+      "title": "[Hoàng Thảo] Chuẩn bị môi trường chạy test và CI",
+      "state": "open",
+      "updated_at": "2026-12-10T16:02:56Z",
+      "assignees": [
+        "Kana-lvht"
+      ]
+    },
+    {
+      "number": 11,
+      "title": "[COMP1307][T01] Chốt đăng ký, phân vai và cấu hình GitHub Project",
+      "state": "closed",
+      "updated_at": "2026-12-10T16:04:35Z",
+      "assignees": [
+        "Supzxjee"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "[BUG] Swag Labs – Trường Last Name bị xóa khi nhập thông tin thanh toán",
+      "state": "open",
+      "updated_at": "2026-11-17T12:52:07Z",
+      "assignees": []
+    },
+    {
+      "number": 8,
+      "title": "[BUG] Swag Labs – Không thêm được Sauce Labs Fleece Jacket vào giỏ hàng",
+      "state": "open",
+      "updated_at": "2026-11-17T12:51:12Z",
+      "assignees": []
+    },
+    {
+      "number": 7,
+      "title": "[B05][Swag Labs][TC-SORT-004] problem_user: Price (low to high) không sắp xếp tăng dần",
+      "state": "open",
+      "updated_at": "2026-11-17T12:49:07Z",
+      "assignees": []
+    },
+    {
+      "number": 6,
+      "title": "[BUG]",
+      "state": "open",
+      "updated_at": "2026-11-17T12:12:32Z",
+      "assignees": []
+    },
+    {
+      "number": 5,
+      "title": "[Setup] Tạo khung file Excel 6 sheet & Issue Template trên GitHub",
+      "state": "closed",
+      "updated_at": "2026-11-15T06:23:21Z",
+      "assignees": [
+        "Supzxjee"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "[Hoàng Thảo] Kiểm thử hộp trắng và unit test",
+      "state": "open",
+      "updated_at": "2026-12-10T16:02:42Z",
+      "assignees": [
+        "Kana-lvht"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "[Bảo Châu] Hoàn thiện bộ câu hỏi và đáp án chuẩn cho AI",
+      "state": "closed",
+      "updated_at": "2026-12-15T06:37:46Z",
+      "assignees": [
+        "vtbc0906"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "[Kiến Lâm] Kiểm thử lưu ngành quan tâm và trạng thái tài liệu",
+      "state": "open",
+      "updated_at": "2026-12-15T06:40:11Z",
+      "assignees": [
+        "LeoChau7569"
+      ]
+    },
+    {
+      "number": 1,
+      "title": "[Đức Anh] Thiết kế và chạy 35 ca kiểm thử EP/BVA",
+      "state": "closed",
+      "updated_at": "2026-12-15T05:37:01Z",
+      "assignees": [
+        "Supzxjee"
+      ]
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 30,
+      "title": "test(ui): thiet ke va thuc thi 12 ca kiem thu giao dien chat TC-UI-00…",
+      "state": "open",
+      "merged_at": null,
+      "head_ref": "feat/chat-ui-testing-baochau",
+      "head_sha": "7169a158b344c3e80a342f182b76b3932604c33d"
+    },
+    {
+      "number": 27,
+      "title": "docs: complete AI golden questions and answers",
+      "state": "open",
+      "merged_at": null,
+      "head_ref": "feat/golden-questions-baochau",
+      "head_sha": "d708e2db393b0976fa180d250385cb6956ae52fd"
+    },
+    {
+      "number": 10,
+      "title": "test: FR-03/FR-05 bảng quyết định & chuyển trạng thái + 19 kịch bản tự động API/UI (#2, #24)",
+      "state": "open",
+      "merged_at": null,
+      "head_ref": "Lam-Chau",
+      "head_sha": "380e49c722038ffc512b3b8f079fcae66a643343"
+    }
+  ],
+  "branches": [
+    {
+      "name": "Lam-Chau",
+      "sha": "380e49c722038ffc512b3b8f079fcae66a643343"
+    },
+    {
+      "name": "feat/chat-ui-testing-baochau",
+      "sha": "7169a158b344c3e80a342f182b76b3932604c33d"
+    },
+    {
+      "name": "feat/golden-questions-baochau",
+      "sha": "d708e2db393b0976fa180d250385cb6956ae52fd"
+    },
+    {
+      "name": "main",
+      "sha": "24f3a0ec60efe67b2fca1639402e917d3ac34a56"
+    }
+  ]
+}

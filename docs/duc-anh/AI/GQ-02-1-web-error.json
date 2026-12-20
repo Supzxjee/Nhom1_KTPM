@@ -1,0 +1,35 @@
+{
+  "id": "GQ-02-1",
+  "start": "2026-12-15T09:55:47.451+07:00",
+  "env": {
+    "base": "https://hcmuehub.online",
+    "health": {
+      "ok": true,
+      "llm_mode": "gemini",
+      "llm_configured": true,
+      "dataset": "SPS_2026",
+      "dataset_verified": false
+    },
+    "app": {
+      "title": "HCMUE Admissions Chatbot – SRS v1.1",
+      "version": "0.7.0"
+    },
+    "model": "không công bố qua API",
+    "at": "2026-12-15T09:55:34.196+07:00"
+  },
+  "reference": [
+    "Trường Đại học Sư Phạm Thành phố Hồ Chí Minh",
+    "HCMUE_SPS_2026.pdf, trang 1: tên trường ở phần đầu tài liệu.",
+    "Đạt khi nêu đúng tên trường. Chấp nhận cách viết hoa/thường và viết tắt sau khi đã xác định rõ trường."
+  ],
+  "question": "Tên trường đại học được nêu trong tài liệu tuyển sinh 2026 là gì?",
+  "request": {
+    "session_id": "4d815c5f-ffb2-492d-a034-cc70ea2db9b0",
+    "question": "Tên trường đại học được nêu trong tài liệu tuyển sinh 2026 là gì?",
+    "history_limit": 0
+  },
+  "ms": 882,
+  "status": 200,
+  "raw": "{\"session_id\":\"4d815c5f-ffb2-492d-a034-cc70ea2db9b0\",\"answer\":\"Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.\",\"citations\":[],\"document_version_id\":\"DV-DD1BC4DBDC77\",\"mode\":\"gemini\"}",
+  "finish": "2026-12-15T09:55:48.790+07:00"
+}

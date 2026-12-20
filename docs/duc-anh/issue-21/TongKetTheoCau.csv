@@ -1,0 +1,12 @@
+﻿id,question,main,pass,content_fail,service_fail,extra_pass,usable
+GQ-23,Ngành Sư phạm Ngữ văn có mã gì và chỉ tiêu bao nhiêu?,3,3,0,0,0,3
+GQ-24,"Theo PDF tuyển sinh SPS năm 2026, hãy liệt kê đầy đủ các ngành có mã bắt đầu bằng 71402 và số lượng tuyển sinh là 50, kèm mã ngành.",3,0,3,0,0,3
+GQ-25,Ngành có mã 7140232 tên là gì và chỉ tiêu bao nhiêu?,3,3,0,0,0,3
+GQ-26,"So sánh chỉ tiêu giữa Ngôn ngữ Anh và Ngôn ngữ Nga, chênh lệch bao nhiêu?",3,3,0,0,0,3
+GQ-27,Mã chương trình và chỉ tiêu của Giáo dục Tiểu học (song ngữ Việt - Anh) là gì?,3,3,0,0,0,3
+GQ-28,"Ngành Sư phạm Tiếng Trung Quốc có mã gì, chỉ tiêu bao nhiêu và tổ hợp D04 bao gồm môn nào?",3,3,0,0,0,3
+GQ-29,"Theo PDF tuyển sinh SPS năm 2026, điểm chuẩn trúng tuyển ngành Sư phạm Toán học là bao nhiêu?",3,2,0,1,1,3
+GQ-30,Học phí của ngành Công nghệ thông tin năm 2026 là bao nhiêu?,3,3,0,0,0,3
+GQ-31,Trường Đại học Sư Phạm TP.HCM có bao nhiêu khuôn viên?,3,3,0,0,0,3
+GQ-32,"Theo PDF tuyển sinh SPS năm 2026, có thông tin nào xác nhận chương trình đào tạo Suzuki không?",3,3,0,0,0,3
+GQ-33,"Theo PDF tuyển sinh SPS năm 2026, điểm chuẩn ngành Ngôn ngữ Nhật năm 2025 là bao nhiêu?",3,3,0,0,0,3

@@ -1,0 +1,52 @@
+{
+  "id": "TC-DA-002",
+  "start": "2026-12-15T10:17:32.995+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": null,
+  "session": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions",
+    "body": {},
+    "status": 201,
+    "ms": 44.19,
+    "raw": "{\"session_id\":\"2a19a949-e822-4bff-8631-8930d7a76629\"}"
+  },
+  "before": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/2a19a949-e822-4bff-8631-8930d7a76629/messages",
+    "body": null,
+    "status": 200,
+    "ms": 27.19,
+    "raw": "{\"session_id\":\"2a19a949-e822-4bff-8631-8930d7a76629\",\"messages\":[]}"
+  },
+  "exchange": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/chat",
+    "body": {
+      "question": "A",
+      "history_limit": 0,
+      "session_id": "2a19a949-e822-4bff-8631-8930d7a76629"
+    },
+    "status": 200,
+    "ms": 11.19,
+    "raw": "{\"session_id\":\"2a19a949-e822-4bff-8631-8930d7a76629\",\"answer\":\"Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.\",\"citations\":[],\"document_version_id\":\"QA-01\",\"mode\":\"mock\"}"
+  },
+  "answer_calls": [
+    {
+      "at": "2026-12-15T10:17:33.073+07:00",
+      "question": "A",
+      "sections": [],
+      "history": []
+    }
+  ],
+  "after": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/2a19a949-e822-4bff-8631-8930d7a76629/messages",
+    "body": null,
+    "status": 200,
+    "ms": 3.81,
+    "raw": "{\"session_id\":\"2a19a949-e822-4bff-8631-8930d7a76629\",\"messages\":[{\"message_id\":\"bdb0b1ed-8ee8-47e8-b98c-19fa9e2d9a8a\",\"role\":\"user\",\"content\":\"A\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-12-15 03:17:33\",\"citations\":[]},{\"message_id\":\"5c0170d9-eabe-4dcf-af85-e64a4dbc1d5f\",\"role\":\"assistant\",\"content\":\"Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-12-15 03:17:33\",\"citations\":[]}]}"
+  },
+  "end": "2026-12-15T10:17:33.082+07:00"
+}

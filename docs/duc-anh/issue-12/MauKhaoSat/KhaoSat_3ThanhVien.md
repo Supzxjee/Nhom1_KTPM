@@ -1,0 +1,57 @@
+# Mẫu khảo sát môi trường của 3 thành viên hiện tại — issue #12
+
+Phụ trách hỗ trợ môi trường và CI là Lê Đức Anh, tiếp nhận công việc trước đây giao Thảo theo cập nhật của nhóm. Ba thành viên hiện tại tự cài/chạy và khảo sát 30–45 phút, rồi điền phần của mình. Các ô để trống là chưa có dữ liệu. Lượt smoke test tự động của Codex được lưu riêng, không điền thay thời gian hay thao tác của thành viên.
+
+Các mục nên thử gồm mở ứng dụng, tạo/chuyển phiên, gửi câu hỏi, xem nguồn, tra cứu/lưu ngành, xem/xóa lịch sử và một tình huống lỗi. Ghi điều đã thực hiện và quan sát được. Gặp lỗi có sẵn thì dẫn link để tránh lập trùng.
+
+## Lê Đức Anh — @Supzxjee
+
+Trạng thái: Chờ thành viên tự điền.
+
+| Thông tin | Nội dung tự điền |
+|---|---|
+| Ngày, giờ bắt đầu/kết thúc và số phút | |
+| Máy/hệ điều hành, trình duyệt | |
+| Python và các phiên bản công cụ đã dùng | |
+| Commit hoặc URL ứng dụng | |
+| Local mock hay website AI thật, phiên bản nguồn | |
+| Lệnh cài/chạy đã thử, kết quả | |
+| Thao tác và câu hỏi đã thử | |
+| Điểm nghi ngờ, Actual và Expected theo SRS | |
+| Minh chứng, mã ca hoặc link issue liên quan | |
+| Trở ngại cần nhóm hỗ trợ | |
+
+## Trần Bảo Châu — @vtbc0906
+
+Trạng thái: Chờ thành viên tự điền.
+
+| Thông tin | Nội dung tự điền |
+|---|---|
+| Ngày, giờ bắt đầu/kết thúc và số phút | |
+| Máy/hệ điều hành, trình duyệt | |
+| Python và các phiên bản công cụ đã dùng | |
+| Commit hoặc URL ứng dụng | |
+| Local mock hay website AI thật, phiên bản nguồn | |
+| Lệnh cài/chạy đã thử, kết quả | |
+| Thao tác và câu hỏi đã thử | |
+| Điểm nghi ngờ, Actual và Expected theo SRS | |
+| Minh chứng, mã ca hoặc link issue liên quan | |
+| Trở ngại cần nhóm hỗ trợ | |
+
+## Châu Kiến Lâm — @LeoChau7569
+
+Trạng thái: Chờ thành viên tự điền.
+
+| Thông tin | Nội dung tự điền |
+|---|---|
+| Ngày, giờ bắt đầu/kết thúc và số phút | |
+| Máy/hệ điều hành, trình duyệt | |
+| Python và các phiên bản công cụ đã dùng | |
+| Commit hoặc URL ứng dụng | |
+| Local mock hay website AI thật, phiên bản nguồn | |
+| Lệnh cài/chạy đã thử, kết quả | |
+| Thao tác và câu hỏi đã thử | |
+| Điểm nghi ngờ, Actual và Expected theo SRS | |
+| Minh chứng, mã ca hoặc link issue liên quan | |
+| Trở ngại cần nhóm hỗ trợ | |
+

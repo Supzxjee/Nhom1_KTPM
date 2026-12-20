@@ -1,0 +1,13 @@
+{
+  "source_commit": "5eb111f2443a4339d88052fdf682471107ff66b3",
+  "source_files": 283,
+  "sha256": {
+    "README.md": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    ".github/workflows/tests.yml": "c1a58e1a375a330121d763e50a4fd06ad9bd5b71f35ff770e360a11373aac454",
+    "requirements.txt": "25de813ca1fcda3a6aa38cfeaeee81357b687a63c61c0b706eceedb001e51829",
+    ".python-version": "8dfda54ba2f66ab3a8ebab460f4338bbeea1fb1e0f85ce06fe3530aa3c64679b",
+    ".gitignore": "c82d508a4e5162d417f4654367abeb708d9f1f5c482656fc1b26fda2cbc230b4"
+  },
+  "local_checkout": "isolated archive, no user .env or DB",
+  "github_modified": false
+}

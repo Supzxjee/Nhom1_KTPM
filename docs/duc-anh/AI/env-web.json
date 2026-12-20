@@ -1,0 +1,16 @@
+{
+  "base": "https://hcmuehub.online",
+  "health": {
+    "ok": true,
+    "llm_mode": "gemini",
+    "llm_configured": true,
+    "dataset": "SPS_2026",
+    "dataset_verified": false
+  },
+  "app": {
+    "title": "HCMUE Admissions Chatbot – SRS v1.1",
+    "version": "0.7.0"
+  },
+  "model": "không công bố qua API",
+  "at": "2026-12-15T09:55:34.196+07:00"
+}

@@ -1,0 +1,14 @@
+{
+  "test_id": "GQ-21-R01",
+  "question_id": "GQ-21",
+  "run": 1,
+  "timestamp": "2026-12-17T00:01:15.702008+07:00",
+  "endpoint": "POST /api/chat",
+  "http_status": 503,
+  "error_code": "LLM_UNAVAILABLE",
+  "status": "ERROR",
+  "chat_response_time_s": 1.091,
+  "total_time_s": 1.604,
+  "error_detail": "HTTP 503 [LLM_UNAVAILABLE]: Gemini API trả lỗi HTTP 503; kiểm tra key, model và hạn mức.",
+  "raw_body_snippet": "{\"error\":{\"code\":\"LLM_UNAVAILABLE\",\"message\":\"Gemini API trả lỗi HTTP 503; kiểm tra key, model và hạn mức.\",\"field\":null}}"
+}

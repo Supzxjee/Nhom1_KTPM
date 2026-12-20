@@ -1,0 +1,43 @@
+{
+  "id": "TC-DA-023",
+  "start": "2026-12-15T10:19:22.025+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": null,
+  "session": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions",
+    "body": {},
+    "status": 201,
+    "ms": 26.47,
+    "raw": "{\"session_id\":\"26480380-9f34-4c71-9c8b-bce9fbd08fa9\"}"
+  },
+  "before": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/26480380-9f34-4c71-9c8b-bce9fbd08fa9/favorites",
+    "body": null,
+    "status": 200,
+    "ms": 15.9,
+    "raw": "{\"session_id\":\"26480380-9f34-4c71-9c8b-bce9fbd08fa9\",\"items\":[]}"
+  },
+  "exchange": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions/26480380-9f34-4c71-9c8b-bce9fbd08fa9/favorites",
+    "body": {
+      "major_code": 7140209
+    },
+    "status": 422,
+    "ms": 28.19,
+    "raw": "{\"error\":{\"code\":\"INVALID_TYPE\",\"message\":\"Mã ngành phải là chuỗi.\",\"field\":\"major_code\"}}"
+  },
+  "answer_calls": [],
+  "after": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/26480380-9f34-4c71-9c8b-bce9fbd08fa9/favorites",
+    "body": null,
+    "status": 200,
+    "ms": 16.29,
+    "raw": "{\"session_id\":\"26480380-9f34-4c71-9c8b-bce9fbd08fa9\",\"items\":[]}"
+  },
+  "end": "2026-12-15T10:19:22.114+07:00"
+}

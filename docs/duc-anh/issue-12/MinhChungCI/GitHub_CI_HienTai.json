@@ -1,0 +1,115 @@
+{
+  "run": {
+    "id": 50286465896,
+    "html_url": "https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/50286465896",
+    "head_sha": "5eb111f2443a4339d88052fdf682471107ff66b3",
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-18T11:32:16Z",
+    "updated_at": "2026-12-18T11:33:18Z"
+  },
+  "jobs": {
+    "total_count": 1,
+    "jobs": [
+      {
+        "id": 155105559650,
+        "run_id": 50286465896,
+        "workflow_name": "Unit and API tests",
+        "head_branch": "main",
+        "run_url": "https://api.github.com/repos/Supzxjee/Nhom1_KTPM/actions/runs/50286465896",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOVZX1Cc8AAAAkHQMEYg",
+        "head_sha": "5eb111f2443a4339d88052fdf682471107ff66b3",
+        "url": "https://api.github.com/repos/Supzxjee/Nhom1_KTPM/actions/jobs/155105559650",
+        "html_url": "https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/50286465896/job/155105559650",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-18T11:32:16Z",
+        "started_at": "2026-12-18T11:32:25Z",
+        "completed_at": "2026-12-18T11:33:17Z",
+        "name": "tests",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-12-18T11:32:26Z",
+            "completed_at": "2026-12-18T11:32:29Z"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-12-18T11:32:29Z",
+            "completed_at": "2026-12-18T11:32:30Z"
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-12-18T11:32:30Z",
+            "completed_at": "2026-12-18T11:32:31Z"
+          },
+          {
+            "name": "Run python -m pip install -r requirements.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-12-18T11:32:31Z",
+            "completed_at": "2026-12-18T11:32:49Z"
+          },
+          {
+            "name": "Run python -m pytest -q --cov=app.validators --cov-branch --cov-report=term-missing",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-12-18T11:32:49Z",
+            "completed_at": "2026-12-18T11:33:15Z"
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9,
+            "started_at": "2026-12-18T11:33:15Z",
+            "completed_at": "2026-12-18T11:33:15Z"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10,
+            "started_at": "2026-12-18T11:33:15Z",
+            "completed_at": "2026-12-18T11:33:15Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11,
+            "started_at": "2026-12-18T11:33:15Z",
+            "completed_at": "2026-12-18T11:33:15Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/Supzxjee/Nhom1_KTPM/check-runs/155105559650",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "runner_id": 1000000350,
+        "runner_name": "GitHub Actions 1000000350",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      }
+    ]
+  },
+  "artifacts": {
+    "total_count": 0,
+    "artifacts": []
+  },
+  "observed": "Existing workflow before proposed issue #12 changes",
+  "new_workflow_published": false
+}

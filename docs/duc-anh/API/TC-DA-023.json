@@ -1,0 +1,36 @@
+{
+  "id": "TC-DA-023",
+  "at": "2026-12-15T09:58:32.158+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "request": {
+    "major_code": 7140209
+  },
+  "before": [],
+  "url": "http://testserver/api/sessions/7c9517ac-f51a-4e97-8916-5a73fd686365/favorites",
+  "method": "POST",
+  "status": 422,
+  "response": {
+    "error": {
+      "code": "INVALID_TYPE",
+      "message": "Mã ngành phải là chuỗi.",
+      "field": "major_code"
+    }
+  },
+  "calls": [],
+  "after": {
+    "session_id": "7c9517ac-f51a-4e97-8916-5a73fd686365",
+    "items": []
+  },
+  "checks": {
+    "HTTP": true,
+    "field": true,
+    "message": true,
+    "no_call": true,
+    "unchanged": true
+  },
+  "actual": "422 INVALID_TYPE (major_code). Mã ngành phải là chuỗi. Còn 0 mục.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:32.189+07:00"
+}

@@ -1,0 +1,36 @@
+Browser tab: 2, Title: "HCMUE Hub · Trợ lý tuyển sinh", URL: "http://127.0.0.1:18717/".
+1 AXWebArea HCMUE Hub · Trợ lý tuyển sinh, URL: 127.0.0.1:18717/
+	2 container Description: Lịch sử hội thoại, ID: sidebar
+		3 text HCMUE Hub
+		4 text Trợ lý tuyển sinh · 2026
+		5 button ＋  Cuộc trò chuyện mới, ID: newBtn
+		6 text HỘI THOẠI CỦA BẠN
+		7 container sessionList
+			8 button Sư phạm Toán học — QA UI17 phiên B…
+			9 button Sư phạm Toán học — QA UI17 phiên A
+		10 container
+			11 text Dự án học phần Kiểm thử phần mềm
+			12 text Không phải kênh tư vấn chính thức của HCMUE
+			13 link Description: Tài liệu API ↗, Value: 127.0.0.1:18717/docs
+	14 container
+		15 button Description: Mở lịch sử, ID: menuBtn
+		16 text Trợ lý tuyển sinh HCMUE
+		17 text Tư vấn theo tài liệu tuyển sinh SPS · 2026
+		18 button Description: Tra cứu ngành, ID: majorBtn
+		19 button Description: Xóa lịch sử hội thoại, Help: Xóa lịch sử hội thoại hiện tại, ID: clearBtn
+		20 button Description: Ngành quan tâm, ID: favoritesBtn
+		21 container Description: Nội dung hội thoại, ID: timeline
+			22 container messages
+				23 container
+					24 text Sư phạm Toán học — QA UI17 phiên B đối chứng 11:06
+				25 container
+					26 text ✦ [MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209. Nguồn giả dành cho kiểm thử giao diện. Nguồn tham khảo
+					27 text ▤ Đoạn 1 · QA-UI17
+					28 text 11:06
+		29 container chatForm
+			30 text entry area (settable) Description: Nhập câu hỏi tuyển sinh, ID: question
+			31 button Description: Gửi tin nhắn, ID: sendBtn
+		32 text ⓘ  AI có thể nhầm lẫn. Hãy kiểm tra nguồn chính thức trước khi quyết định.
+		33 text 0/500
+
+The focused UI element is 1 AXWebArea HCMUE Hub · Trợ lý tuyển sinh, URL: 127.0.0.1:18717/
