@@ -35,7 +35,7 @@ def rt28(trials=20):
     tmp = Path(tempfile.mkdtemp())
     port = free_port()
     env = dict(os.environ, DB_PATH=str(tmp / 'qa.db'), LLM_MODE='mock', AUTO_SEED='0',
-               ADMIN_TOKEN='qa-admin-token', TEAM_USERNAME='', TEAM_PASSWORD='')
+               ADMIN_TOKEN='test-admin-token', TEAM_USERNAME='', TEAM_PASSWORD='')
     srv = subprocess.Popen([sys.executable, '-m', 'uvicorn', 'app.main:app', '--port', str(port), '--workers', '1'],
                            cwd=ROOT, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
@@ -69,7 +69,7 @@ def rt28(trials=20):
 def rt29():
     from fastapi.testclient import TestClient
     tmp = Path(tempfile.mkdtemp())
-    os.environ.update(DB_PATH=str(tmp / 'fresh.db'), LLM_MODE='mock', ADMIN_TOKEN='qa-admin-token',
+    os.environ.update(DB_PATH=str(tmp / 'fresh.db'), LLM_MODE='mock', ADMIN_TOKEN='test-admin-token',
                       TEAM_USERNAME='', TEAM_PASSWORD='')
     os.environ.pop('AUTO_SEED', None)            # cấu hình mặc định như khi deploy
     import importlib, app.main as m
@@ -96,7 +96,7 @@ def rtb03():
     for label, reply in [('fallback có xuống dòng (giống Gemini ở GQ-38 lượt 1)', FALLBACK_NL),
                          ('fallback nguyên văn (đối chứng)', m.FALLBACK)]:
         tmp = Path(tempfile.mkdtemp())
-        os.environ.update(DB_PATH=str(tmp / 'b03.db'), LLM_MODE='mock', ADMIN_TOKEN='qa-admin-token',
+        os.environ.update(DB_PATH=str(tmp / 'b03.db'), LLM_MODE='mock', ADMIN_TOKEN='test-admin-token',
                           TEAM_USERNAME='', TEAM_PASSWORD='')
         os.environ.pop('AUTO_SEED', None)
         importlib.reload(m)
