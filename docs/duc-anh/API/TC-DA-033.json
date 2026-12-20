@@ -1,0 +1,193 @@
+{
+  "id": "TC-DA-033",
+  "at": "2026-12-15T09:58:32.587+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "request": {
+    "question": "Chỉ tiêu Toán 7140209?",
+    "history_limit": "5",
+    "session_id": "1a6465bc-7488-488e-a57d-ad152a95431a"
+  },
+  "before": [
+    {
+      "role": "user",
+      "content": "M01"
+    },
+    {
+      "role": "assistant",
+      "content": "M02"
+    },
+    {
+      "role": "user",
+      "content": "M03"
+    },
+    {
+      "role": "assistant",
+      "content": "M04"
+    },
+    {
+      "role": "user",
+      "content": "M05"
+    },
+    {
+      "role": "assistant",
+      "content": "M06"
+    },
+    {
+      "role": "user",
+      "content": "M07"
+    },
+    {
+      "role": "assistant",
+      "content": "M08"
+    },
+    {
+      "role": "user",
+      "content": "M09"
+    },
+    {
+      "role": "assistant",
+      "content": "M10"
+    },
+    {
+      "role": "user",
+      "content": "M11"
+    },
+    {
+      "role": "assistant",
+      "content": "M12"
+    }
+  ],
+  "url": "http://testserver/api/chat",
+  "method": "POST",
+  "status": 422,
+  "response": {
+    "error": {
+      "code": "INVALID_TYPE",
+      "message": "history_limit phải là số nguyên.",
+      "field": "history_limit"
+    }
+  },
+  "calls": [],
+  "after": [
+    {
+      "message_id": "8cf3f6f6-f6bf-4724-889e-43295199ea73",
+      "role": "user",
+      "content": "M01",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "ddd2181f-fb62-450a-a08f-44f910a1f944",
+      "role": "assistant",
+      "content": "M02",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "c0376ed5-36e4-41d9-a53c-bb38450f1062",
+      "role": "user",
+      "content": "M03",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "946b12b4-8e0a-448a-ae9e-feb288079f87",
+      "role": "assistant",
+      "content": "M04",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "a4c802d2-723a-419f-9e1c-2af7ea263998",
+      "role": "user",
+      "content": "M05",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "551ff6fa-0743-4ea4-a4c3-a830a44dd9f6",
+      "role": "assistant",
+      "content": "M06",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "61a5c5a2-7d29-4ee3-93b9-aa1c71c93d6f",
+      "role": "user",
+      "content": "M07",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "b47d2267-3e7e-4e37-a5c4-25cbd44d3c1f",
+      "role": "assistant",
+      "content": "M08",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "c77c4616-b1e3-45bd-b966-ae1e5deb8203",
+      "role": "user",
+      "content": "M09",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "021de556-4299-4367-ba3a-f53a047b418d",
+      "role": "assistant",
+      "content": "M10",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "a7d6e408-12da-4c7f-b75c-fd8db9e616fe",
+      "role": "user",
+      "content": "M11",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    },
+    {
+      "message_id": "bee08253-2d0a-4660-8e75-4e97abc92ecb",
+      "role": "assistant",
+      "content": "M12",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-01-01 00:00:00",
+      "citations": []
+    }
+  ],
+  "checks": {
+    "HTTP": true,
+    "field": true,
+    "message": true,
+    "no_call": true,
+    "stored": true
+  },
+  "actual": "422 INVALID_TYPE (history_limit). history_limit phải là số nguyên. 0 lần gọi hàm trả lời. 12 tin sau thử.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:32.622+07:00"
+}

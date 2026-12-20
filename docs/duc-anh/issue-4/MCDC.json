@@ -1,0 +1,346 @@
+{
+  "criteria": "unique-cause, logical vectors and actual short-circuit observations shown separately",
+  "conditions": [
+    {
+      "decision": "D1",
+      "condition": "A",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-001",
+          "vector": [
+            false,
+            true
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D1.A": false
+          }
+        },
+        {
+          "case_id": "WB-003",
+          "vector": [
+            true,
+            true
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D1.A": true,
+            "D1.B": true
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    },
+    {
+      "decision": "D1",
+      "condition": "B",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-002",
+          "vector": [
+            true,
+            false
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D1.A": true,
+            "D1.B": false
+          }
+        },
+        {
+          "case_id": "WB-003",
+          "vector": [
+            true,
+            true
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D1.A": true,
+            "D1.B": true
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    },
+    {
+      "decision": "D4",
+      "condition": "A",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-001",
+          "vector": [
+            false,
+            false
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D4.A": false,
+            "D4.B": false
+          }
+        },
+        {
+          "case_id": "WB-004",
+          "vector": [
+            true,
+            false
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D4.A": true
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    },
+    {
+      "decision": "D4",
+      "condition": "B",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-001",
+          "vector": [
+            false,
+            false
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D4.A": false,
+            "D4.B": false
+          }
+        },
+        {
+          "case_id": "WB-017",
+          "vector": [
+            false,
+            true
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D4.A": false,
+            "D4.B": true
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    },
+    {
+      "decision": "D8",
+      "condition": "A",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Infeasible",
+      "pair": null,
+      "explanation": "Nếu year là bool thì year != 2026 luôn True. Muốn riêng A đổi kết quả OR phải giữ B=False và C=False, điều này không thể với boolean."
+    },
+    {
+      "decision": "D8",
+      "condition": "B",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-001",
+          "vector": [
+            false,
+            false,
+            false
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D8.A": false,
+            "D8.B": false,
+            "D8.C": false
+          }
+        },
+        {
+          "case_id": "WB-045",
+          "vector": [
+            false,
+            true,
+            false
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D8.A": false,
+            "D8.B": true
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    },
+    {
+      "decision": "D8",
+      "condition": "C",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-001",
+          "vector": [
+            false,
+            false,
+            false
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D8.A": false,
+            "D8.B": false,
+            "D8.C": false
+          }
+        },
+        {
+          "case_id": "WB-039",
+          "vector": [
+            false,
+            false,
+            true
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D8.A": false,
+            "D8.B": false,
+            "D8.C": true
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    },
+    {
+      "decision": "D9",
+      "condition": "A",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-001",
+          "vector": [
+            false,
+            false
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D9.A": false,
+            "D9.B": false
+          }
+        },
+        {
+          "case_id": "WB-053",
+          "vector": [
+            true,
+            false
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D9.A": true
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    },
+    {
+      "decision": "D9",
+      "condition": "B",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-001",
+          "vector": [
+            false,
+            false
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D9.A": false,
+            "D9.B": false
+          }
+        },
+        {
+          "case_id": "WB-055",
+          "vector": [
+            false,
+            true
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D9.A": false,
+            "D9.B": true
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    },
+    {
+      "decision": "D10",
+      "condition": "A",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-001",
+          "vector": [
+            true,
+            true
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D10.A": true,
+            "D10.B": true
+          }
+        },
+        {
+          "case_id": "WB-047",
+          "vector": [
+            false,
+            true
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D10.A": false
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    },
+    {
+      "decision": "D10",
+      "condition": "B",
+      "method": "unique-cause, full logical truth values held fixed for other conditions",
+      "status": "Pass",
+      "pair": [
+        {
+          "case_id": "WB-001",
+          "vector": [
+            true,
+            true
+          ],
+          "decision": false,
+          "evaluated_conditions": {
+            "D10.A": true,
+            "D10.B": true
+          }
+        },
+        {
+          "case_id": "WB-052",
+          "vector": [
+            true,
+            false
+          ],
+          "decision": true,
+          "evaluated_conditions": {
+            "D10.A": true,
+            "D10.B": false
+          }
+        }
+      ],
+      "explanation": "Chỉ điều kiện mục tiêu đổi giá trị logic, các điều kiện còn lại giữ nguyên, kết quả quyết định đổi."
+    }
+  ]
+}

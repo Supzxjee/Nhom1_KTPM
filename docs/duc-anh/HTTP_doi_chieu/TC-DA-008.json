@@ -1,0 +1,54 @@
+{
+  "id": "TC-DA-008",
+  "start": "2026-12-15T10:18:03.840+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": null,
+  "session": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions",
+    "body": {},
+    "status": 201,
+    "ms": 14.86,
+    "raw": "{\"session_id\":\"8efce757-18cf-40cd-b60f-1c86b2c68d6c\"}"
+  },
+  "before": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/8efce757-18cf-40cd-b60f-1c86b2c68d6c/messages",
+    "body": null,
+    "status": 200,
+    "ms": 5.5,
+    "raw": "{\"session_id\":\"8efce757-18cf-40cd-b60f-1c86b2c68d6c\",\"messages\":[]}"
+  },
+  "exchange": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/chat",
+    "body": {
+      "question": "  Toán  SPS  ",
+      "history_limit": 0,
+      "session_id": "8efce757-18cf-40cd-b60f-1c86b2c68d6c"
+    },
+    "status": 200,
+    "ms": 23.27,
+    "raw": "{\"session_id\":\"8efce757-18cf-40cd-b60f-1c86b2c68d6c\",\"answer\":\"[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS\",\"citations\":[{\"source_id\":\"QA\",\"document_version_id\":\"QA-01\",\"section\":\"Đoạn 1\"}],\"document_version_id\":\"QA-01\",\"mode\":\"mock\"}"
+  },
+  "answer_calls": [
+    {
+      "at": "2026-12-15T10:18:03.881+07:00",
+      "question": "Toán  SPS",
+      "sections": [
+        "Đoạn 1"
+      ],
+      "history": []
+    }
+  ],
+  "after": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/8efce757-18cf-40cd-b60f-1c86b2c68d6c/messages",
+    "body": null,
+    "status": 200,
+    "ms": 30.62,
+    "raw": "{\"session_id\":\"8efce757-18cf-40cd-b60f-1c86b2c68d6c\",\"messages\":[{\"message_id\":\"d4e183c7-bef4-48a9-bc19-7acb9fcf5d04\",\"role\":\"user\",\"content\":\"Toán  SPS\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-12-15 03:18:03\",\"citations\":[]},{\"message_id\":\"7a96c989-92da-42d4-be40-823c5abebdfc\",\"role\":\"assistant\",\"content\":\"[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS\",\"citations_json\":\"[{\\\"source_id\\\": \\\"QA\\\", \\\"document_version_id\\\": \\\"QA-01\\\", \\\"section\\\": \\\"Đoạn 1\\\"}]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-12-15 03:18:03\",\"citations\":[{\"source_id\":\"QA\",\"document_version_id\":\"QA-01\",\"section\":\"Đoạn 1\"}]}]}"
+  },
+  "end": "2026-12-15T10:18:03.928+07:00"
+}

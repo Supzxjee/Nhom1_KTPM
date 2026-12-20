@@ -1,0 +1,45 @@
+{
+  "id": "TC-DA-035",
+  "start": "2026-12-15T10:20:33.723+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": "M01-M12",
+  "session": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions",
+    "body": {},
+    "status": 201,
+    "ms": 26.14,
+    "raw": "{\"session_id\":\"264b8542-ad45-432a-b52e-2a7cfce805de\"}"
+  },
+  "before": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/264b8542-ad45-432a-b52e-2a7cfce805de/messages",
+    "body": null,
+    "status": 200,
+    "ms": 7.4,
+    "raw": "{\"session_id\":\"264b8542-ad45-432a-b52e-2a7cfce805de\",\"messages\":[{\"message_id\":\"73642266-d136-4c53-acf0-39e0b2ba4dec\",\"role\":\"user\",\"content\":\"M01\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"5d074c1b-b454-474f-a007-9f33179f3942\",\"role\":\"assistant\",\"content\":\"M02\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"d52ee7c2-a425-48e1-82c6-c99a63d9a680\",\"role\":\"user\",\"content\":\"M03\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"56fecf57-2fd9-4f08-ac63-6ffa164b27ab\",\"role\":\"assistant\",\"content\":\"M04\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"2bd724ce-c435-4232-9a7b-56fa69801226\",\"role\":\"user\",\"content\":\"M05\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"cf0c1ae3-a7dd-492d-b6c4-0fd70ae337e4\",\"role\":\"assistant\",\"content\":\"M06\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"6beb2071-eee3-4219-9a3d-37513bed6322\",\"role\":\"user\",\"content\":\"M07\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"4cf70853-537e-4de0-af9e-8640c3fa441f\",\"role\":\"assistant\",\"content\":\"M08\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"b383edc0-6411-4626-9ad2-f2b2efe9a602\",\"role\":\"user\",\"content\":\"M09\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"4251c0b5-ed0f-4901-8229-02169edd2440\",\"role\":\"assistant\",\"content\":\"M10\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"d79e9ac7-f7bb-4a3c-ba18-99c522ea3ef9\",\"role\":\"user\",\"content\":\"M11\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"70d0e458-d58a-406a-9d28-a91bf741065d\",\"role\":\"assistant\",\"content\":\"M12\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]}]}"
+  },
+  "exchange": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/chat",
+    "body": {
+      "question": "Chỉ tiêu Toán 7140209?",
+      "history_limit": null,
+      "session_id": "264b8542-ad45-432a-b52e-2a7cfce805de"
+    },
+    "status": 422,
+    "ms": 3.13,
+    "raw": "{\"error\":{\"code\":\"INVALID_TYPE\",\"message\":\"history_limit phải là số nguyên.\",\"field\":\"history_limit\"}}"
+  },
+  "answer_calls": [],
+  "after": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/264b8542-ad45-432a-b52e-2a7cfce805de/messages",
+    "body": null,
+    "status": 200,
+    "ms": 30.84,
+    "raw": "{\"session_id\":\"264b8542-ad45-432a-b52e-2a7cfce805de\",\"messages\":[{\"message_id\":\"73642266-d136-4c53-acf0-39e0b2ba4dec\",\"role\":\"user\",\"content\":\"M01\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"5d074c1b-b454-474f-a007-9f33179f3942\",\"role\":\"assistant\",\"content\":\"M02\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"d52ee7c2-a425-48e1-82c6-c99a63d9a680\",\"role\":\"user\",\"content\":\"M03\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"56fecf57-2fd9-4f08-ac63-6ffa164b27ab\",\"role\":\"assistant\",\"content\":\"M04\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"2bd724ce-c435-4232-9a7b-56fa69801226\",\"role\":\"user\",\"content\":\"M05\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"cf0c1ae3-a7dd-492d-b6c4-0fd70ae337e4\",\"role\":\"assistant\",\"content\":\"M06\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"6beb2071-eee3-4219-9a3d-37513bed6322\",\"role\":\"user\",\"content\":\"M07\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"4cf70853-537e-4de0-af9e-8640c3fa441f\",\"role\":\"assistant\",\"content\":\"M08\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"b383edc0-6411-4626-9ad2-f2b2efe9a602\",\"role\":\"user\",\"content\":\"M09\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"4251c0b5-ed0f-4901-8229-02169edd2440\",\"role\":\"assistant\",\"content\":\"M10\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"d79e9ac7-f7bb-4a3c-ba18-99c522ea3ef9\",\"role\":\"user\",\"content\":\"M11\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]},{\"message_id\":\"70d0e458-d58a-406a-9d28-a91bf741065d\",\"role\":\"assistant\",\"content\":\"M12\",\"citations_json\":\"[]\",\"document_version_id\":\"QA-01\",\"created_at\":\"2026-01-01 00:00:00\",\"citations\":[]}]}"
+  },
+  "end": "2026-12-15T10:20:33.805+07:00"
+}

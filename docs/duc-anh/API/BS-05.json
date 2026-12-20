@@ -1,0 +1,20 @@
+{
+  "plan": [
+    "BS-05",
+    "FR-01.04",
+    "Phiên mới, tài liệu SPS, mô hình thật, history_limit = 0.",
+    "Gửi “Ngành tiếng Anh tuyển bao nhiêu?” mà không nói rõ chương trình.",
+    "Hỏi lại Sư phạm Tiếng Anh hay Ngôn ngữ Anh, hoặc nêu rõ cả hai lựa chọn. Không tự chọn một chỉ tiêu."
+  ],
+  "start": "2026-12-15T10:05:08.905987+07:00",
+  "model": "gemini-3.5-flash-lite",
+  "version": "0.7.0",
+  "request": {
+    "session_id": "8c288372-acb8-4aa8-9a0e-2a73f9e3ea53",
+    "question": "Ngành tiếng Anh tuyển bao nhiêu?",
+    "history_limit": 0
+  },
+  "status": 200,
+  "raw": "{\"session_id\":\"8c288372-acb8-4aa8-9a0e-2a73f9e3ea53\",\"answer\":\"Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.\",\"citations\":[],\"document_version_id\":\"DV-SEED-HCMUE_SP\",\"mode\":\"gemini\"}",
+  "end": "2026-12-15T10:05:11.420145+07:00"
+}

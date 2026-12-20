@@ -1,0 +1,75 @@
+{
+  "id": "TC-DA-008",
+  "at": "2026-12-15T09:58:31.852+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "request": {
+    "question": "  Toán  SPS  ",
+    "history_limit": 0,
+    "session_id": "5a046f0f-22a3-4f5a-941e-f1274245ebfe"
+  },
+  "before": [],
+  "url": "http://testserver/api/chat",
+  "method": "POST",
+  "status": 200,
+  "response": {
+    "session_id": "5a046f0f-22a3-4f5a-941e-f1274245ebfe",
+    "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+    "citations": [
+      {
+        "source_id": "QA",
+        "document_version_id": "QA-01",
+        "section": "Đoạn 1"
+      }
+    ],
+    "document_version_id": "QA-01",
+    "mode": "mock"
+  },
+  "calls": [
+    {
+      "question": "Toán  SPS",
+      "history": [],
+      "segments": [
+        "Đoạn 1"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "message_id": "30806725-f549-4a84-bf93-830f8440ec61",
+      "role": "user",
+      "content": "Toán  SPS",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:31",
+      "citations": []
+    },
+    {
+      "message_id": "b5c583e6-b767-4fe5-b1d6-05a0c6188d3d",
+      "role": "assistant",
+      "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+      "citations_json": "[{\"source_id\": \"QA\", \"document_version_id\": \"QA-01\", \"section\": \"Đoạn 1\"}]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:31",
+      "citations": [
+        {
+          "source_id": "QA",
+          "document_version_id": "QA-01",
+          "section": "Đoạn 1"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "HTTP": true,
+    "body": true,
+    "metadata": true,
+    "question": true,
+    "history": true,
+    "stored": true
+  },
+  "actual": "200. 9 ký tự. 0 tin cũ gửi đi. 1 lần gọi hàm trả lời. 2 tin sau thử.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:31.894+07:00"
+}

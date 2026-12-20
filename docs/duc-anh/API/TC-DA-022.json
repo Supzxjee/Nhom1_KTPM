@@ -1,0 +1,27 @@
+{
+  "id": "TC-DA-022",
+  "at": "2026-12-15T09:58:32.150+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "url": "http://testserver/api/majors/7140209?year=2025",
+  "method": "GET",
+  "status": 422,
+  "response": {
+    "error": {
+      "code": "INVALID_YEAR",
+      "message": "Phiên bản này chỉ hỗ trợ năm 2026 (số nguyên).",
+      "field": "admission_year"
+    }
+  },
+  "calls": [],
+  "checks": {
+    "HTTP": true,
+    "field": true,
+    "message": true,
+    "no_call": true
+  },
+  "actual": "422 INVALID_YEAR (admission_year). Phiên bản này chỉ hỗ trợ năm 2026 (số nguyên).",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:32.157+07:00"
+}

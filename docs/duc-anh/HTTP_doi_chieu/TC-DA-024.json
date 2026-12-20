@@ -1,0 +1,43 @@
+{
+  "id": "TC-DA-024",
+  "start": "2026-12-15T10:19:27.807+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": null,
+  "session": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions",
+    "body": {},
+    "status": 201,
+    "ms": 27.25,
+    "raw": "{\"session_id\":\"3395b4c4-2991-45be-94ec-0f5015597bae\"}"
+  },
+  "before": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/3395b4c4-2991-45be-94ec-0f5015597bae/favorites",
+    "body": null,
+    "status": 200,
+    "ms": 5.54,
+    "raw": "{\"session_id\":\"3395b4c4-2991-45be-94ec-0f5015597bae\",\"items\":[]}"
+  },
+  "exchange": {
+    "method": "POST",
+    "url": "http://127.0.0.1:55430/api/sessions/3395b4c4-2991-45be-94ec-0f5015597bae/favorites",
+    "body": {
+      "major_code": ""
+    },
+    "status": 422,
+    "ms": 2.79,
+    "raw": "{\"error\":{\"code\":\"INVALID_MAJOR_CODE\",\"message\":\"Mã tra cứu phải là 7 chữ số ASCII.\",\"field\":\"major_code\"}}"
+  },
+  "answer_calls": [],
+  "after": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/sessions/3395b4c4-2991-45be-94ec-0f5015597bae/favorites",
+    "body": null,
+    "status": 200,
+    "ms": 28.19,
+    "raw": "{\"session_id\":\"3395b4c4-2991-45be-94ec-0f5015597bae\",\"items\":[]}"
+  },
+  "end": "2026-12-15T10:19:27.873+07:00"
+}

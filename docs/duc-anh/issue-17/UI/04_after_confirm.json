@@ -1,0 +1,117 @@
+{
+  "at": "2026-12-18T11:06:32.488087+07:00",
+  "label": "04_after_confirm",
+  "db": {
+    "sessions": [
+      {
+        "session_id": "9a5292fc-5915-4e03-ad23-57ab65484a05",
+        "created_at": "2026-12-18 04:05:13"
+      },
+      {
+        "session_id": "afe6a62c-ffd3-4fed-bb62-6f31f9c75987",
+        "created_at": "2026-12-18 04:05:33"
+      }
+    ],
+    "messages": [
+      {
+        "message_id": "8fbab60a-f19b-4dc3-ab75-7ad8b94fc4a0",
+        "session_id": "afe6a62c-ffd3-4fed-bb62-6f31f9c75987",
+        "role": "user",
+        "content": "Sư phạm Toán học — QA UI17 phiên B đối chứng",
+        "citations_json": "[]",
+        "document_version_id": "DV-QA-UI17",
+        "created_at": "2026-12-18 04:05:38"
+      },
+      {
+        "message_id": "4876bcdb-5b59-4c24-8892-e89f99c8f2cb",
+        "session_id": "afe6a62c-ffd3-4fed-bb62-6f31f9c75987",
+        "role": "assistant",
+        "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Ngành Sư phạm Toán học mã 7140209. Nguồn giả dành cho kiểm thử giao diện.",
+        "citations_json": "[{\"source_id\": \"QA-UI17\", \"document_version_id\": \"DV-QA-UI17\", \"section\": \"Đoạn 1\"}]",
+        "document_version_id": "DV-QA-UI17",
+        "created_at": "2026-12-18 04:05:38"
+      }
+    ],
+    "favorites": [
+      {
+        "session_id": "9a5292fc-5915-4e03-ad23-57ab65484a05",
+        "major_code": "7140209",
+        "created_at": "2026-12-18 04:05:29"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "time": "2026-12-18T11:05:06.070535+07:00",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "time": "2026-12-18T11:05:06.580561+07:00",
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "time": "2026-12-18T11:05:06.635534+07:00",
+      "method": "GET",
+      "path": "/favicon.ico",
+      "status": 404
+    },
+    {
+      "time": "2026-12-18T11:05:13.780286+07:00",
+      "method": "POST",
+      "path": "/api/sessions",
+      "status": 201
+    },
+    {
+      "time": "2026-12-18T11:05:13.821824+07:00",
+      "method": "POST",
+      "path": "/api/chat",
+      "status": 200
+    },
+    {
+      "time": "2026-12-18T11:05:24.989686+07:00",
+      "method": "GET",
+      "path": "/api/majors/7140209",
+      "status": 200
+    },
+    {
+      "time": "2026-12-18T11:05:29.714613+07:00",
+      "method": "POST",
+      "path": "/api/sessions/9a5292fc-5915-4e03-ad23-57ab65484a05/favorites",
+      "status": 200
+    },
+    {
+      "time": "2026-12-18T11:05:29.731409+07:00",
+      "method": "GET",
+      "path": "/api/sessions/9a5292fc-5915-4e03-ad23-57ab65484a05/favorites",
+      "status": 200
+    },
+    {
+      "time": "2026-12-18T11:05:33.383890+07:00",
+      "method": "POST",
+      "path": "/api/sessions",
+      "status": 201
+    },
+    {
+      "time": "2026-12-18T11:05:38.858670+07:00",
+      "method": "POST",
+      "path": "/api/chat",
+      "status": 200
+    },
+    {
+      "time": "2026-12-18T11:05:47.238741+07:00",
+      "method": "GET",
+      "path": "/api/sessions/9a5292fc-5915-4e03-ad23-57ab65484a05/messages",
+      "status": 200
+    },
+    {
+      "time": "2026-12-18T11:06:21.161551+07:00",
+      "method": "DELETE",
+      "path": "/api/sessions/9a5292fc-5915-4e03-ad23-57ab65484a05/messages",
+      "status": 204
+    }
+  ]
+}

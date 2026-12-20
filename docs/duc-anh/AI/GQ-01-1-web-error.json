@@ -1,0 +1,35 @@
+{
+  "id": "GQ-01-1",
+  "start": "2026-12-15T09:55:34.199+07:00",
+  "env": {
+    "base": "https://hcmuehub.online",
+    "health": {
+      "ok": true,
+      "llm_mode": "gemini",
+      "llm_configured": true,
+      "dataset": "SPS_2026",
+      "dataset_verified": false
+    },
+    "app": {
+      "title": "HCMUE Admissions Chatbot – SRS v1.1",
+      "version": "0.7.0"
+    },
+    "model": "không công bố qua API",
+    "at": "2026-12-15T09:55:34.196+07:00"
+  },
+  "reference": [
+    "SPS",
+    "HCMUE_SPS_2026.pdf, trang 1: Mã tuyển sinh.",
+    "Đạt khi xác định đúng mã đơn vị SPS, không nhầm với mã ngành hay mã tổ hợp."
+  ],
+  "question": "Mã tuyển sinh của Trường Đại học Sư Phạm Thành phố Hồ Chí Minh năm 2026 là gì?",
+  "request": {
+    "session_id": "b642588f-c233-4f04-902f-36e1296505e2",
+    "question": "Mã tuyển sinh của Trường Đại học Sư Phạm Thành phố Hồ Chí Minh năm 2026 là gì?",
+    "history_limit": 0
+  },
+  "ms": 1030,
+  "status": 200,
+  "raw": "{\"session_id\":\"b642588f-c233-4f04-902f-36e1296505e2\",\"answer\":\"Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.\",\"citations\":[],\"document_version_id\":\"DV-DD1BC4DBDC77\",\"mode\":\"gemini\"}",
+  "finish": "2026-12-15T09:55:35.449+07:00"
+}

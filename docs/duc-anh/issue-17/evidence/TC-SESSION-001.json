@@ -1,0 +1,180 @@
+{
+  "id": "TC-SESSION-001",
+  "title": "Tạo phiên mới rỗng",
+  "requirements": "FR-04.01",
+  "priority": "Medium",
+  "preconditions": "Không có phiên chuẩn bị trước. Tài khoản nhóm thử đã bật, DB tạm riêng cho ca, nguồn QA tổng hợp active.",
+  "steps": "POST /api/sessions, sau đó GET messages và favorites của mã vừa nhận.",
+  "expected": "201, session_id là UUID hợp lệ. Hai GET trả 200, messages=[] và items=[].",
+  "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
+  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "reviewer": "Lê Đức Anh",
+  "manual_status": "Not Run",
+  "started_at": "2026-12-18T10:58:11.706373+07:00",
+  "ended_at": "2026-12-18T10:58:11.949013+07:00",
+  "status": "Pass",
+  "checks": [
+    {
+      "assertion": "Chuẩn bị nguồn QA 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "Chuẩn bị verify 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Chuẩn bị activate 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Tạo phiên HTTP 201",
+      "passed": true,
+      "actual": 201
+    },
+    {
+      "assertion": "UUID hợp lệ",
+      "passed": true,
+      "actual": "98b62f07-7e26-403d-94b0-4f8c69170f05"
+    },
+    {
+      "assertion": "Đọc lịch sử HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Lịch sử ban đầu rỗng",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "assertion": "Đọc ngành HTTP 200",
+      "passed": true,
+      "actual": 200
+    },
+    {
+      "assertion": "Ngành ban đầu rỗng",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "requests": [
+    {
+      "time": "2026-12-18T10:58:11.893090+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": "qa_source.txt",
+      "status": 201,
+      "elapsed_ms": 15.8,
+      "response": {
+        "version_id": "DV-35ECBA7C484E",
+        "status": "draft",
+        "source_id": "QA-SESSION-17",
+        "note": "Chưa được xác minh bởi quản trị viên."
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 137
+    },
+    {
+      "time": "2026-12-18T10:58:11.906824+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents/DV-35ECBA7C484E/verify",
+      "auth_mode": "valid",
+      "json": {
+        "confirmed": true
+      },
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 13.677,
+      "response": {
+        "version_id": "DV-35ECBA7C484E",
+        "status": "verified",
+        "note": "Được quản trị viên xác nhận; hệ thống không tự xác thực độ đúng của nguồn."
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 167
+    },
+    {
+      "time": "2026-12-18T10:58:11.918632+07:00",
+      "method": "POST",
+      "url": "/api/admin/documents/DV-35ECBA7C484E/activate",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 11.784,
+      "response": {
+        "version_id": "DV-35ECBA7C484E",
+        "status": "active"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 50
+    },
+    {
+      "time": "2026-12-18T10:58:11.930640+07:00",
+      "method": "POST",
+      "url": "/api/sessions",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 201,
+      "elapsed_ms": 11.984,
+      "response": {
+        "session_id": "98b62f07-7e26-403d-94b0-4f8c69170f05"
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 53
+    },
+    {
+      "time": "2026-12-18T10:58:11.939013+07:00",
+      "method": "GET",
+      "url": "/api/sessions/98b62f07-7e26-403d-94b0-4f8c69170f05/messages",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 8.304,
+      "response": {
+        "session_id": "98b62f07-7e26-403d-94b0-4f8c69170f05",
+        "messages": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 67
+    },
+    {
+      "time": "2026-12-18T10:58:11.945703+07:00",
+      "method": "GET",
+      "url": "/api/sessions/98b62f07-7e26-403d-94b0-4f8c69170f05/favorites",
+      "auth_mode": "valid",
+      "json": null,
+      "file_fixture": null,
+      "status": 200,
+      "elapsed_ms": 6.661,
+      "response": {
+        "session_id": "98b62f07-7e26-403d-94b0-4f8c69170f05",
+        "items": []
+      },
+      "response_headers": {
+        "content-type": "application/json"
+      },
+      "response_body_bytes": 64
+    }
+  ],
+  "model_boundary_calls": [],
+  "error": null,
+  "actual": "Đạt 9 kiểm tra. 6 request, 0 lần gọi hàm answer ở chế độ mock."
+}

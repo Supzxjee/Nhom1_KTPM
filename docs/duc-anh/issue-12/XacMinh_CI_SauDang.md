@@ -1,0 +1,16 @@
+# Xác minh CI và artifact sau khi đăng #12
+
+- Commit chứa workflow và các script: `a5ea5caac1866ce8065c6462c0bea44d71a42332`.
+- [Run GitHub Actions thành công](https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/50290164528). Python 3.12.16 trên runner Ubuntu.
+- Kết quả tải từ artifact: **73/73 test Pass**, 0 Fail/Error/Skip, coverage nhánh validators **100%**.
+- Quét 346 tệp được Git theo dõi: 0 phát hiện theo quy tắc scanner.
+- [Artifact trên GitHub](https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/50290164528/artifacts/17223444746), tên `test-reports-50290164528-1`. Đã tải ZIP thật và mở kiểm tra các báo cáo.
+- ZIP 32079 byte, SHA-256 `5ab7c419145eb435d6b7766b2dc7c9a0ff38847cb868700334d13d7fc171eba8`. Mã băm khớp digest do GitHub công bố.
+- Có JUnit, coverage JSON/XML/HTML, environment.json, requirements-resolved.txt, summary.json, secret-scan.json và test-output.log. environment.json ghi đúng commit của run.
+- Artifact GitHub hết hạn lúc 2027-01-01T11:56:24Z. [Bản ZIP lưu cùng hồ sơ](CI_SauDang/issue12-ci-50290164528.zip) được giữ để đối chiếu sau thời hạn này.
+
+[JSON xác minh](CI_SauDang/verification.json) và [run/job/artifact metadata](CI_SauDang/github_run.json).
+
+Người phụ trách các issue #4, #12, #17 và #21 đã được chuyển sang Lê Đức Anh (@Supzxjee) theo cập nhật phân công. Các trạng thái issue được giữ nguyên.
+
+Còn chờ Đức Anh, Bảo Châu và Kiến Lâm tự thực hiện và điền [3 nhật ký khảo sát 30–45 phút](MauKhaoSat/KhaoSat_3ThanhVien.md). Chưa ghi nhật ký tự chạy thay thành viên.

@@ -1,0 +1,17 @@
+{
+  "id": "TC-DA-016",
+  "start": "2026-12-15T10:18:47.195+07:00",
+  "operator": "Codex (AI)",
+  "channel": "HTTP loopback",
+  "fixture": null,
+  "exchange": {
+    "method": "GET",
+    "url": "http://127.0.0.1:55430/api/majors/71402090?year=2026",
+    "body": null,
+    "status": 422,
+    "ms": 29.0,
+    "raw": "{\"error\":{\"code\":\"INVALID_MAJOR_CODE\",\"message\":\"Mã tra cứu phải là 7 chữ số ASCII.\",\"field\":\"major_code\"}}"
+  },
+  "answer_calls": [],
+  "end": "2026-12-15T10:18:47.226+07:00"
+}

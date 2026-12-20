@@ -1,0 +1,423 @@
+=== Đoạn 1 ===
+BỘ GIÁO DỤC VÀ ĐÀO TẠO 
+TRƯỜNG ĐẠI HỌC SƯ PHẠM 
+THÀNH PHỐ HỒ CHÍ MINH 
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM 
+Độc lập - Tự do - Hạnh phúc
+
+=== Đoạn 2 ===
+SỐ LƯỢNG TUYỂN SINH CÁC NGÀNH ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC,  
+NGÀNH GIÁO DỤC MẦM NON TRÌNH ĐỘ CAO ĐẲNG CHÍNH NĂM 2026 
+Địa điểm đào tạo: trụ sở chính 
+Mã tuyển sinh: SPS 
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+1 7140101 Giáo dục học 7140101 Giáo dục học 80 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển  
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   A00TO - Toán, Vật lí, Hóa học (Toán) 
+   C03V A - Ngữ văn, Toán, Lịch sử (Ngữ 
+văn) 
+   C03TO - Ngữ văn, Toán, Lịch sử (Toán) 
+   D01TO - Ngữ văn, Toán, Tiếng Anh 
+(Toán) 
+   X01TO - Toán, Ngữ văn, GDKTPL 
+(Toán) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp
+
+=== Đoạn 3 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+THPT: 
+   A00 - Toán, Vật lí, Hóa học 
+   C03 - Ngữ văn, Toán, Lịch sử 
+   D01 - Ngữ văn, Toán, Tiếng Anh 
+   X01 - Toán, Ngữ văn, GDKTPL 
+2 7140103 Công nghệ giáo dục 7140103 Công nghệ giáo dục 50 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển  
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   A01TO - Toán, Vật lí, Tiếng Anh (Toán) 
+   B08TO - Toán, Sinh học, Tiếng Anh 
+(Toán) 
+   D07TO - Toán, Hóa học, Tiếng Anh 
+(Toán) 
+   X26TO - Toán, Tin học, Tiếng Anh 
+(Toán) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   A01 - Toán, Vật lí, Tiếng Anh 
+   B08 - Toán, Sinh học, Tiếng Anh
+
+=== Đoạn 4 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+   D07 - Toán, Hóa học, Tiếng Anh 
+   X26 - Toán, Tin học, Tiếng Anh 
+3 7140114 Quản lý giáo dục 7140114 Quản lý giáo dục 80 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   A00TO - Toán, Vật lí, Hóa học (Toán) 
+   C03V A - Ngữ văn, Toán, Lịch sử (Ngữ 
+văn) 
+   C03TO - Ngữ văn, Toán, Lịch sử (Toán) 
+   D01TO - Ngữ văn, Toán, Tiếng Anh 
+(Toán) 
+   X01TO - Toán, Ngữ văn, GDKTPL 
+(Toán) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   A00 - Toán, Vật lí, Hóa học 
+   C03 - Ngữ văn, Toán, Lịch sử 
+   D01 - Ngữ văn, Toán, Tiếng Anh 
+   X01 - Toán, Ngữ văn, GDKTPL
+
+=== Đoạn 5 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+4 7140201 
+Giáo dục Mầm non 
+(đào tạo tại trụ sở 
+chính) 
+7140201 Giáo dục Mầm non 440 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả thi ĐGNLCB 
+kết hợp thi tuyển năng khiếu: 
+   M02TO - Toán - NK GDMN 1 - NK 
+GDMN 2 (Toán) 
+   M03V A - Ngữ văn (ĐGNL) - NK 
+GDMN 1 - NK GDMN 2 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT kết hợp thi tuyển năng khiếu: 
+   M02 - Toán, Năng khiếu GDMN 1, 
+Năng khiếu GDMN 2 
+   M03 - Ngữ văn, Năng khiếu GDMN 1, 
+Năng khiếu GDMN 2
+
+=== Đoạn 6 ===
+5 7140202 
+Giáo dục Tiểu học 
+(đào tạo tại trụ sở 
+chính) 
+7140202 Giáo dục Tiểu học 265 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   A00TO - Toán, Vật lí, Hóa học (Toán) 
+   A01TO - Toán, Vật lí, Tiếng Anh (Toán) 
+   D01TO - Ngữ văn, Toán, Tiếng Anh
+
+=== Đoạn 7 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+(Toán) 
+   D01V A - Ngữ văn, Toán, Tiếng Anh 
+(Ngữ văn) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   A00 - Toán, Vật lí, Hóa học 
+   A01 - Toán, Vật lí, Tiếng Anh 
+   D01 - Ngữ văn, Toán, Tiếng Anh 
+6 7140202SN 
+Giáo dục Tiểu học 
+(dạy bằng song ngữ 
+Việt - Anh) 
+7140202SN 
+Giáo dục Tiểu học 
+(dạy bằng song ngữ 
+Việt - Anh) 
+35 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB 
+   A00TO - Toán, Vật lí, Hóa học (Toán) 
+   A01TO - Toán, Vật lí, Tiếng Anh (Toán) 
+   D01TO - Ngữ văn, Toán, Tiếng Anh 
+(Toán) 
+   D01V A - Ngữ văn, Toán, Tiếng Anh 
+(Ngữ văn) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT
+
+=== Đoạn 8 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+   A00 - Toán, Vật lí, Hóa học 
+   A01 - Toán, Vật lí, Tiếng Anh 
+   D01 - Ngữ văn, Toán, Tiếng Anh 
+7 7140203 Giáo dục Đặc biệt 7140203 Giáo dục Đặc biệt 50 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   C00V A - Ngữ văn, Lịch sử, Địa lí (Ngữ 
+văn) 
+   C03V A - Ngữ văn, Toán, Lịch sử (Ngữ 
+văn) 
+   D01V A - Ngữ văn, Toán, Tiếng Anh 
+(Ngữ văn) 
+   X70V A - Ngữ văn, Lịch sử, GDKTPL 
+(Ngữ văn) 
+   C19V A - Ngữ văn, Lịch sử, GDCD (Ngữ 
+văn) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   C00 - Ngữ văn, Lịch sử, Địa lí 
+   C03 - Ngữ văn, Toán, Lịch sử
+
+=== Đoạn 13 ===
+12 7140209 
+Sư phạm Toán học 
+(đào tạo tại trụ sở 
+chính) 
+7140209 Sư phạm Toán học 140 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   A00TO - Toán, Vật lí, Hóa học (Toán)
+
+=== Đoạn 14 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+   A01TO - Toán, Vật lí, Tiếng Anh (Toán) 
+   X06TO - Toán, Vật lí, Tin học (Toán) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   A00 - Toán, Vật lí, Hóa học 
+   A01 - Toán, Vật lí, Tiếng Anh 
+   X06 - Toán, Vật lí, Tin học 
+13 7140210 Sư phạm Tin học 7140210 Sư phạm Tin học 100 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   A01TO - Toán, Vật lí, Tiếng Anh (Toán) 
+   B08TO - Toán, Sinh học, Tiếng Anh 
+(Toán) 
+   D07TO - Toán, Hóa học, Tiếng Anh 
+(Toán) 
+   X26TO - Toán, Tin học, Tiếng Anh 
+(Toán) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   A01 - Toán, Vật lí, Tiếng Anh
+
+=== Đoạn 18 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+17 7140217 
+Sư phạm Ngữ văn 
+(đào tạo tại trụ sở 
+chính) 
+7140217 Sư phạm Ngữ văn 90 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   C00V A - Ngữ văn, Lịch sử, Địa lí (Ngữ 
+văn) 
+   D01V A - Ngữ văn, Toán, Tiếng Anh 
+(Ngữ văn) 
+   D14V A - Ngữ văn, Lịch sử, Tiếng Anh 
+(Ngữ văn) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   C00 - Ngữ văn, Lịch sử, Địa lí 
+   D01 - Ngữ văn, Toán, Tiếng Anh 
+   D14 - Ngữ văn, Lịch sử, Tiếng Anh
+
+=== Đoạn 21 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+   C20V A - Ngữ văn, Địa lí, GDCD (Ngữ 
+văn) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   C00 - Ngữ văn, Lịch sử, Địa lí 
+   C04 - Ngữ văn, Toán, Địa lí 
+   D15 - Ngữ văn, Địa lí, Tiếng Anh 
+   X74 - Ngữ văn, Địa lí, GDKTPL 
+   C20 - Ngữ văn, Địa lí, GDCD 
+20 7140231 
+Sư phạm Tiếng Anh 
+(đào tạo tại trụ sở 
+chính) 
+7140231 Sư phạm Tiếng Anh 165 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   D01TA - Ngữ văn, Toán, Tiếng Anh 
+(Tiếng Anh) 
+   X79TA - Ngữ văn, Tiếng Anh, Tin học 
+(Tiếng Anh) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT:
+
+=== Đoạn 27 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+   A00HO - Toán, Vật lí, Hóa học (Hóa 
+học) 
+   A00LI - Toán, Vật lí, Hóa học (Vật lí) 
+   A00TO - Toán, Vật lí, Hóa học (Toán) 
+   A02LI - Toán, Vật lí, Sinh học (Vật lí) 
+   A02SI - Toán, Vật lí, Sinh học (Sinh 
+học) 
+   A02TO - Toán, Vật lí, Sinh học (Toán) 
+   B00HO - Toán, Hóa học, Sinh học (Hóa 
+học) 
+   B00SI - Toán, Hóa học, Sinh học (Sinh 
+học) 
+   B00TO - Toán, Hóa học, Sinh học 
+(Toán) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   A00 - Toán, Vật lí, Hóa học 
+   A02 - Toán, Vật lí, Sinh học 
+   B00 - Toán, Hóa học, Sinh học 
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+26 7140249 
+Sư phạm Lịch sử - 
+Địa lý (đào tạo tại 
+trụ sở chính) 
+7140249 Sư phạm Lịch sử - 
+Địa lý 
+100 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   C00V A - Ngữ văn, Lịch sử, Địa
+
+=== Đoạn 29 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+27 7210101 Tiếng Việt và văn hoá Việt Nam 7210101 Tiếng Việt và văn hoá Việt Nam 10 1. Ưu tiên xét tuyển  
+28 7220201 Ngôn ngữ Anh 7220201 Ngôn ngữ Anh 220 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   D01TA - Ngữ văn, Toán, Tiếng Anh 
+(Tiếng Anh) 
+   X79TA - Ngữ văn, Tiếng Anh, Tin học 
+(Tiếng Anh) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   D01 - Ngữ văn, Toán, Tiếng Anh 
+   X79 - Ngữ văn, Tiếng Anh, Tin học
+
+=== Đoạn 49 ===
+TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành 
+xét tuyển 
+Mã ngành Tên ngành 
+Số 
+lượng 
+tuyển 
+sinh 
+Phương thức tuyển sinh Ghi chú 
+   C00 - Ngữ văn, Lịch sử, Địa lí 
+   C03 - Ngữ văn, Toán, Lịch sử 
+   D01 - Ngữ văn, Toán, Tiếng Anh 
+   X70 - Ngữ văn, Lịch sử, GDKTPL 
+   C19 - Ngữ văn, Lịch sử, GDCD 
+48 7810101 Du lịch (đào tạo tại trụ sở chính) 7810101 Du lịch 100 
+1. Xét tuyển thẳng 
+2. Ưu tiên xét tuyển 
+3. Xét tuyển sử dụng kết quả học tập 
+THPT kết hợp thi ĐGNLCB: 
+   C00V A - Ngữ văn (ĐGNL) - Sử - Địa 
+(Ngữ văn) 
+   D01V A - Ngữ văn (ĐGNL) - Toán - Anh 
+(Ngữ văn) 
+   D14V A - Ngữ văn (ĐGNL) - Lịch sử - 
+Tiếng Anh (Ngữ văn) 
+   D15V A - Ngữ văn (ĐGNL) - Địa lí - 
+Tiếng Anh (Ngữ văn) 
+4. Xét tuyển sử dụng kết quả thi tốt nghiệp 
+THPT: 
+   C00 - Ngữ văn, Lịch sử, Địa lí 
+   D01 - Ngữ văn, Toán, Tiếng Anh

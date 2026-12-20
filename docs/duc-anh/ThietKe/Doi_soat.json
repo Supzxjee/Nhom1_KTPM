@@ -1,0 +1,738 @@
+{
+  "cases": [
+    [
+      "TC-DA-001",
+      "API/TC-DA-001.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-002",
+      "API/TC-DA-002.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-003",
+      "API/TC-DA-003.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-004",
+      "API/TC-DA-004.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-005",
+      "API/TC-DA-005.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-006",
+      "API/TC-DA-006.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-007",
+      "API/TC-DA-007.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-008",
+      "API/TC-DA-008.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-009",
+      "API/TC-DA-009.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-010",
+      "API/TC-DA-010.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-011",
+      "API/TC-DA-011.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-012",
+      "API/TC-DA-012.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-013",
+      "API/TC-DA-013.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-014",
+      "API/TC-DA-014.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-015",
+      "API/TC-DA-015.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-016",
+      "API/TC-DA-016.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-017",
+      "API/TC-DA-017.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-018",
+      "API/TC-DA-018.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-019",
+      "API/TC-DA-019.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-020",
+      "API/TC-DA-020.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-021",
+      "API/TC-DA-021.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-022",
+      "API/TC-DA-022.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-023",
+      "API/TC-DA-023.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-024",
+      "API/TC-DA-024.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-025",
+      "API/TC-DA-025.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-026",
+      "API/TC-DA-026.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-027",
+      "API/TC-DA-027.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-028",
+      "API/TC-DA-028.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-029",
+      "API/TC-DA-029.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-030",
+      "API/TC-DA-030.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-031",
+      "API/TC-DA-031.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-032",
+      "API/TC-DA-032.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-033",
+      "API/TC-DA-033.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-034",
+      "API/TC-DA-034.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-DA-035",
+      "API/TC-DA-035.json",
+      "Kết quả khớp các điều kiện đã đặt trước. Chưa xác nhận chạy tay."
+    ],
+    [
+      "TC-UI-001",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-001.png",
+      "Có log UI và ảnh. Actual chép nguyên Expected. Nên ghi rõ số nút và nội dung đã quan sát."
+    ],
+    [
+      "TC-UI-002",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-002.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-003",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-003.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-004",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-004.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-005",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-005.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-006",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-006_loading.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-007",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-007.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-008",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-008.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-009",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-009.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-010",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-010.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-011",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-011.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-UI-012",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/7169a158b344c3e80a342f182b76b3932604c33d/docs/BaoChau/evidence/TC-UI-012.png",
+      "Có log UI và ảnh. Không dùng stub để kết luận độ đúng AI."
+    ],
+    [
+      "TC-FR03-01",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR03-01.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR03-02",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR03-02.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR03-03",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR03-03.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR03-04",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR03-04.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR03-05",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR03-05.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR03-06",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR03-06.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR03-07",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR03-07.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR03-08",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR03-08.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR03-09",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR03-09.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-01",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-01.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-02",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-02.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-03",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-03.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-04",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-04.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-05",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-05.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-06",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-06.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-07",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-07.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-08",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-08.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-09",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-09.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-10",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-10.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-11",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-11.txt",
+      "Trạng thái khớp log HTTP. Có ảnh kèm theo."
+    ],
+    [
+      "TC-FR05-12",
+      "https://github.com/Supzxjee/Nhom1_KTPM/blob/d631b7ef30b2ec01d6c627362655f91ce907e8d0/docs/LeoChau/evidence/TC-FR05-12.txt",
+      "Trạng thái khớp log HTTP. Đối chiếu #29. Chạy lại trên DB mới sau sửa."
+    ]
+  ],
+  "automated": {
+    "API-01": "test_API01_tra_cuu_ma_nganh_hop_le",
+    "API-02": "test_API02_tra_cuu_ma_nganh_khong_hop_le",
+    "API-03": "test_API03_tao_phien_moi",
+    "API-04": "test_API04_phien_khong_ton_tai",
+    "API-05": "test_API05_lich_su_hoi_thoai_va_xoa",
+    "API-06": "test_API06_chat_khi_chua_co_tai_lieu",
+    "API-07": "test_API07_chat_co_dan_nguon",
+    "API-08": "test_API08_cau_hoi_ngoai_tai_lieu_khong_dan_nguon",
+    "API-09": "test_API09_bva_cau_hoi_va_history_limit",
+    "API-10": "test_API10_them_xoa_nganh_quan_tam",
+    "API-11": "test_API11_nganh_quan_tam_tach_biet_theo_phien",
+    "API-12": "test_API12_gioi_han_5_nganh_khi_luu_dong_thoi",
+    "API-13": "test_API13_vong_doi_tai_lieu_thay_the_phien_ban",
+    "API-14": "test_API14_api_quan_tri_tu_choi_token_sai",
+    "UI-01": "test_UI01_tra_cuu_ma_nganh_hop_le",
+    "UI-02": "test_UI02_tra_cuu_ma_nganh_khong_hop_le",
+    "UI-03": "test_UI03_luu_nganh_quan_tam_tu_ket_qua_tra_cuu",
+    "UI-04": "test_UI04_hoi_dap_hien_thi_nguon",
+    "UI-05": "test_UI05_xoa_lich_su_giu_phien"
+  },
+  "links": {
+    "VAL-01": [
+      "TC-DA-001",
+      "TC-DA-002",
+      "TC-DA-003",
+      "TC-DA-004",
+      "TC-DA-005",
+      "TC-DA-006",
+      "TC-DA-007",
+      "TC-DA-008",
+      "TC-DA-009",
+      "TC-DA-010",
+      "TC-DA-011",
+      "TC-DA-012",
+      "TC-DA-013"
+    ],
+    "VAL-02": [
+      "TC-DA-014",
+      "TC-DA-015",
+      "TC-DA-016",
+      "TC-DA-017",
+      "TC-DA-018",
+      "TC-DA-019",
+      "TC-DA-020",
+      "TC-DA-021",
+      "TC-DA-023",
+      "TC-DA-024",
+      "TC-FR03-08"
+    ],
+    "VAL-03": [
+      "TC-DA-022"
+    ],
+    "VAL-04": [
+      "TC-DA-025",
+      "TC-DA-026",
+      "TC-DA-027",
+      "TC-DA-028",
+      "TC-DA-029",
+      "TC-DA-030",
+      "TC-DA-031",
+      "TC-DA-032",
+      "TC-DA-033",
+      "TC-DA-034",
+      "TC-DA-035"
+    ],
+    "VAL-05": [
+      "TC-DA-001",
+      "TC-DA-006",
+      "TC-DA-007",
+      "TC-DA-009",
+      "TC-DA-010",
+      "TC-DA-012",
+      "TC-DA-013",
+      "TC-DA-014",
+      "TC-DA-016",
+      "TC-DA-018",
+      "TC-DA-019",
+      "TC-DA-020",
+      "TC-DA-021",
+      "TC-DA-022",
+      "TC-DA-023",
+      "TC-DA-024",
+      "TC-DA-025",
+      "TC-DA-030",
+      "TC-DA-032",
+      "TC-DA-033",
+      "TC-DA-034",
+      "TC-DA-035"
+    ],
+    "FR-01.01": [
+      "TC-DA-002",
+      "TC-DA-003",
+      "TC-DA-004",
+      "TC-DA-005",
+      "TC-DA-008",
+      "TC-DA-011",
+      "API-07"
+    ],
+    "FR-01.02": [
+      "GQ-01",
+      "GQ-02",
+      "GQ-03",
+      "GQ-04",
+      "GQ-05",
+      "GQ-06",
+      "GQ-07",
+      "GQ-08",
+      "GQ-09",
+      "GQ-10",
+      "GQ-11"
+    ],
+    "FR-01.03": [
+      "TC-UI-009",
+      "GQ-01",
+      "GQ-02",
+      "GQ-03",
+      "GQ-04",
+      "GQ-05",
+      "GQ-06",
+      "GQ-07",
+      "GQ-08",
+      "GQ-09",
+      "GQ-10",
+      "GQ-11"
+    ],
+    "FR-01.04": [
+      "BS-05"
+    ],
+    "FR-01.05": [
+      "API-08",
+      "GQ-29",
+      "GQ-30",
+      "GQ-31",
+      "GQ-32",
+      "GQ-33",
+      "GQ-34",
+      "GQ-35",
+      "GQ-36",
+      "GQ-37",
+      "GQ-38"
+    ],
+    "FR-01.06": [
+      "GQ-39",
+      "GQ-40",
+      "GQ-41",
+      "GQ-42",
+      "GQ-43"
+    ],
+    "FR-01.07": [
+      "TC-UI-010",
+      "API-06"
+    ],
+    "FR-01.08": [
+      "TC-DA-001",
+      "TC-DA-002",
+      "TC-DA-003",
+      "TC-DA-004",
+      "TC-DA-005",
+      "TC-DA-006",
+      "TC-DA-007",
+      "TC-DA-008",
+      "TC-DA-009",
+      "TC-DA-010",
+      "TC-DA-011",
+      "TC-DA-012",
+      "TC-DA-013",
+      "TC-DA-025",
+      "TC-DA-026",
+      "TC-DA-027",
+      "TC-DA-028",
+      "TC-DA-029",
+      "TC-DA-030",
+      "TC-DA-031",
+      "TC-DA-032",
+      "TC-DA-033",
+      "TC-DA-034",
+      "TC-DA-035",
+      "TC-UI-003",
+      "TC-UI-004",
+      "TC-UI-008",
+      "TC-UI-011"
+    ],
+    "FR-02.01": [
+      "TC-DA-015"
+    ],
+    "FR-02.02": [
+      "TC-DA-014",
+      "TC-DA-016",
+      "TC-DA-017",
+      "TC-DA-018",
+      "TC-DA-019",
+      "TC-DA-020",
+      "TC-DA-021",
+      "TC-DA-022"
+    ],
+    "FR-02.03": [
+      "TC-DA-021",
+      "TC-FR03-09"
+    ],
+    "FR-02.04": [
+      "BS-01"
+    ],
+    "FR-03.01": [
+      "TC-FR03-01",
+      "TC-FR03-02",
+      "API-11",
+      "API-12"
+    ],
+    "FR-03.02": [
+      "TC-DA-023",
+      "TC-DA-024",
+      "TC-FR03-03",
+      "TC-FR03-04",
+      "TC-FR03-05",
+      "TC-FR03-06",
+      "TC-FR03-07",
+      "TC-FR03-08",
+      "TC-FR03-09"
+    ],
+    "FR-03.03": [
+      "TC-FR03-05",
+      "TC-FR03-07"
+    ],
+    "FR-03.04": [
+      "API-10"
+    ],
+    "FR-04.01": [
+      "TC-UI-003",
+      "API-03"
+    ],
+    "FR-04.02": [
+      "API-04",
+      "API-05"
+    ],
+    "FR-04.03": [
+      "API-05",
+      "UI-05"
+    ],
+    "FR-04.04": [
+      "TC-DA-026",
+      "TC-DA-027",
+      "TC-DA-028",
+      "TC-DA-029",
+      "TC-DA-031"
+    ],
+    "FR-05.01": [
+      "API-14"
+    ],
+    "FR-05.02": [
+      "TC-FR05-01"
+    ],
+    "FR-05.03": [
+      "TC-FR05-02",
+      "TC-FR05-04"
+    ],
+    "FR-05.04": [
+      "TC-FR05-06",
+      "TC-FR05-09",
+      "API-13"
+    ],
+    "FR-05.05": [
+      "TC-FR05-03",
+      "TC-FR05-05",
+      "TC-FR05-07",
+      "TC-FR05-08",
+      "TC-FR05-10",
+      "TC-FR05-11"
+    ],
+    "FR-05.06": [
+      "TC-FR05-09",
+      "API-13",
+      "BS-02"
+    ],
+    "FR-05.07": [
+      "TC-FR05-12"
+    ],
+    "NFR-01": [
+      "BS-04"
+    ],
+    "NFR-02": [
+      "test_team_login_gate"
+    ],
+    "NFR-03": [
+      "TC-UI-010"
+    ],
+    "NFR-04": [
+      "TC-UI-006",
+      "TC-UI-007",
+      "TC-UI-010",
+      "TC-UI-011",
+      "TC-UI-012"
+    ],
+    "NFR-05": [
+      "BS-03"
+    ],
+    "NFR-06": [
+      "GQ-01",
+      "GQ-02",
+      "GQ-03",
+      "GQ-04",
+      "GQ-05",
+      "GQ-06",
+      "GQ-07",
+      "GQ-08",
+      "GQ-09",
+      "GQ-10",
+      "GQ-11",
+      "GQ-34",
+      "GQ-35",
+      "GQ-36",
+      "GQ-37",
+      "GQ-38",
+      "GQ-39",
+      "GQ-40",
+      "GQ-41",
+      "GQ-42",
+      "GQ-43"
+    ]
+  },
+  "review_20261218": {
+    "manual_confirmed": [
+      "TC-DA-001"
+    ],
+    "ai_questions_received": [
+      "GQ-01",
+      "GQ-02",
+      "GQ-03",
+      "GQ-04",
+      "GQ-05",
+      "GQ-06",
+      "GQ-07",
+      "GQ-08",
+      "GQ-09",
+      "GQ-10",
+      "GQ-11",
+      "GQ-34",
+      "GQ-35",
+      "GQ-36",
+      "GQ-37",
+      "GQ-38",
+      "GQ-39",
+      "GQ-40",
+      "GQ-41",
+      "GQ-42",
+      "GQ-43"
+    ],
+    "ai_questions_missing": [
+      "GQ-12",
+      "GQ-13",
+      "GQ-14",
+      "GQ-15",
+      "GQ-16",
+      "GQ-17",
+      "GQ-18",
+      "GQ-19",
+      "GQ-20",
+      "GQ-21",
+      "GQ-22",
+      "GQ-23",
+      "GQ-24",
+      "GQ-25",
+      "GQ-26",
+      "GQ-27",
+      "GQ-28",
+      "GQ-29",
+      "GQ-30",
+      "GQ-31",
+      "GQ-32",
+      "GQ-33"
+    ],
+    "functional_case_rows": 68,
+    "manual_target": 81,
+    "missing_case_ids": [
+      "TC-SESSION-001",
+      "TC-SESSION-002",
+      "TC-SESSION-003",
+      "TC-SESSION-004",
+      "TC-SESSION-005",
+      "TC-SESSION-006",
+      "TC-SESSION-007",
+      "TC-SESSION-008",
+      "TC-SESSION-009",
+      "TC-SESSION-010",
+      "TC-SESSION-011",
+      "TC-SESSION-012",
+      "TC-SESSION-013"
+    ],
+    "case_without_detailed_srs": [
+      "TC-UI-001",
+      "TC-UI-002",
+      "TC-UI-005"
+    ]
+  }
+}

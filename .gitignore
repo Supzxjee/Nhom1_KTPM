@@ -19,5 +19,8 @@ htmlcov/
 *.pdf
 !HCMUE_SPS_2026.pdf
 .DS_Store
-# Kết quả chạy test sinh tự động (bản lưu nộp nằm ở docs/automation/ket-qua-*)
+
+# Generated QA reports and local survey data
 reports/
+.local-test/
+qa_source.txt

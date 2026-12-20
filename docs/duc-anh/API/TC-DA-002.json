@@ -1,0 +1,61 @@
+{
+  "id": "TC-DA-002",
+  "at": "2026-12-15T09:58:31.579+07:00",
+  "version": "0.7.0",
+  "environment": "TestClient, SQLite tạm, mock, QA-01",
+  "plan_sha256": "fe27d93cd11777cfca47b95c2d74eafe64558e74baa1300e23301592fab7c1e4",
+  "request": {
+    "question": "A",
+    "history_limit": 0,
+    "session_id": "24256f70-8ad1-41a8-86b6-3f740b805133"
+  },
+  "before": [],
+  "url": "http://testserver/api/chat",
+  "method": "POST",
+  "status": 200,
+  "response": {
+    "session_id": "24256f70-8ad1-41a8-86b6-3f740b805133",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "QA-01",
+    "mode": "mock"
+  },
+  "calls": [
+    {
+      "question": "A",
+      "history": [],
+      "segments": []
+    }
+  ],
+  "after": [
+    {
+      "message_id": "f91893d9-c5e8-4a14-a738-83b44db5c92f",
+      "role": "user",
+      "content": "A",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:31",
+      "citations": []
+    },
+    {
+      "message_id": "8d392e3b-72a2-454c-86a6-232287b88971",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "QA-01",
+      "created_at": "2026-12-15 02:58:31",
+      "citations": []
+    }
+  ],
+  "checks": {
+    "HTTP": true,
+    "body": true,
+    "metadata": true,
+    "question": true,
+    "history": true,
+    "stored": true
+  },
+  "actual": "200. 1 ký tự. 0 tin cũ gửi đi. 1 lần gọi hàm trả lời. 2 tin sau thử.",
+  "result": "Pass",
+  "end": "2026-12-15T09:58:31.625+07:00"
+}
