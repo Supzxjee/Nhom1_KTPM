@@ -1,0 +1,8 @@
+RT-28 #28 VẪN TÁI HIỆN | 15/20 phiên lưu quá 5 ngành; số ngành lưu được: [5, 6, 7, 8, 9, 10, 11, 12]
+RT-29 #29 VẪN TÁI HIỆN | document_versions=[{'version_id': 'DV-SEED-HCMUE_SP', 'source_id': 'HCMUE-SPS-2026', 'status': 'active'}]; POST /api/chat → HTTP 200
+RT-B03 (chưa tạo) VẪN TÁI HIỆN | Có xuống dòng → citations ['Đoạn 2', 'Đoạn 5', 'Đoạn 11', 'Đoạn 12', 'Đoạn 18']; nguyên văn → citations []
+RT-31a #31 VẪN TÁI HIỆN | 5 đoạn truy xuất ['Đoạn 14', 'Đoạn 17', 'Đoạn 15', 'Đoạn 18', 'Đoạn 13']; đoạn chứa "Mã tuyển sinh: SPS": ['Đoạn 2']
+RT-31b #31 VẪN TÁI HIỆN | 5 đoạn truy xuất ['Đoạn 2', 'Đoạn 5', 'Đoạn 11', 'Đoạn 12', 'Đoạn 18']; đoạn chứa "TRƯỜNG ĐẠI HỌC SƯ PHẠM": ['Đoạn 1']
+RT-37 #37 VẪN TÁI HIỆN | 5 đoạn truy xuất ['Đoạn 2', 'Đoạn 3', 'Đoạn 7', 'Đoạn 8', 'Đoạn 20']; đoạn chứa "7140246": ['Đoạn 25']
+RT-32 #32 VẪN TÁI HIỆN | Chỉ 5/50 đoạn được đưa vào mô hình (['Đoạn 2', 'Đoạn 11', 'Đoạn 18', 'Đoạn 21', 'Đoạn 34']); danh mục TT 1–48 trải trên nhiều đoạn nên không thể đếm đủ
+commit 81a8a0df9fddc2ce81265d91fddae0051282fdd0
