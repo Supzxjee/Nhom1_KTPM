@@ -111,3 +111,11 @@
 Để chạy 33 lượt AI thật, cần một trong hai cấu hình sau:
 1. **Chạy qua máy chủ nhóm (Railway / cloud):** Cung cấp `BASE_URL` (ví dụ `https://hcmuehub.online`), `API_USERNAME`, `API_PASSWORD`, tên `GEMINI_MODEL` đang cấu hình trên server, và quyền truy cập mạng.
 2. **Chạy local với Gemini API thật:** Cung cấp `GEMINI_API_KEY` (qua `.env` cục bộ, không commit) và `GEMINI_MODEL` để khởi chạy FastAPI (`app.main:app`) ở chế độ `LLM_MODE=gemini` với tài liệu `HCMUE_SPS_2026.pdf` đã kích hoạt.
+
+## 8. Quy tắc xử lý lượt retry
+
+- Một lượt retry là một phiên chạy AI mới, độc lập, tạo `session_id` mới, gửi lại cùng câu hỏi gốc từ `docs/golden_questions.csv` với `history_limit = 0`.
+- Lượt retry được chấm theo cùng rubric (`docs/rubric_cham.md`) và cùng ngưỡng PASS của mục 5: `Total_Score >= 3` **và** `KhongBia = 1` **và** `XuLyPhuHop = 1`.
+- Lượt retry **không** ghi đè, **không** xóa và **không** chuyển trạng thái của lượt lỗi gốc (`ERR_*`, HTTP 503, v.v.). Lượt lỗi gốc giữ nguyên trong `test_execution_log.csv`, `evidence/service_errors/` và `test_results.csv` (Result = FAIL, Total_Score = 0).
+- Mã Test_ID của retry được đặt riêng (ví dụ `GQ-12-R02-RETRY1`) và ghi rõ `retry_of` (lượt bị thay thế) trong ghi chú.
+- Nguồn retry phải được ghi rõ: người thực hiện, ngày giờ, website, và reviewer duyệt.

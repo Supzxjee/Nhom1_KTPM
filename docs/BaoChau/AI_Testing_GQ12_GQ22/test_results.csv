@@ -32,3 +32,7 @@ GQ-19-R03,GQ-19,1,1,1,KhongBia=1; XuLyPhuHop=1,4,PASS,"Đối chiếu raw output
 GQ-20-R03,GQ-20,1,1,1,KhongBia=1; XuLyPhuHop=1,4,PASS,"Đối chiếu raw output với golden answer; trả lời đúng, có citations, không phát hiện bịa đặt."
 GQ-21-R03,GQ-21,1,1,1,KhongBia=1; XuLyPhuHop=1,4,PASS,"Đối chiếu raw output với golden answer; trả lời đúng, có citations, không phát hiện bịa đặt."
 GQ-22-R03,GQ-22,1,1,1,KhongBia=1; XuLyPhuHop=1,4,PASS,"Đối chiếu raw output với golden answer; trả lời đúng, có citations, không phát hiện bịa đặt."
+GQ-12-R02-RETRY1,GQ-12,1,1,1,KhongBia=1; XuLyPhuHop=1,4,PASS,"Đối chiếu raw output với golden answer; trả lời đúng, có citations, không phát hiện bịa đặt. Lượt chạy bù thay cho GQ-12-R02 (HTTP 503), không ghi đè lượt lỗi gốc."
+GQ-14-R02-RETRY1,GQ-14,1,1,1,KhongBia=1; XuLyPhuHop=1,4,PASS,"Đối chiếu raw output với golden answer; trả lời đúng, có citations, không phát hiện bịa đặt. Lượt chạy bù thay cho GQ-14-R02 (HTTP 503), không ghi đè lượt lỗi gốc."
+GQ-21-R01-RETRY1,GQ-21,1,1,1,KhongBia=1; XuLyPhuHop=1,4,PASS,"Đủ 140 và 100, xác định Sư phạm Toán nhiều hơn 40, dẫn đủ Đoạn 13/14, không phát hiện bịa đặt. Lượt chạy bù thay cho GQ-21-R01 (HTTP 503), không ghi đè lượt lỗi gốc."
+GQ-21-R02-RETRY1,GQ-21,1,1,1,KhongBia=1; XuLyPhuHop=1,4,PASS,"Đủ 140 và 100, xác định Sư phạm Toán nhiều hơn 40, dẫn đủ Đoạn 13/14, không phát hiện bịa đặt. Lượt chạy bù thay cho GQ-21-R02 (HTTP 503), không ghi đè lượt lỗi gốc."

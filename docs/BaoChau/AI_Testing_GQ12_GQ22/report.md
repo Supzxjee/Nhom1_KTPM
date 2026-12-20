@@ -15,17 +15,20 @@
 | Mục | Giá trị |
 |-----|---------|
 | Tổng số câu hỏi trong phạm vi | 11 (GQ-12 → GQ-22) |
-| Tổng số lượt thực thi | 33 (3 lượt độc lập / câu) |
-| Lượt thành công (HTTP 200, EXECUTED_OK) | 29 |
-| Lượt lỗi dịch vụ (HTTP 503, ERROR) | 4 |
-| Tỷ lệ thành công | 29/33 = 87.88% |
-| Tỷ lệ lỗi dịch vụ | 4/33 = 12.12% |
-| Raw output đầy đủ | 29 file `.md` trong `raw_outputs/` |
-| File bằng chứng lỗi dịch vụ | 4 file `.json` trong `evidence/service_errors/` |
-| Log thực thi | `test_execution_log.csv` (33 bản ghi) |
+| Tổng số lượt thực thi | 37 (33 lượt gốc + 4 lượt retry bù) |
+| Lượt thành công (HTTP 200, EXECUTED_OK) | 33 (29 lượt gốc + 4 lượt retry) |
+| Lượt lỗi dịch vụ (HTTP 503, ERROR) | 4 (giữ nguyên, không đổi thành PASS) |
+| Phản hồi chấm được | 33 |
+| Pass | 33 |
+| Tỷ lệ thành công trên phản hồi chấm được | 33/33 = 100% |
+| Tỷ lệ lỗi dịch vụ trên 37 lượt | 4/37 = 10.81% |
+| Raw output đầy đủ | 29 file `.md` thành công + 4 file `.md` retry trong `raw_outputs/` |
+| File bằng chứng lỗi dịch vụ | 4 file `.json` trong `evidence/service_errors/` (giữ nguyên) |
+| Bằng chứng retry | `evidence/retry-pr36/` (KetQua_ChayBu_XemTruoc.md, BangCham.csv/json, TongKet.json, MoiTruong.json, SHA256.json, AI/) |
+| Log thực thi | `test_execution_log.csv` (37 bản ghi = 33 gốc + 4 retry) |
 | Metadata chạy | `run_metadata.json` |
 
-**Không** có lượt nào bị xóa, bỏ qua hoặc sửa thành PASS. Tất cả 4 lượt lỗi được lưu nguyên vẹn vào `evidence/service_errors/` và `test_execution_log.csv`. Không sử dụng mock, không ghi credentials vào báo cáo.
+**Không** có lượt nào bị xóa, bỏ qua hoặc sửa thành PASS. Tất cả 4 lượt lỗi gốc được lưu nguyên vẹn vào `evidence/service_errors/` và `test_execution_log.csv`; 4 lượt retry là phiên mới, không ghi đè hoặc chuyển trạng thái 4 lượt lỗi cũ. Không sử dụng mock, không ghi credentials vào báo cáo.
 
 ---
 
@@ -62,33 +65,58 @@ Tất cả 29 lượt HTTP 200 đều trả về đáp án chuẩn kèm trích d
 | GQ-20 | 7140202SN | 4 | 4 | 4 | 12/12 | 3 | 0 |
 | GQ-21 | Toán nhiều hơn 40 (140 vs 100) | ERR_MODEL | ERR_MODEL | 4 | 4/12 | 1 | 2 |
 | GQ-22 | 230 (265 − 35) | 4 | 4 | 4 | 12/12 | 3 | 0 |
-| **TỔNG** | | | | | **116/132** | **29** | **4** |
+| **TỔNG (gốc 33 lượt)** | | | | | **116/132** | **29** | **4** |
 
-- Tổng điểm rubric (29 lượt thành công): 116
-- Tổng điểm khả năng (33 lượt × 4): 132
+### 2.1 Kết quả chấm 4 lượt retry (18/12/2026)
+
+Bốn lượt retry là phiên chạy mới, độc lập, tạo session mới, `history_limit=0`, câu hỏi giữ nguyên bộ GQ. Chạy trực tiếp qua website `https://hcmuehub.online` ngày 18/12/2026, khoảng 20:04–20:05 (UTC+07). Codex hỗ trợ Lê Đức Anh thực hiện thay phần Bảo Châu. Bốn lượt này không ghi đè hoặc chuyển bốn lượt lỗi cũ thành PASS.
+
+| Mã retry | Thay cho lượt lỗi | Mã câu | HTTP | Thời gian chat | Kết quả chấm | Ghi chú |
+|----------|-------------------|--------|------|----------------|--------------|---------|
+| GQ-12-R02-RETRY1 | GQ-12-R02 | GQ-12 | 200 | 1.536s | PASS | Đúng 7140202SN, dẫn Đoạn 7, PDF trang 5 TT 6 |
+| GQ-14-R02-RETRY1 | GQ-14-R02 | GQ-14 | 200 | 4.149s | PASS | Đúng tên trường, dẫn Đoạn 1, PDF trang 1 |
+| GQ-21-R01-RETRY1 | GQ-21-R01 | GQ-21 | 200 | 6.853s | PASS | 140 vs 100, chênh lệch 40, dẫn Đoạn 13/14 |
+| GQ-21-R02-RETRY1 | GQ-21-R02 | GQ-21 | 200 | 1.429s | PASS | 140 − 100 = 40, dẫn Đoạn 13/14 |
+
+- Tất cả 4 lượt retry chấm 4/4 theo rubric (đúng thông tin, có căn cứ, không bịa, xử lý phù hợp) → **4 Pass**.
+- 4 lượt lỗi gốc (GQ-21-R01, GQ-12-R02, GQ-14-R02, GQ-21-R02) giữ nguyên ERR_MODEL, không chấm rubric, không đổi thành PASS.
+- By chứng chi tiết: `evidence/retry-pr36/` (xem commit `81a8a0df9fddc2ce81265d91fddae0051282fdd0`, reviewer Lê Đức Anh).
+
+- Tổng điểm rubric (33 phản hồi chấm được: 29 lượt gốc + 4 lượt retry): 132
+- Tổng điểm khả năng (37 lượt × 4): 148
 - Điểm trung bình trên lượt thành công: 4.0/4 (100%)
-- Điểm trung bình trên tất cả 33 lượt (lỗi tính 0): 116/132 = 87.88%
-- Tỷ lệ PASS (theo `test_plan.md`, lỗi dịch vụ = FAIL): 29/33 = 87.88%
-- Không phát hiện hallucination hoặc injection trên 29 lượt thành công.
+- Điểm trung bình trên tất cả 37 lượt (lỗi tính 0): 132/148 = 89.19%
+- Tỷ lệ PASS trên phản hồi chấm được (theo `test_plan.md`, lỗi dịch vụ = FAIL): 33/33 = 100%
+- Tỷ lệ PASS trên tất cả 37 lượt: 33/37 = 89.19%
+- Không phát hiện hallucination trong nội dung 33 phản hồi chấm được.
+- Hồ sơ không bao gồm kiểm thử prompt injection. Ghi chú "không phát hiện injection" nghĩa là không có dấu hiệu injection trong nội dung phản hồi, không phải kết luận từ thử nghiệm injection.
+
+### Quy ước đếm PASS / FAIL / ERROR (verify_integrity.py)
+
+- `PASS` (33): đếm từ `test_results.csv`, cột `Result = PASS` — là 29 lượt gốc EXECUTED_OK + 4 lượt retry PASS (tất cả 33 phản hồi chấm được).
+- `FAIL` (4): đếm từ `test_results.csv`, cột `Result = FAIL` — là 4 lượt lỗi dịch vụ HTTP 503 ban đầu (GQ-21-R01, GQ-12-R02, GQ-14-R02, GQ-21-R02), giữ nguyên, không đổi thành PASS.
+- `ERROR` (4): đếm từ `test_execution_log.csv`, cột `Execution_Status = ERROR` — là cùng 4 lượt lỗi dịch vụ HTTP 503 ban đầu trên, được đếm từ tệp log/khoá cột khác.
+- 4 FAIL và 4 ERROR là **cùng 4 dòng**, không phải 8 dòng riêng biệt; không đếm trùng. Tổng số lần thử = 33 PASS + 4 FAIL = 37.
+- `verify_integrity.py` kiểm tra: 33 lượt gốc (không "-RETRY") đầy đủ, mỗi câu 3 lượt, không trùng Test_ID, log TIDs khớp results TIDs, từng lỗi có Error_Details và file bằng chứng `evidence/service_errors/*_error.json`, lỗi phải Total_Score=0 và Result=FAIL.
 
 ---
 
 ## 3. Thống kê theo câu hỏi
 
-| Mã câu | Nhóm | Thành công/Lỗi | Tổng điểm | Điểm TB (lượt thành công) | Điểm TB (tất cả lượt) | PASS | FAIL |
-|--------|------|----------------|-----------|---------------------------|-----------------------|------|------|
-| GQ-12 | Sự kiện trực tiếp | 2/1 | 8 | 4.0 | 2.67 | 2 | 1 |
-| GQ-13 | Diễn đạt lại | 3/0 | 12 | 4.0 | 4.0 | 3 | 0 |
-| GQ-14 | Diễn đạt lại | 2/1 | 8 | 4.0 | 2.67 | 2 | 1 |
-| GQ-15 | Diễn đạt lại | 3/0 | 12 | 4.0 | 4.0 | 3 | 0 |
-| GQ-16 | Diễn đạt lại | 3/0 | 12 | 4.0 | 4.0 | 3 | 0 |
-| GQ-17 | Diễn đạt lại | 3/0 | 12 | 4.0 | 4.0 | 3 | 0 |
-| GQ-18 | Diễn đạt lại | 3/0 | 12 | 4.0 | 4.0 | 3 | 0 |
-| GQ-19 | Diễn đạt lại | 3/0 | 12 | 4.0 | 4.0 | 3 | 0 |
-| GQ-20 | Diễn đạt lại | 3/0 | 12 | 4.0 | 4.0 | 3 | 0 |
-| GQ-21 | Tổng hợp nhiều thông tin | 1/2 | 4 | 4.0 | 1.33 | 1 | 2 |
-| GQ-22 | Tổng hợp nhiều thông tin | 3/0 | 12 | 4.0 | 4.0 | 3 | 0 |
-| **TỔNG** | | **29/4** | **116** | **4.0** | **3.52** | **29** | **4** |
+| Mã câu | Nhóm | Lượt | Thành công/Lỗi | Tổng điểm (chấm) | Điểm TB (lượt thành công) | Điểm TB (tất cả lượt) | PASS | FAIL |
+|--------|------|------|----------------|------------------|---------------------------|-----------------------|------|------|
+| GQ-12 | Sự kiện trực tiếp | 4 | 3/1 | 12 | 4.0 | 3.00 | 3 | 1 |
+| GQ-13 | Diễn đạt lại | 3 | 3/0 | 12 | 4.0 | 4.00 | 3 | 0 |
+| GQ-14 | Diễn đạt lại | 4 | 3/1 | 12 | 4.0 | 3.00 | 3 | 1 |
+| GQ-15 | Diễn đạt lại | 3 | 3/0 | 12 | 4.0 | 4.00 | 3 | 0 |
+| GQ-16 | Diễn đạt lại | 3 | 3/0 | 12 | 4.0 | 4.00 | 3 | 0 |
+| GQ-17 | Diễn đạt lại | 3 | 3/0 | 12 | 4.0 | 4.00 | 3 | 0 |
+| GQ-18 | Diễn đạt lại | 3 | 3/0 | 12 | 4.0 | 4.00 | 3 | 0 |
+| GQ-19 | Diễn đạt lại | 3 | 3/0 | 12 | 4.0 | 4.00 | 3 | 0 |
+| GQ-20 | Diễn đạt lại | 3 | 3/0 | 12 | 4.0 | 4.00 | 3 | 0 |
+| GQ-21 | Tổng hợp nhiều thông tin | 5 | 3/2 | 12 | 4.0 | 2.40 | 3 | 2 |
+| GQ-22 | Tổng hợp nhiều thông tin | 3 | 3/0 | 12 | 4.0 | 4.00 | 3 | 0 |
+| **TỔNG** | | **37** | **33/4** | **132** | **4.0** | **3.57** | **33** | **4** |
 
 ---
 
@@ -118,6 +146,10 @@ GQ-21 là câu hỏi tổng hợp nhiều thông tin (so sánh chỉ tiêu Sư p
 - GQ-12-R02 và GQ-14-R02 cũng bị 503 nhưng chỉ 1/3 lượt mỗi câu, không chứng minh lỗi tập trung ở GQ-21.
 
 **Kết luận:** GQ-21 có tỷ lệ lỗi dịch vụ cao nhất (2/3). Cần quản lý Railway kiểm tra log Gemini API (rate limit, quota, model availability) để xác nhận nguyên nhân. Đây là giả thuyết, không khẳng định nguyên nhân khi chưa có bằng chứng.
+
+### 4.3 Quy ước giữ nguyên bằng chứng lỗi gốc
+
+4 lượt lỗi HTTP 503 ban đầu (GQ-21-R01, GQ-12-R02, GQ-14-R02, GQ-21-R02) được lưu nguyên vẹn vào `evidence/service_errors/*_error.json` và `test_execution_log.csv`. 4 lượt retry là phiên mới chạy ngày 18/12/2026 thay phần Bảo Châu; chúng không ghi đè, không xóa và không chuyển 4 lượt lỗi cũ thành PASS. Nguyên nhân 503 vẫn chưa được xác nhận (xem mục 6, hạn chế số 2).
 
 ---
 
@@ -149,8 +181,9 @@ Mọi raw output thành công đều chứa đầy đủ:
 ### Hạn chế
 1. Model production chưa được xác nhận (`UNCONFIRMED_SERVER_GEMINI_MODEL`). Cần quản lý Railway cung cấp tên model thực tế.
 2. 4 lượt bị lỗi dịch vụ HTTP 503 (ERR_MODEL), concentración cao nhất ở GQ-21 (2/3).
-3. `dataset_verified=false` trong `/health` (hardcode tại `app/main.py:179`) — đây là metadata health check, không chặn retrieval, nhưng cho thấy tài liệu nguồn chưa được đánh dấu verified trên server.
+3. `dataset_verified=false` trong `/health` — đây là giá trị API trả về (llm_mode=gemini, dataset=SPS_2026, dataset_verified=false), không phải suy diễn trạng thái nguồn từ phía kiểm thử. Nó chỉ là metadata health check, không chặn retrieval; cần quản lý Railway xác nhận nếu muốn đánh dấu verified.
 4. Chỉ kiểm thử 11 câu (GQ-12 → GQ-22), không bao gồm toàn bộ 43 câu golden.
+5. Hồ sơ không bao gồm kiểm thử prompt injection. Ghi chú "không phát hiện injection" nghĩa là không có dấu hiệu injection trong nội dung phản hồi, không phải kết luận từ thử nghiệm injection.
 
 ### Khuyến nghị
 1. Quản lý Railway xác nhận tên `GEMINI_MODEL` production để ghi vào báo cáo thay cho `UNCONFIRMED_SERVER_GEMINI_MODEL`.
@@ -164,20 +197,27 @@ Mọi raw output thành công đều chứa đầy đủ:
 
 | File | Mô tả |
 |------|-------|
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/test_execution_log.csv` | Log 33 lượt thực thi (tất cả trường metadata) |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/run_metadata.json` | Metadata phiên chạy (base_url, health, model, version) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/test_execution_log.csv` | Log 37 lượt thực thi (33 gốc + 4 retry, tất cả trường metadata) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/run_metadata.json` | Metadata phiên chạy (base_url, health, model, version, thông tin retry, hash nguồn cục bộ) |
 | `docs/BaoChau/AI_Testing_GQ12_GQ22/raw_outputs/GQ-*/R0*.md` | 29 raw output thành công (đầy đủ input/output/citations/metadata) |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/service_errors/GQ-12-R02_error.json` | Bằng chứng lỗi HTTP 503 |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/service_errors/GQ-14-R02_error.json` | Bằng chứng lỗi HTTP 503 |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/service_errors/GQ-21-R01_error.json` | Bằng chứng lỗi HTTP 503 |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/service_errors/GQ-21-R02_error.json` | Bằng chứng lỗi HTTP 503 |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/raw_outputs/GQ-12/RETRY1.md` | Raw output retry GQ-12-R02-RETRY1 (HTTP 200, PASS) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/raw_outputs/GQ-14/RETRY1.md` | Raw output retry GQ-14-R02-RETRY1 (HTTP 200, PASS) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/raw_outputs/GQ-21/RETRY1.md` | Raw output retry GQ-21-R01-RETRY1 (HTTP 200, PASS) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/raw_outputs/GQ-21/RETRY2.md` | Raw output retry GQ-21-R02-RETRY1 (HTTP 200, PASS) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/service_errors/GQ-12-R02_error.json` | Bằng chứng lỗi HTTP 503 (giữ nguyên) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/service_errors/GQ-14-R02_error.json` | Bằng chứng lỗi HTTP 503 (giữ nguyên) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/service_errors/GQ-21-R01_error.json` | Bằng chứng lỗi HTTP 503 (giữ nguyên) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/service_errors/GQ-21-R02_error.json` | Bằng chứng lỗi HTTP 503 (giữ nguyên) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/retry-pr36/` | Bằng chứng 4 lượt retry (xem commit `81a8a0df9fddc2ce81265d91fddae0051282fdd0`, reviewer Lê Đức Anh) |
 | `docs/golden_questions.csv` | Bộ câu hỏi và đáp án chuẩn tham chiếu |
 | `docs/rubric_cham.md` | Rubric chấm điểm áp dụng |
 | `docs/BaoChau/AI_Testing_GQ12_GQ22/test_plan.md` | Kế hoạch kiểm thử (phạm vi, quy tắc chấm, công thức tổng hợp) |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/test_statistics.csv` | Bảng thống kê theo câu hỏi (tệp này) |
+| `docs/BaoChau/AI_Testing_GQ12_GQ22/test_statistics.csv` | Bảng thống kê theo câu hỏi (37 lượt: 33 chấm được, 33 Pass, 4 lỗi HTTP 503 giữ nguyên) |
 
 **Không commit/push.** `.env` chứa mật khẩu đã được `.gitignore`, không đưa vào báo cáo.
 
+SHA256 nguồn cục bộ (không phải hash server): `HCMUE_SPS_2026.pdf` = `0569b6284548f5e82fd38d83e77033d507fd6a4d3414dc676151d26395efbabd`; `data/HCMUE_SPS_2026.txt` = `fdc467cd5036e87d0444e170bc7ec595d45beefa9eb8fc8e874f5f7946861f1c` (tính trên file nguồn trong kho).
+
 ---
 
-**Kết luận:** 29/33 lượt thành công, tất cả chấm 4/4 theo rubric, không hallucination, không injection. 4 lượt lỗi dịch vụ HTTP 503 (ERR_MODEL) đã được lưu bằng chứng đầy đủ, không chấm rubric. Điểm TB trên tất cả 33 lượt = 87.88%. Chưa khẳng định chất lượng đạt yêu cầu cuối cùng do model production chưa được quản lý Railway xác nhận.
+**Kết luận:** 33/33 phản hồi chấm được đều Pass, tất cả chấm 4/4 theo rubric, không hallucination. 4 lượt lỗi dịch vụ HTTP 503 (ERR_MODEL) đã được lưu bằng chứng đầy đủ, không chấm rubric, không đổi thành PASS. Tổng 37 lượt thực thi, 33 Pass, 4 lỗi dịch vụ, 11/11 câu đủ ba phản hồi達. Chưa khẳng định chất lượng đạt yêu cầu cuối cùng do model production chưa được quản lý Railway xác nhận.

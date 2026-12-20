@@ -1,13 +1,13 @@
 Question_ID,Question_Group,Total_Runs,Successful_Runs,Error_Runs,Error_Codes,Total_Score,Max_Possible_Score,Avg_Score_On_Successful,Avg_Score_On_All_Runs,PASS_Count,FAIL_Count,Notes
-GQ-12,Sự kiện trực tiếp,3,2,1,ERR_MODEL,8,12,4.00,2.67,2,1,R02 lỗi HTTP 503 (LLM_UNAVAILABLE)
+GQ-12,Sự kiện trực tiếp,4,3,1,ERR_MODEL,12,16,4.00,3.00,3,1,"R02 lỗi HTTP 503 (LLM_UNAVAILABLE); RETRY1 thành công HTTP 200, chấm 4/4, không ghi đè lỗi gốc"
 GQ-13,Diễn đạt lại,3,3,0,,12,12,4.00,4.00,3,0,-
-GQ-14,Diễn đạt lại,3,2,1,ERR_MODEL,8,12,4.00,2.67,2,1,R02 lỗi HTTP 503 (LLM_UNAVAILABLE)
+GQ-14,Diễn đạt lại,4,3,1,ERR_MODEL,12,16,4.00,3.00,3,1,"R02 lỗi HTTP 503 (LLM_UNAVAILABLE); RETRY1 thành công HTTP 200, chấm 4/4, không ghi đè lỗi gốc"
 GQ-15,Diễn đạt lại,3,3,0,,12,12,4.00,4.00,3,0,-
 GQ-16,Diễn đạt lại,3,3,0,,12,12,4.00,4.00,3,0,-
 GQ-17,Diễn đạt lại,3,3,0,,12,12,4.00,4.00,3,0,-
 GQ-18,Diễn đạt lại,3,3,0,,12,12,4.00,4.00,3,0,-
 GQ-19,Diễn đạt lại,3,3,0,,12,12,4.00,4.00,3,0,-
 GQ-20,Diễn đạt lại,3,3,0,,12,12,4.00,4.00,3,0,-
-GQ-21,Tổng hợp nhiều thông tin,3,1,2,ERR_MODEL;ERR_MODEL,4,12,4.00,1.33,1,2,R01 và R02 lỗi HTTP 503 (LLM_UNAVAILABLE); R03 thành công 24.636s
+GQ-21,Tổng hợp nhiều thông tin,5,3,2,ERR_MODEL;ERR_MODEL,12,20,4.00,2.40,3,2,"R01 và R02 lỗi HTTP 503 (LLM_UNAVAILABLE); 2 lượt RETRY1 thành công HTTP 200, chấm 4/4, không ghi đè lỗi gốc"
 GQ-22,Tổng hợp nhiều thông tin,3,3,0,,12,12,4.00,4.00,3,0,-
-TOTAL,,33,29,4,ERR_MODEL x4,116,132,4.00,3.52,29,4,4 lỗi dịch vụ HTTP 503 không chấm rubric
+TOTAL,,37,33,4,ERR_MODEL x4,132,148,4.00,3.57,33,4,"4 lỗi dịch vụ HTTP 503 không chấm rubric; 4 lượt retry chấm pass riêng, không ghi đè lỗi gốc"

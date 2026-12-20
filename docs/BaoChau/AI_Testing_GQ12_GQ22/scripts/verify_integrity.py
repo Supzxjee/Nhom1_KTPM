@@ -236,7 +236,8 @@ def main() -> int:
     print(
         f"INTEGRITY OK: 11 questions, {len(initial_log_rows)} initial runs "
         f"({len(log_rows)} total log rows), PASS={pass_count}, FAIL={fail_count}, "
-        f"ERROR={err_count}, TIMEOUT={to_count}, NEEDS_REVIEW={nr_count}"
+        f"ERROR={err_count} (ERROR log rows map 1:1 to FAIL service-error rows, "
+        f"not additional rows), TIMEOUT={to_count}, NEEDS_REVIEW={nr_count}"
     )
     return 0
 
