@@ -12,7 +12,7 @@
   "existing_github_run_success": true,
   "existing_github_run_artifacts": 0,
   "new_github_workflow_executed": true,
-  "personal_survey_records_completed": 0,
+  "personal_survey_records_completed": 1,
   "personal_survey_templates": 3,
   "responsible": "Lê Đức Anh",
   "github_modified": true,
@@ -20,5 +20,8 @@
   "current_github_run_artifacts": 1,
   "current_artifact_downloaded": true,
   "current_artifact_digest_matches": true,
-  "personal_survey_records_partial": 1
+  "personal_survey_records_partial": 0,
+  "duc_anh_survey_date": "2026-12-21",
+  "duc_anh_survey_duration_minutes": 45,
+  "duc_anh_survey_duration_approximate": true
 }

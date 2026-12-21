@@ -30,9 +30,9 @@ Artifact có JUnit, coverage JSON/XML/HTML, môi trường, phiên bản thư vi
 
 ## Khảo sát cá nhân
 
-| Thành viên | Dữ liệu đã có | Còn thiếu |
+| Thành viên | Kết quả khảo sát | Trạng thái |
 |---|---|---|
-| Đức Anh | Ngày 21/12/2026, hcmuehub.online, Edge; 47 ca chạy tay Pass, kết quả giống log tự động | Thời lượng khảo sát |
+| Đức Anh | Ngày 21/12/2026, khoảng 45 phút, hcmuehub.online, Edge; 47 ca chạy tay Pass, kết quả giống log tự động | Đã hoàn thành |
 | Bảo Châu | | Nhật ký khảo sát |
 | Kiến Lâm | | Nhật ký khảo sát |
 

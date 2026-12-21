@@ -9,7 +9,7 @@ Các mục nên thử gồm mở ứng dụng, tạo/chuyển phiên, gửi câu
 | Thông tin | Kết quả |
 |---|---|
 | Ngày khảo sát | 21/12/2026 |
-| Thời lượng | |
+| Thời lượng | Khoảng 45 phút |
 | Môi trường | https://hcmuehub.online/ |
 | Thiết bị và trình duyệt | Windows; Microsoft Edge |
 | Cách sử dụng | Truy cập website |
