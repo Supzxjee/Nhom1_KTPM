@@ -1,4 +1,4 @@
-﻿id,question,main,pass,content_fail,service_fail,extra_pass,usable
+id,question,main,pass,content_fail,service_fail,extra_pass,usable
 GQ-23,Ngành Sư phạm Ngữ văn có mã gì và chỉ tiêu bao nhiêu?,3,3,0,0,0,3
 GQ-24,"Theo PDF tuyển sinh SPS năm 2026, hãy liệt kê đầy đủ các ngành có mã bắt đầu bằng 71402 và số lượng tuyển sinh là 50, kèm mã ngành.",3,0,3,0,0,3
 GQ-25,Ngành có mã 7140232 tên là gì và chỉ tiêu bao nhiêu?,3,3,0,0,0,3

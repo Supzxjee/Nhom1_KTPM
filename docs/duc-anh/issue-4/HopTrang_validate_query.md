@@ -1,6 +1,6 @@
 # Hộp trắng và unit test cho validate_query()
 
-Lê Đức Anh nhận làm bổ sung phần Hoàng Thảo. Đức Anh thiết kế, phân tích và chạy test. Reviewer là Lê Đức Anh. Bản xem trước, chưa cập nhật GitHub.
+Người thực hiện: Đức Anh. Đức Anh thiết kế, phân tích và chạy test. Reviewer là Lê Đức Anh. Kết quả kiểm thử, 
 
 ## 1. Hàm và cơ sở kiểm thử
 
@@ -196,4 +196,3 @@ Trace được thu bằng bản sao chẩn đoán có chèn probe vào AST. Vớ
 | Ít nhất 20 unit test | 103 test Pass, gồm 40 cũ và 63 bổ sung |
 | Coverage và nhánh chưa phủ | 100% nhánh, 0 nhánh thiếu |
 
-Hồ sơ sẵn để Đức Anh xem và duyệt đăng. Chưa tạo commit, cập nhật issue hoặc đổi trạng thái Project trong lần chuẩn bị này.

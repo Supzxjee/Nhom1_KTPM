@@ -6,7 +6,7 @@
     {
       "source": "AI/Cham_diem.json",
       "destination": "docs/duc-anh/AI/Cham_diem.json",
-      "sha256": "3b61d093a86841da1a181e86dc5142a5fb8f0d4af3ea220a147fdebe51e2c8c4",
+      "sha256": "8fb7f20d64ecf2697f7f63a787aa021f6104fda5b9fd1acac95936fa77f2f141",
       "bytes": 23993
     },
     {
@@ -558,25 +558,25 @@
     {
       "source": "DuThaoIssue/DA-AI-01.md",
       "destination": "docs/duc-anh/DuThaoIssue/DA-AI-01.md",
-      "sha256": "251ac9d23902d9f9ec8fbd6a971580f19726871e8a481a86be6bc059db8e5024",
+      "sha256": "2c8f9b0468c886f1465335e99a1a5be291344e5be8f87cfcf013fb679cdcebe0",
       "bytes": 2779
     },
     {
       "source": "DuThaoIssue/DA-AI-02.md",
       "destination": "docs/duc-anh/DuThaoIssue/DA-AI-02.md",
-      "sha256": "0b33151c7b0dddeee38d58081f500b6a1c38653c096ed2d579619b292e09a045",
+      "sha256": "3302998152333c0c210e954a0de097e47e068af03a9eb65323c50781069193e6",
       "bytes": 2487
     },
     {
       "source": "DuThaoIssue/DA-AI-03.md",
       "destination": "docs/duc-anh/DuThaoIssue/DA-AI-03.md",
-      "sha256": "b7ab144728bfc0ecc3af0664ba8a4744e84407b455977c341368a68eca009148",
+      "sha256": "dd1f61663773b53db1511ee2b39c61c2ca7b7cadfedab8c8a6690ec4b530a3c1",
       "bytes": 2583
     },
     {
       "source": "DuThaoIssue/DA-AI-04.md",
       "destination": "docs/duc-anh/DuThaoIssue/DA-AI-04.md",
-      "sha256": "2bea833526efb9cd73d62667cec3dca7a3a0235f3798fb111c85c1c00901dd6a",
+      "sha256": "29ce9f307a2073c2c02e3cdec0d625a8daa230c63e7c8241fd78b44458c7ab21",
       "bytes": 2319
     },
     {
@@ -834,13 +834,13 @@
     {
       "source": "ThietKe/golden_questions.csv",
       "destination": "docs/duc-anh/ThietKe/golden_questions.csv",
-      "sha256": "b97e5224f901e825985c9b3949af799b6ebf8b8b82c7902517251249780b93b6",
+      "sha256": "16ed7ff83dcb7e9a0904ba4cb4b81b5a5bf388f329ea44a6fed6f7130db3ee14",
       "bytes": 17941
     },
     {
       "source": "ThietKe/Review_SRS_RTM.md",
       "destination": "docs/duc-anh/ThietKe/Review_SRS_RTM.md",
-      "sha256": "a79c3aceae3e73c0b1f934dfc0726a0efa26ef56663ada75943b2a6e87baa08d",
+      "sha256": "b267bf69b8e9de1151fdea7202ffb7e74cd9a68c6bc86d01e1088706ffb801d4",
       "bytes": 12532
     },
     {
@@ -870,13 +870,13 @@
     {
       "source": "Xem_truoc.html",
       "destination": "docs/duc-anh/Xem_truoc.html",
-      "sha256": "45d2e10229f7edf3c77e0ffdc0a3dda0a95d223a4329a4cadcf406db6701a3db",
+      "sha256": "2633781bb973261c4bf6bd1cf6c5a51a640480fb45bd38b584f69aceee204a64",
       "bytes": 14769
     },
     {
       "source": "XEM_TRUOC_GITHUB.md",
       "destination": "docs/duc-anh/XEM_TRUOC_GITHUB.md",
-      "sha256": "b7d5d30de27ea98ce9e987ca647ff0b0ab04cef58c7a31ff1799a1c2113c5b2d",
+      "sha256": "1cd32aa3f39cc984809f5fc38ca62d4bdc63791925fa1713edfd8509619c9d14",
       "bytes": 1760
     },
     {

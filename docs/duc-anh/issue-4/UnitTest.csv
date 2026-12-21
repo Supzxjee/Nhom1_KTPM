@@ -1,4 +1,4 @@
-﻿Mã,Nội dung,Yêu cầu,Input JSON,Expected field/code,Actual JSON,Kết quả,Đường CFG
+Mã,Nội dung,Yêu cầu,Input JSON,Expected field/code,Actual JSON,Kết quả,Đường CFG
 WB-001,"Câu hỏi hợp lệ, dùng năm và lịch sử mặc định",VAL-01; VAL-03; VAL-04,"{""question"": ""hi""}",[],[],Pass,N01 → N02 → N03 → N05 → N06 → N08 → N09 → N11 → N16 → N18 → N20 → N22
 WB-002,Chỉ cung cấp mã ngành hợp lệ,VAL-02,"{""major_code"": ""7140209""}",[],[],Pass,N01 → N02 → N03 → N05 → N11 → N12 → N14 → N16 → N18 → N20 → N22
 WB-003,Thiếu cả câu hỏi và mã ngành,"Hợp đồng hàm validate_query, dòng 8-14",{},"[[""question"", ""MISSING_INPUT""]]","[{""field"": ""question"", ""code"": ""MISSING_INPUT"", ""message"": ""Cần câu hỏi hoặc mã ngành.""}]",Pass,N01 → N02 → N03 → N04 → N05 → N11 → N16 → N18 → N20 → N22

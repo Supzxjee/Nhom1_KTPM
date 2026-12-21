@@ -2,7 +2,7 @@
 
 **Người phát hiện và chấm:** Đức Anh. **Reviewer:** Lê Đức Anh.
 **Yêu cầu:** FR-01.02. **Ca:** GQ-24. **Severity:** Medium. **Priority:** Medium.
-**Trạng thái:** Bản nháp để Đức Anh xem trước, chưa đăng GitHub.
+**Trạng thái:** Open.
 
 ## Môi trường
 

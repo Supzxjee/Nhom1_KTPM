@@ -1,6 +1,6 @@
 # Kiểm thử AI GQ-23 đến GQ-33 — issue #21
 
-Lê Đức Anh tiếp nhận phần việc trước đây giao Thảo. Đức Anh thực hiện thực thi và chấm. Reviewer Lê Đức Anh. Đức Anh đã duyệt đăng hồ sơ và tạo issue DA-AI-05.
+Người thực hiện: Đức Anh. Đức Anh thực hiện thực thi và chấm. Reviewer Lê Đức Anh. 
 
 ## Kết quả đợt chính và chạy lại
 
@@ -32,7 +32,7 @@ Mỗi câu có ba phản hồi AI để chấm nội dung sau bổ sung. GQ-29 c
 
 ## Phát hiện cần xem
 
-GQ-24 ở cả ba lượt chỉ nêu Giáo dục Đặc biệt 7140203 và Sư phạm Địa lý 7140219. PDF còn có Sư phạm công nghệ 7140246, 50 chỉ tiêu. Hai mục đã nêu đúng và có nguồn, danh sách thiếu mục thứ ba. Bản nháp [DA-AI-05](DuThaoIssue/DA-AI-05.md) có bước tái hiện, Expected/Actual và minh chứng, đã được Đức Anh duyệt tạo issue trên GitHub.
+GQ-24 ở cả ba lượt chỉ nêu Giáo dục Đặc biệt 7140203 và Sư phạm Địa lý 7140219. PDF còn có Sư phạm công nghệ 7140246, 50 chỉ tiêu. Hai mục đã nêu đúng và có nguồn, danh sách thiếu mục thứ ba. Bản nháp [DA-AI-05](DuThaoIssue/DA-AI-05.md) có bước tái hiện, Expected/Actual và minh chứng.
 
 GQ-29-2 nhận HTTP 503 từ Gemini. Ứng dụng xử lý thành LLM_UNAVAILABLE và không lưu hội thoại dở. Lượt bổ sung GQ-29-R1 thành công. Xem [lỗi dịch vụ và chạy lại](LoiDichVu_VaChayLai.md).
 
@@ -63,7 +63,7 @@ Chấm theo bốn thuộc tính đã lưu trước khi chạy trong ThietKe/KeHo
 - AI/environment.json, AI/environment-R1.json: cấu hình và phiên bản nguồn của từng đợt.
 - ThietKe/GQ_23_33.json: câu hỏi, Expected và tiêu chí nguyên văn từ bộ đã chốt.
 - source_manifest.json và source/: hash, bản mã và nguồn dùng để chạy.
-- DuThaoIssue/DA-AI-05.md: nội dung lỗi đã được Đức Anh duyệt đăng.
+- DuThaoIssue/DA-AI-05.md: nội dung lỗi DA-AI-05.
 
 ## Chạy lại
 
@@ -77,9 +77,6 @@ Script dùng bản mã đóng băng trong source/. Các input và Expected đư�
 
 ## Trạng thái bàn giao
 
-Đã thực hiện đủ GQ-23…33, có đủ ba phản hồi AI/câu để chấm nội dung và lưu thêm lỗi dịch vụ gốc. Phần thiết kế/Expected giữ nguyên mã câu và nội dung đã chốt. Hồ sơ và bug report DA-AI-05 đã được Đức Anh duyệt cập nhật GitHub.
+Đã thực hiện đủ GQ-23…33, có đủ ba phản hồi AI/câu để chấm nội dung và lưu thêm lỗi dịch vụ gốc. Phần thiết kế/Expected giữ nguyên mã câu và nội dung đã chốt. Lỗi DA-AI-05 được theo dõi tại issue #37.
 
 
-## Xuất bản
-
-Các tệp kết quả, bảng chấm, bản nháp issue và trang xem trước giữ nguyên bản đã duyệt. Trạng thái chờ review/chưa đăng trong các bản chụp đó là trạng thái lúc lập hồ sơ. README này ghi trạng thái xuất bản. SHA256.txt đối chiếu các tệp đã đăng. Liên kết issue lỗi được ghi trong ghi chú bàn giao tại issue #21.

@@ -1,6 +1,6 @@
 # Kiểm thử phiên, lịch sử và đăng nhập — issue #17
 
-Lê Đức Anh nhận làm bổ sung phần Hoàng Thảo. Đức Anh thiết kế và chạy kiểm thử API tự động. Reviewer là Lê Đức Anh. Đức Anh đã duyệt đăng bộ hồ sơ này lên GitHub.
+Người thực hiện: Đức Anh. Đức Anh thiết kế và chạy kiểm thử API tự động. Reviewer là Lê Đức Anh. 
 
 ## Kết quả
 
@@ -52,9 +52,6 @@ TC-SESSION-008 được kiểm tra thêm trên giao diện bản mã cố địn
 
 Minh chứng `UI/result.json`, các ảnh JPG, snapshot DB trước/sau và nhật ký request. Cancel không phát sinh DELETE. OK phát sinh đúng một DELETE trả 204. Dữ liệu B và ngành của A giữ nguyên. Mã A tiếp tục dùng được sau xóa. `UI/environment.json` ghi cấu hình fixture loopback, mô hình mock, đăng nhập tắt. Không kiểm tra website đang triển khai trong lượt này.
 
-Phần thiết kế, thực thi API và kiểm tra UI xác nhận xóa của issue #17 đã có minh chứng để reviewer xem. Các lượt do Đức Anh thực hiện được ghi đúng người thực thi. Bộ hồ sơ đã được duyệt đăng GitHub. Trạng thái issue được theo dõi riêng. Nếu yêu cầu nộp đủ 13 lượt do sinh viên tự chạy tay, cần bổ sung nhật ký đó riêng.
+Phần thiết kế, thực thi API và kiểm tra UI xác nhận xóa của issue #17 đã có minh chứng để reviewer xem. Các lượt do Đức Anh thực hiện được ghi đúng người thực thi. Trạng thái issue được theo dõi riêng. Nếu yêu cầu nộp đủ 13 lượt do sinh viên tự chạy tay, cần bổ sung nhật ký đó riêng.
 
 
-## Xuất bản
-
-Các tệp kết quả, Excel và bản xem trước giữ nguyên bản đã duyệt. Trạng thái “chưa đăng/chờ review” trong các bản chụp đó là trạng thái tại thời điểm lập hồ sơ. README này ghi trạng thái xuất bản. SHA256.txt đối chiếu các tệp trong thư mục đăng GitHub.

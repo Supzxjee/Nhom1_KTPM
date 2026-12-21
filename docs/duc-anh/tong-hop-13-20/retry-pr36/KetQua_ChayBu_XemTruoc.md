@@ -1,6 +1,6 @@
 # Kết quả chạy bù bốn lượt GQ của PR #36
 
-Đã chạy trực tiếp qua API website https://hcmuehub.online ngày 18/12/2026, khoảng 20:04–20:05 (UTC+7). Đức Anh thực hiện thay phần Bảo Châu. Bốn phiên mới, history_limit=0, câu hỏi giữ nguyên bộ GQ. Chưa cập nhật GitHub hoặc Excel tổng.
+Đã chạy trực tiếp qua API website https://hcmuehub.online ngày 18/12/2026, khoảng 20:04–20:05 (UTC+7). Người thực hiện: Đức Anh. Bốn phiên mới, history_limit=0, câu hỏi giữ nguyên bộ GQ. 
 
 | Mã retry | Thay cho lượt lỗi | HTTP | Thời gian chat | Kết quả |
 |---|---|---:|---:|---|

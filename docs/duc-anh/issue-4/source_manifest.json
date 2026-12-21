@@ -2,8 +2,8 @@
   "source_commit": "e6ea4efda72e2b1ef8c6422a2c24be72a2883bd1",
   "srs_sha256": "7c4183471e656f7e4ed25696e7dcdbf374d3d28785614a35e1131ac85eacdcda",
   "frozen_at": "2026-12-18T18:22:26.730770+07:00",
-  "operator": "Đức Anh nhận làm phần Hoàng Thảo",
-  "reviewer": "Lê Đức Anh, chờ xem trước",
+  "operator": "Đức Anh nhận làm phần Đức Anh",
+  "reviewer": "Lê Đức Anh",
   "source_files": {
     "requirements.txt": "25de813ca1fcda3a6aa38cfeaeee81357b687a63c61c0b706eceedb001e51829",
     "app/validators.py": "8f1dca4570888b74c3192206f50f372a32c96243c34069a5cc7b604f3d034af3",

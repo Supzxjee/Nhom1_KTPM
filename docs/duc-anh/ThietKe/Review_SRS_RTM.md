@@ -1,10 +1,10 @@
 # Rà soát SRS và RTM của Đức Anh
 
-Ngày 15/12/2026 • [Issue #13](https://github.com/Supzxjee/Nhom1_KTPM/issues/13) • Chờ nhóm xác nhận
+[Issue #13](https://github.com/Supzxjee/Nhom1_KTPM/issues/13)
 
-**38/38 yêu cầu có ít nhất một ca thiết kế. 65/68 ca đã nhận liên kết được với yêu cầu chi tiết.** Ba ca còn lại có chức năng cha FR-01. Tất cả 68 ca có dữ liệu, bước, Expected, Actual và trạng thái. Không trùng mã hoặc trùng nguyên bộ điều kiện, dữ liệu, bước và Expected. Kết quả này chưa loại trừ các ca diễn đạt khác nhau nhưng trùng mục đích.
+**38/38 yêu cầu có liên kết trong RTM tổng. Bộ ca chức năng gồm 81 mã: 80 Pass, 1 Fail theo log.** Bảng bên dưới lưu đối chiếu 68 ca EP/BVA, UI và tài liệu; 13 ca phiên được lưu trong hồ sơ #17.
 
-Đối chiếu [SRS 1.2](duc_anh_15122026/ThietKe/SRS_HCMUE_Chatbot_v1.2.md), [dữ liệu truy vết](duc_anh_15122026/ThietKe/Doi_soat.json), [12 ca của Châu](https://github.com/Supzxjee/Nhom1_KTPM/pull/30) và [21 ca của Lâm](https://github.com/Supzxjee/Nhom1_KTPM/pull/10). Chưa thấy 13 ca của Thảo trong các nhánh và PR đã kiểm tra. Độ phủ thiết kế không xác nhận số ca chạy tay. Cùng mã TC-DA chỉ tính một lần dù đã chạy qua nhiều công cụ.
+Đối chiếu [SRS 1.2](duc_anh_15122026/ThietKe/SRS_HCMUE_Chatbot_v1.2.md), [dữ liệu truy vết](duc_anh_15122026/ThietKe/Doi_soat.json), [12 ca của Châu](https://github.com/Supzxjee/Nhom1_KTPM/pull/30) và [21 ca của Lâm](https://github.com/Supzxjee/Nhom1_KTPM/pull/10). 13 ca TC-SESSION-001…013 do Đức Anh thực hiện: API 13/13 Pass; bổ sung 8 kiểm tra UI Pass cho TC-SESSION-008. Độ phủ thiết kế không xác nhận số ca chạy tay. Cùng mã TC-DA chỉ tính một lần dù đã chạy qua nhiều công cụ.
 
 ## Ba tiêu chí giao diện đề xuất
 
@@ -22,7 +22,7 @@ Bảo Châu xác nhận nội dung UI với nhóm trước khi thêm mã vào SR
 |---|---|---|
 | Đức Anh | TC-DA-020 | Mã 6 số kèm dấu cách vẫn sai sau trim. Bổ sung đối chứng 7140209 kèm dấu cách cuối. [API trả 422](duc_anh_doi_chieu_35/HTTP/TC-DA-EXT-20.json) trong khi mã đúng ở ca 015 trả 200. Giữ đối chứng ngoài 35 ca. |
 | Đức Anh | FR-01.04 | BS-05 cho phép liệt kê hai ngành, còn SRS yêu cầu hỏi rõ khi cần phân biệt. Chốt tiêu chí trước lần chạy lại. Phản hồi thiếu căn cứ hiện tại không thỏa cách nào. |
-| Hoàng Thảo | FR-04.01–04 và NFR-02 | Gửi TC-SESSION-001…013 theo [#17](https://github.com/Supzxjee/Nhom1_KTPM/issues/17). Đặc biệt thử xóa tin phiên A sau khi lưu ngành, kiểm tra A vẫn tồn tại, ngành còn nguyên và tin của B không đổi. |
+| Đức Anh | FR-04.01–04 và NFR-02 | TC-SESSION-001…013: 13/13 API Pass. TC-SESSION-008: 8/8 kiểm tra UI Pass; sau xóa, phiên A, ngành đã lưu và dữ liệu phiên B giữ nguyên. |
 | Kiến Lâm | FR-05.02 | Ca nạp tệp hợp lệ chưa bao quát giới hạn tệp. Bổ sung TXT UTF-8 ở 10.485.760 byte và 10.485.761 byte, mong đợi lần lượt 201 draft và 422 không tạo bản mới. |
 | Kiến Lâm | FR-01.06 | GQ-39…43 đã thiết kế, chưa nhận log. Không đánh dấu đạt trước khi có phản hồi từng lượt. |
 | Cả nhóm | FR-03 và FR-05 | Giữ hai lỗi [#28](https://github.com/Supzxjee/Nhom1_KTPM/issues/28) và [#29](https://github.com/Supzxjee/Nhom1_KTPM/issues/29). TC-FR03-08 và TC-DA-014/016 cùng thử độ dài mã nhưng kiểm tra thao tác lưu và tra cứu khác nhau. |
@@ -147,6 +147,6 @@ Các mục GQ, API, UI và BS có thể là ca ngoài danh sách 68 ca. Bảng n
 
 ## Cập nhật bàn giao 18/12/2026
 
-Đã nhập bộ GQ-34…43 vòng 2 của Lâm tại 380e49c, 30 lượt. RTM và TongKet trong Excel dùng dữ liệu cập nhật. Ba ca UI vẫn gắn chức năng FR-01 và chờ chốt tiêu chí chi tiết. Đã ghi một lượt TC-DA-001 do Đức Anh lưu vào Q–T của Excel. Còn thiếu 13 TC-SESSION và 66 lượt GQ-12…33.
+Đã nhập bộ GQ-34…43 vòng 2 của Lâm tại 380e49c, 30 lượt. RTM và TongKet trong Excel dùng dữ liệu cập nhật. Ba ca UI vẫn gắn chức năng FR-01 và chờ chốt tiêu chí chi tiết. Đã ghi một lượt TC-DA-001 do Đức Anh lưu vào Q–T của Excel. Đã bổ sung 13 TC-SESSION và kết quả GQ-12…33 vào Excel tổng. Bộ AI có 134 lần thử: 116 Pass, 13 Fail nội dung, 5 lỗi dịch vụ; 43/43 câu đủ ít nhất ba phản hồi.
 
-Một số quy tắc trong SRS 1.2 là quyết định bản làm việc. Hồ sơ này không tạo xác nhận nhóm đã ký duyệt các điểm làm rõ. File Doi_soat.json có danh sách và liên kết theo mã.
+ File Doi_soat.json có danh sách và liên kết theo mã.

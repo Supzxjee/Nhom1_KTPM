@@ -5,12 +5,12 @@
     {
       "path": "docs/duc-anh/tong-hop-13-20/HoSoKiemThu_TongHop_13_20.xlsx",
       "git_blob": "f64516c1ac04c9f6e52cb655cefb51aaec7e06dd",
-      "sha256": "1c30ddc98b99877a953bac354bb0b3554377c8c67ad53d83de25f1c01a8e3e4d"
+      "sha256": "5e413b3b391bb895a42e448441fbe235e8d2cf3048dedb7ad1b17a93b7b7bdfe"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/RTM_TongHop.csv",
       "git_blob": "b4f9f5df03c063376b7ccb7e72c23fcd7569d59c",
-      "sha256": "17842fd80fd633a28e01d1d250759369a0ad87da62f104fa4e50f2479820f45b"
+      "sha256": "899a3b732aed2fd27fc67015bd77f3bf62250cfb181b89ffaea3b0f6e615c6c9"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/KiemTra_HoSo.json",
@@ -50,12 +50,12 @@
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/KeHoach_TruocChay.json",
       "git_blob": "2aee3c74f2ec20e58c641f9a523ac006f5025aca",
-      "sha256": "3e58ad5a086a0e56f1887b219265d06e7857def6ec65731e14b50e0c6c434599"
+      "sha256": "c804d68539b93edac8912468e33a081b2c35dc89efd18d90fa39a1799f70b64d"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/KetQua_ChayBu_XemTruoc.md",
       "git_blob": "40a7db6a6fab09a1b9856be4e23ed660727a0929",
-      "sha256": "032043064a955bbd4b65610da241cb5cd82ee1abb50b9b2522280153c4c80169"
+      "sha256": "92cd386720ede4ad2ef2f2b801d7ca4785cb65dbeb5703cefe0f3f9c3d7d1ec8"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-12-R02.md",

@@ -1,6 +1,6 @@
-# Bản xem trước issue #17
+# Kết quả kiểm thử issue #17
 
-**Kết quả API cục bộ: 13/13 Pass. Chưa đăng GitHub.**
+**Kết quả API cục bộ: 13/13 Pass. **
 
 | Mã ca | Nội dung | API |
 |---|---|---|

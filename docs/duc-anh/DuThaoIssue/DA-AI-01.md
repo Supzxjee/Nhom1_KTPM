@@ -4,7 +4,7 @@
 **Ngày phát hiện** 15/12/2026. **Ngày review lại** 18/12/2026.
 **Ca liên quan** GQ-01 và GQ-02. **Yêu cầu** FR-01.02.
 **Severity** High. **Priority** High.
-**Trạng thái** Đã review log, bản nháp chờ người dùng duyệt đăng.
+**Trạng thái:** Open.
 
 ## Môi trường
 Ứng dụng 0.7.0, app/ đối chiếu main 24f3a0e. FastAPI TestClient trên máy, SQLite tạm, tài liệu DV-SEED-HCMUE_SP. Gemini 3.5 Flash Lite, temperature 0,1, giới hạn 2048 token. Dùng bản TXT trích xuất từ PDF SPS. Cấu hình và mã băm trong AI/env-local.json.

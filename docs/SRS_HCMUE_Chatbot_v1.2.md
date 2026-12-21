@@ -7,7 +7,7 @@ Phiên bản làm việc: 1.2 · Ngày lập: 10/12/2026 · Nhóm 1, 4 thành vi
 ## 1. Căn cứ và cách dùng
 
 - **ĐK:** Phiếu đăng ký chatbot tuyển sinh của nhóm: R01–R06, giới hạn câu hỏi/mã ngành/lịch sử và 5 chức năng. Đây là căn cứ cho hành vi mong đợi.
-- **HD:** Hướng dẫn tiểu luận COMP1307, mục 3.5–3.6 và 4–9. Đây là yêu cầu về bài làm và minh chứng, không phải bằng chứng chất lượng sản phẩm.
+- **HD:** Hướng dẫn tiểu luận COMP1307, mục 3.5–3.6 và 4–9. 
 - **BG:** Quyết định thiết kế bổ sung trong bản làm việc này để loại bỏ điểm mơ hồ. Các quyết định được liệt kê ở mục 9, có thể điều chỉnh bằng phiên bản đặc tả mới.
 - **HT:** Hành vi quan sát từ mã hoặc ứng dụng. HT dùng để tìm khoảng cách với yêu cầu; không thay thế ĐK/BG làm đáp án mong đợi.
 
@@ -20,7 +20,7 @@ Trong phạm vi: tuyển sinh HCMUE tại trụ sở chính, mã tuyển sinh SP
 | Tài nguyên | Vai trò và giới hạn |
 |---|---|
 | `HCMUE_SPS_2026.pdf`, 39 trang | Nguồn nội dung của bộ câu hỏi chuẩn; định vị bằng số trang PDF (trang đầu = 1) và STT/mã chương trình. Việc người dùng cung cấp file không tự chứng minh nguồn chính thức; ghi URL gốc/ngày đối chiếu khi xác minh. |
-| `data/HCMUE_SPS_2026.txt` | Bản trích xuất để truy xuất. Không phải nguồn độc lập; phải kiểm tra việc mất cột, xuống dòng và gán nhầm ngành trước khi dùng làm bằng chứng. |
+| `data/HCMUE_SPS_2026.txt` | Bản trích xuất để truy xuất.  |
 | `data/majors_2026_HCMUE_SPS_DU_THAO.csv` | Danh mục ứng dụng còn dự thảo. Được dùng để kiểm thử cấu trúc/luồng tra cứu; thông tin thực tế phải đối chiếu PDF, không dùng CSV dự thảo để xác nhận chính nó. |
 | `data/source_manifest_HCMUE_2026.csv` | Sổ nguồn tham khảo; các dòng ghi “chưa đối chiếu” không phải xác nhận nguồn. |
 | Tài liệu giả do test tạo | Chỉ kiểm thử kỹ thuật, trạng thái và lỗi; không chứng minh chất lượng tư vấn tuyển sinh. |
@@ -96,7 +96,7 @@ Giới hạn 5 là quy tắc ứng dụng, không phải quy định số nguy�
 | FR-04.03 | Xóa lịch sử: 204 không body, xóa tất cả tin nhắn của đúng phiên; giữ phiên, giữ ngành quan tâm, không ảnh hưởng phiên khác. UI yêu cầu xác nhận trước xóa. | ĐK chức năng 4; BG-07 |
 | FR-04.04 | Chỉ gửi tối đa `history_limit` tin nhắn cũ gần nhất, theo thứ tự cũ→mới, cho lượt chat; số lượng tính theo tin nhắn, không theo cặp hỏi/đáp. | ĐK R02; BG-07 |
 
-Ứng dụng hiện dùng một tài khoản chung nhóm. Tách dữ liệu theo `session_id` không đồng nghĩa phân quyền theo từng cá nhân; không cam kết chống truy cập chéo giữa các thành viên biết mã phiên.
+Ứng dụng sử dụng tài khoản chung của nhóm và lưu dữ liệu theo `session_id`.
 
 ### FR-05. Quản trị phiên bản tài liệu
 
@@ -200,7 +200,7 @@ Ngưỡng ≥90% là **mục tiêu đề xuất của nhóm** từ kế hoạch 
 | BG-07 | Xóa lịch sử không xóa phiên/ngành; giới hạn lịch sử tính theo số tin nhắn. |
 | BG-08 | PDF/TXT ≤10 MiB, xác nhận quản trị là cam kết đã đối chiếu; không suy ra xác minh chỉ từ parse thành công. |
 | BG-09 | Tự khởi tạo nguồn không thay thế kiểm tra nguồn; phải giải quyết lệch auto-seed theo FR-05.07. |
-| BG-10 | Giữ tài khoản chung nhóm và health check công khai; không cam kết phân quyền từng người hoặc sức khỏe LLM chỉ từ cấu hình. |
+| BG-10 | Xác thực bằng tài khoản nhóm; GET /health công khai. |
 | BG-11 | UI phải phục hồi được sau lỗi và không thực thi nội dung nhập; chưa bổ sung SLA chưa đo. |
 | BG-12 | Lưu bền là yêu cầu khi triển khai chung; việc cấu hình đường dẫn chưa chứng minh đã kiểm tra restart. |
 

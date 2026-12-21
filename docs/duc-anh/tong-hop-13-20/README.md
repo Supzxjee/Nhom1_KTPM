@@ -1,6 +1,6 @@
 # Excel và RTM tổng cho #13/#20
 
-Đức Anh đã duyệt đăng bản bổ sung bốn retry PR #36 ngày 18/12/2026. PR chưa merge. Giữ nguyên log 503 và bảng chấm đợt chính, retry lưu riêng.
+ PR chưa merge. Giữ nguyên log 503 và bảng chấm đợt chính, retry lưu riêng.
 
 ## Tệp sử dụng
 
@@ -38,6 +38,6 @@ Bốn retry GQ-12-R02-RETRY1, GQ-14-R02-RETRY1, GQ-21-R01-RETRY1, GQ-21-R02-RETR
 
 ## Lịch sử và xác minh
 
-Đã kiểm tra SHA256 của 46 tệp hồ sơ Châu trước/sau chạy bù, tất cả giữ nguyên. Bốn log 503 và bốn JSON lỗi có bản sao nguyên byte tại retry-pr36/LogCu_4Luot503. Chú thích “chưa cập nhật GitHub/Excel” trong tệp thu thập phản ánh thời điểm trước khi được Đức Anh duyệt; lần bàn giao này đã cập nhật cả hai.
+Đã kiểm tra SHA256 của 46 tệp hồ sơ Châu trước/sau chạy bù, tất cả giữ nguyên. Bốn log 503 và bốn JSON lỗi có bản sao nguyên byte tại retry-pr36/LogCu_4Luot503. Chú thích “/Excel” trong tệp thu thập phản ánh thời điểm trước khi được Đức Anh duyệt; lần bàn giao này đã cập nhật cả hai.
 
 Đã mở lại Excel, kiểm tra tổng, thử đổi thuộc tính retry trong bộ nhớ rồi bỏ thay đổi, quét lỗi công thức, kiểm tra OOXML và xem vùng thay đổi. Giữ dữ liệu, style, đích liên kết TestCase/BaoCaoLoi/RuiRo/UocLuong. Không khẳng định nguyên nhân 503 đã được sửa. Những điểm review về quy tắc chấm và metadata PR #36 còn cần cập nhật.

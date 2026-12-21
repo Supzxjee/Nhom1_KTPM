@@ -1,12 +1,10 @@
-# Cập nhật người phụ trách theo nhóm
+# Phân công công việc kiểm thử
 
-Lê Đức Anh (@Supzxjee) tiếp nhận toàn bộ công việc trước đây giao Lê Việt Hoàng Thảo. Nhóm hiện còn Đức Anh, Bảo Châu và Kiến Lâm theo cập nhật của Đức Anh.
-
-| Issue | Người tiếp nhận | Tình trạng hồ sơ |
+| Công việc | Người phụ trách | Kết quả |
 |---|---|---|
-| #17 — Phiên, lịch sử và đăng nhập | Lê Đức Anh | Đã đăng hồ sơ API và UI bổ sung, có ghi người thực thi thật |
-| #4 — Hộp trắng và unit test | Lê Đức Anh | Đã đăng hồ sơ 103 test, CFG, MC/DC và coverage |
-| #12 — Môi trường và CI | Lê Đức Anh | Bản xem trước này, chưa đăng |
-| #21 — AI GQ-23…33 | Lê Đức Anh | Phần tiếp theo, chưa ghi hoàn thành 33 lượt |
+| Phiên, lịch sử và đăng nhập | Đức Anh | 13 ca API Pass; 8 kiểm tra UI Pass |
+| Hộp trắng và unit test | Đức Anh | 103 test Pass; statement/branch 100% |
+| Môi trường và CI | Đức Anh | 73 test Pass; 14 kiểm tra HTTP Pass |
+| AI GQ-23…33 | Đức Anh | 34 bản ghi; 30 Pass, 3 Fail nội dung, 1 lỗi dịch vụ |
 
-Mẫu khảo sát #12 dành cho 3 thành viên hiện tại. Các minh chứng cũ giữ nguyên tên người đã thực hiện. Chưa đổi assignee, tiêu đề hoặc trạng thái issue/Project trong lần chuẩn bị này. Khi đăng phần cập nhật phân công, ghi đúng Đức Anh là người tiếp nhận.
+Nhóm gồm Đức Anh, Bảo Châu và Kiến Lâm. Nhật ký khảo sát #12: 0/3 thành viên đã điền.

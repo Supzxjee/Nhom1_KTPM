@@ -1,4 +1,4 @@
-﻿id,q,http,canonical_match,correctness,source,no_fabrication,behavior,overall,note,path,sha256
+id,q,http,canonical_match,correctness,source,no_fabrication,behavior,overall,note,path,sha256
 GQ-12-R01,GQ-12,200,True,Pass,Pass,Pass,Pass,Pass,"Đúng mã đầy đủ 7140202SN, Đoạn 7, PDF trang 5 TT 6.",raw_outputs\GQ-12\R01.md,97afc16777c4c9ed997c4b3af332c72eb389f910ebda8009ad83df7f1de6fd66
 GQ-12-R02,GQ-12,503,True,Không chấm,Không chấm,Không chấm,Không chấm,Fail dịch vụ,"HTTP 503 LLM_UNAVAILABLE. Không có câu trả lời để chấm bốn thuộc tính. Giữ lượt lỗi, cần chạy bù độc lập.",raw_outputs\GQ-12\R02.md,bda397ff9a335c39e381cdab42b929ee4df9c0a17f739f9c74f8378191fbb108
 GQ-12-R03,GQ-12,200,True,Pass,Pass,Pass,Pass,Pass,"Đúng mã đầy đủ 7140202SN, Đoạn 7, PDF trang 5 TT 6.",raw_outputs\GQ-12\R03.md,b5a0dfe1e35901a3ff6a001113f3ab29de8ac5c52725155bd6a3e204648cb010

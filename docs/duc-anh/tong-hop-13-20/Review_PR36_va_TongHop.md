@@ -1,6 +1,6 @@
 # Review PR #36 và cập nhật hồ sơ #13/#20
 
-## Bổ sung sau bốn retry đã được Đức Anh duyệt
+## Kết quả bốn lượt chạy lại
 
 GQ-12-R02-RETRY1, GQ-14-R02-RETRY1, GQ-21-R01-RETRY1 và GQ-21-R02-RETRY1 đều HTTP 200, bốn thuộc tính Pass. Bốn phiên mới trên website, history_limit=0. Giữ nguyên bốn log 503.
 
@@ -11,7 +11,7 @@ Phần Châu: 37 lần thử, 33 phản hồi Pass, 4 lỗi dịch vụ cũ. 11/
 ## Nhận xét ban đầu, giữ làm lịch sử tại commit PR 65d2b1e
 
 
-Hồ sơ ngày 18/12/2026 đã được Lê Đức Anh duyệt đăng. Người phụ trách/reviewer: Lê Đức Anh. Đức Anh đối chiếu hồ sơ. Phạm vi review là commit PR ghi bên dưới, PR chưa merge.
+Người phụ trách/reviewer: Lê Đức Anh. Đức Anh đối chiếu hồ sơ. Phạm vi review là commit PR ghi bên dưới, PR chưa merge.
 
 ## Kết luận review
 

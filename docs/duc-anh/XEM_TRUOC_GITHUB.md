@@ -1,26 +1,12 @@
-# Nội dung chuẩn bị đăng sau khi Đức Anh duyệt
+# Kết quả kiểm thử chatbot
 
-Chưa có thay đổi GitHub nào được thực hiện trong đợt này.
+| Nội dung | Kết quả |
+|---|---|
+| Ca chức năng | 81 mã; 80 Pass, 1 Fail theo log |
+| RTM | 38 yêu cầu có liên kết |
+| AI | 134 lần thử: 116 Pass, 13 Fail nội dung, 5 lỗi dịch vụ |
+| Bộ câu hỏi | 43/43 câu đủ ít nhất 3 phản hồi |
+| Hộp trắng | 103 test Pass, coverage statement/branch 100% |
+| CI | 73 test Pass, artifact đã tải và kiểm tra |
 
-## Tệp
-
-Đăng bộ Excel và minh chứng vào docs/duc-anh/. File Excel tại docs/duc-anh/HoSoKiemThu_DucAnh.xlsx. Thêm docs/SRS_HCMUE_Chatbot_v1.2.md để đáp ứng tham chiếu có sẵn từ bộ GQ.
-
-Giữ nguyên docs/golden_questions.csv, mã app/, các file của Châu/Lâm và Excel gốc docs/HoSoKiemThu_Nhom01.xlsx. Bộ của Đức Anh được đặt trong thư mục riêng, có liên kết nguồn đến các nhánh đã review.
-
-Danh sách chính xác từng tệp được ghi ở manifest_github.json, gồm đường dẫn đích và SHA-256. Kiểm tra lại remote trước khi đăng để xử lý thay đổi phát sinh.
-
-## Bốn issue lỗi
-
-| Mã | Nội dung | Tần suất quan sát |
-|---|---|---|
-| DA-AI-01 | Không trả lời mã SPS và tên trường có trong tài liệu | 6/6 |
-| DA-AI-02 | Không xác định được tổng 48 mục TT | 3/3 |
-| DA-AI-03 | Dẫn Đoạn 20 ngoài ngữ cảnh | 1/3 |
-| DA-AI-04 | Không hỏi rõ ngành tiếng Anh | 1 lượt riêng |
-
-Nội dung đầy đủ nằm trong DuThaoIssue/DA-AI-01.md đến DA-AI-04.md. Dùng các mã DA-AI để tránh trùng BUG-07 và BUG-08 hiện có. Đối chiếu lỗi hiện có lần nữa trước khi tạo để tránh báo trùng.
-
-## Ghi kết quả vào bốn issue giao việc
-
-Sau khi file được đăng, bổ sung đường dẫn bộ bàn giao và số liệu vào #1, #13, #19, #20. Nội dung dự kiến ở DuThaoIssue/Cap_nhat_4_issue.md. Trạng thái issue không tự xác nhận một người đã trực tiếp chạy các ca chưa có log.
+[Excel tổng hợp](tong-hop-13-20/HoSoKiemThu_TongHop_13_20.xlsx) · [RTM](tong-hop-13-20/RTM_TongHop.csv) · [Danh sách lỗi](https://github.com/Supzxjee/Nhom1_KTPM/issues?q=is%3Aissue+is%3Aopen)

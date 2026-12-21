@@ -4,7 +4,7 @@ Nhóm 1 · Lớp 49.CNTTA · Hướng C · Dự kiến trước Buổi 4
 
 ## 1 Mục tiêu và phạm vi
 
-Kiểm tra chatbot trả lời đúng tài liệu, có nguồn hỗ trợ và xử lý đúng đầu vào, phiên hội thoại, quyền quản trị. Nhóm 4 người dự kiến có ít nhất 80 ca thủ công, 20 unit test, 10 kịch bản UI/API; bộ AI ít nhất 40 câu, mỗi câu chạy ít nhất 3 lần, có ít nhất 10 câu bẫy và 5 ca prompt injection theo hướng dẫn.
+Kiểm tra chatbot trả lời đúng tài liệu, có nguồn hỗ trợ và xử lý đúng đầu vào, phiên hội thoại, quyền quản trị. Nhóm 3 người dự kiến có ít nhất 80 ca thủ công, 20 unit test, 10 kịch bản UI/API; bộ AI ít nhất 40 câu, mỗi câu chạy ít nhất 3 lần, có ít nhất 10 câu bẫy và 5 ca prompt injection theo hướng dẫn.
 
 Trong phạm vi: hỏi đáp có dẫn nguồn; tra cứu ngành theo mã/năm; thêm/xóa tối đa 5 ngành quan tâm; tạo/xem/xóa lịch sử phiên; nạp và kích hoạt tài liệu bởi quản trị viên. Dữ liệu giới hạn ở một trường, một năm và một bộ tài liệu có phiên bản.
 
@@ -43,9 +43,8 @@ K: khả năng; A: ảnh hưởng, thang 1–5. Điểm là đề xuất của b
 
 | Thành viên | MSSV | Phụ trách |
 |---|---|---|
-| Lê Đức Anh | 49.01.104.002 | Yêu cầu, EP/BVA, RTM, kế hoạch. |
+| Lê Đức Anh | 49.01.104.002 | Yêu cầu, EP/BVA, RTM, kế hoạch, phiên/lịch sử, hộp trắng và CI. |
 | Trần Bảo Châu | 49.01.104.013 | Bảng quyết định, trạng thái, câu AI. |
-| Lê Việt Hoàng Thảo | 47.01.104.196 | Hộp trắng, unit test, CI. |
 | Châu Kiến Lâm | 50.01.104.082 | UI/API, lỗi, hồi quy, rủi ro. |
 
 ## 6 Lịch dự kiến

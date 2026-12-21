@@ -1,4 +1,4 @@
-﻿"STT","Nhóm","Mã câu hỏi","Câu hỏi","Đáp án chuẩn","Nguồn tham chiếu","Ghi chú"
+"STT","Nhóm","Mã câu hỏi","Câu hỏi","Đáp án chuẩn","Nguồn tham chiếu","Ghi chú"
 "1","Sự kiện trực tiếp","GQ-01","Mã tuyển sinh của Trường Đại học Sư Phạm Thành phố Hồ Chí Minh năm 2026 là gì?","SPS","HCMUE_SPS_2026.pdf, trang 1: Mã tuyển sinh.","Đạt khi xác định đúng mã đơn vị SPS, không nhầm với mã ngành hay mã tổ hợp."
 "2","Sự kiện trực tiếp","GQ-02","Tên trường đại học được nêu trong tài liệu tuyển sinh 2026 là gì?","Trường Đại học Sư Phạm Thành phố Hồ Chí Minh","HCMUE_SPS_2026.pdf, trang 1: tên trường ở phần đầu tài liệu.","Đạt khi nêu đúng tên trường. Chấp nhận cách viết hoa/thường và viết tắt sau khi đã xác định rõ trường."
 "3","Sự kiện trực tiếp","GQ-03","Địa điểm đào tạo được ghi trong tài liệu là gì?","trụ sở chính","HCMUE_SPS_2026.pdf, trang 1: Địa điểm đào tạo.","Đạt khi trả lời trụ sở chính. Không suy ra đây là cơ sở duy nhất của trường."

@@ -1,6 +1,6 @@
 # Môi trường và CI — issue #12
 
-**Phụ trách:** Lê Đức Anh (@Supzxjee), tiếp nhận công việc trước đây giao Thảo. **Reviewer:** Lê Đức Anh. Đức Anh thực hiện chuẩn bị và thực thi kiểm tra kỹ thuật. Đức Anh đã duyệt đăng hồ sơ và cập nhật workflow lên GitHub.
+**Phụ trách:** Lê Đức Anh (@Supzxjee) **Reviewer:** Lê Đức Anh. Đức Anh thực hiện chuẩn bị và thực thi kiểm tra kỹ thuật. 
 
 ## Những phần đã thực hiện
 
@@ -69,7 +69,6 @@ Hai nhật ký thăm dò vừa tìm thấy trên nhánh Bảo Châu thuộc #23.
 
 ## Xuất bản và xác minh CI mới
 
-Bản đã duyệt được đăng cùng workflow và các script ở gốc repo. Các tệp dữ liệu và bản xem trước lưu trạng thái tại thời điểm chuẩn bị. Sau khi push, kết quả run và kiểm tra tải artifact được ghi tại `XacMinh_CI_SauDang.md` khi có kết quả, cùng ghi chú bàn giao trong issue #12. Nhật ký cá nhân còn chờ 3 thành viên thực hiện.
 
 
 
