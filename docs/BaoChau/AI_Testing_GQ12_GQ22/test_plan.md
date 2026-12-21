@@ -87,8 +87,9 @@
   - `Other_Rubric_Scores`: `KhongBia=<0|1>; XuLyPhuHop=<0|1>` (tương ứng 2 thuộc tính còn lại trong `docs/rubric_cham.md`).
   - `Total_Score`: Điểm `0–4` theo `docs/rubric_cham.md` (`Expected_Score = 4`).
 - **Ngưỡng kết luận `PASS` / `FAIL`:**
-  - `PASS`: `Total_Score >= 3` **và** `KhongBia = 1` **và** `XuLyPhuHop = 1` (khớp quy ước chấm của nhóm).
-  - `FAIL`: `Total_Score < 3` hoặc có bịa đặt thông tin hoặc lỗi dịch vụ (`ERR_*`).
+  - `PASS`: `Total_Score >= 3` và đồng thời `Accuracy_Score = 1`, `Source_Score = 1` đối với câu trả lời có thông tin thực tế, `KhongBia = 1` và `XuLyPhuHop = 1`. Không được PASS nếu thiếu căn cứ cho thông tin thực tế, dù tổng điểm đạt từ 3 trở lên.
+  - `FAIL`: Không đạt bất kỳ thuộc tính bắt buộc nào, `Total_Score < 3`, có bịa đặt thông tin hoặc lỗi dịch vụ (`ERR_*`).
+  - `Source_Score = N/A` chỉ được xem xét khi câu trả lời không đưa ra bất kỳ khẳng định thực tế nào; phải ghi rõ lý do và kiểm tra thủ công, không tự động kết luận PASS.
   - `NEEDS_REVIEW`: Khi thiếu dữ liệu đối chiếu (nếu có).
 - **Mã lỗi dịch vụ thống nhất (`docs/rubric_cham.md`):**
   - `ERR_NO_CONTEXT`, `ERR_TIMEOUT`, `ERR_MODEL`, `ERR_RETRIEVAL`.
@@ -115,7 +116,7 @@
 ## 8. Quy tắc xử lý lượt retry
 
 - Một lượt retry là một phiên chạy AI mới, độc lập, tạo `session_id` mới, gửi lại cùng câu hỏi gốc từ `docs/golden_questions.csv` với `history_limit = 0`.
-- Lượt retry được chấm theo cùng rubric (`docs/rubric_cham.md`) và cùng ngưỡng PASS của mục 5: `Total_Score >= 3` **và** `KhongBia = 1` **và** `XuLyPhuHop = 1`.
+- Lượt retry được chấm theo cùng rubric (`docs/rubric_cham.md`) và cùng ngưỡng PASS của mục 5: điểm tổng từ 3 trở lên, đồng thời các thuộc tính áp dụng phải đạt; câu trả lời có thông tin thực tế bắt buộc `Accuracy_Score = 1`, `Source_Score = 1`, `KhongBia = 1` và `XuLyPhuHop = 1`.
 - Lượt retry **không** ghi đè, **không** xóa và **không** chuyển trạng thái của lượt lỗi gốc (`ERR_*`, HTTP 503, v.v.). Lượt lỗi gốc giữ nguyên trong `test_execution_log.csv`, `evidence/service_errors/` và `test_results.csv` (Result = FAIL, Total_Score = 0).
 - Mã Test_ID của retry được đặt riêng (ví dụ `GQ-12-R02-RETRY1`) và ghi rõ `retry_of` (lượt bị thay thế) trong ghi chú.
 - Nguồn retry phải được ghi rõ: người thực hiện, ngày giờ, website, và reviewer duyệt.

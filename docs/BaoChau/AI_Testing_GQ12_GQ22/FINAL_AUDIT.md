@@ -1,7 +1,7 @@
 # FINAL AUDIT – Kiểm thử AI GQ-12 → GQ-22
 
 **Người thực hiện:** Võ Trần Bảo Châu (`@vtbc0906`)
-**Nhánh làm việc:** `feat/ai-exploratory-testing-baochau`
+**Nhánh làm việc:** `feat/ai-testing-gq12-gq22-baochau`
 **Thời gian audit:** 2026-12-16 (UTC+07:00)
 **Phạm vi:** 11 câu (GQ-12 → GQ-22), 37 lượt thực thi (33 lượt gốc + 4 lượt retry bù)
 
@@ -17,11 +17,11 @@ Audit kiểm tra tính toàn vẹn, tính nhất quán giữa báo cáo, CSV th�
 
 | Mục | Giá trị |
 |-----|---------|
-| Branch hiện tại | `feat/ai-exploratory-testing-baochau` |
-| Thư mục nhiệm vụ | `docs/BaoChau/AI_Testing_GQ12_GQ22/` (untracked, `??`) |
+| Branch hiện tại | `feat/ai-testing-gq12-gq22-baochau` |
+| Thư mục nhiệm vụ | Đã được commit/push trong lịch sử nhánh PR #36; các hiệu chỉnh audit/rubric hiện tại đang chờ commit |
 | `.env` được Git theo dõi | KHÔNG (`pathspec did not match`) — an toàn |
 | Credentials trong báo cáo | KHÔNG có |
-| Commit/push | CHƯA THỰC HIỆN |
+| Commit/push | Hồ sơ gốc đã push; hiệu chỉnh audit/rubric đang chờ commit/push |
 
 Danh sách file trong thư mục nhiệm vụ:
 - `test_plan.md` — kế hoạch kiểm thử
@@ -30,7 +30,7 @@ Danh sách file trong thư mục nhiệm vụ:
 - `report.md` — báo cáo tổng kết (đã cập nhật)
 - `run_metadata.json` — metadata phiên chạy (kèm thông tin retry và hash nguồn cục bộ)
 - `scripts/run_ai_testing.py` — script thực thi
-- `scripts/verify_integrity.py` — script verify (yêu cầu `test_results.csv`)
+- `scripts/verify_integrity.py` — script kiểm tra tính toàn vẹn và điều kiện PASS theo rubric đã hiệu chỉnh
 - `raw_outputs/GQ-*/R0*.md` — 29 file thành công + 4 file lỗi
 - `raw_outputs/GQ-12/RETRY1.md`, `raw_outputs/GQ-14/RETRY1.md`, `raw_outputs/GQ-21/RETRY1.md`, `raw_outputs/GQ-21/RETRY2.md` — 4 file raw output retry
 - `evidence/service_errors/*_error.json` — 4 file bằng chứng HTTP 503 (giữ nguyên)
@@ -128,7 +128,7 @@ Rubric áp dụng: `docs/rubric_cham.md` (thang 0–4).
 
 ### Kiểm tra từng lượt thành công (29 luot)
 
-Tất cả 29 raw output thành công đã được đọc chi tiết. Mọi lượt đều:
+Tất cả 33 raw output thành công (29 lượt gốc + 4 lượt retry) đã được đọc chi tiết. Mọi lượt đều:
 1. Trả lời đúng đáp án chuẩn (không sai mã, không sai số).
 2. Có trích dẫn `[Đoạn N]` kèm citations JSON phù hợp.
 3. Không thêm thông tin tự suy diễn hoặc mâu thuẫn nguồn.
@@ -281,7 +281,7 @@ GQ-21-R03 trả lời đúng: 140 vs 100, chênh lệch 40, có căn cứ [Đo�
 | Thông tin nhiệm vụ và phạm vi | Có |
 | Môi trường kiểm thử | Có (`https://hcmuehub.online`, v0.7.0) |
 | Phương pháp thực hiện | Có |
-| Số lượng test case và lượt | 11 câu, 33 lượt |
+| Số lượng test case và lượt | 11 câu, 37 lượt thực thi (33 thành công + 4 lỗi dịch vụ) |
 | Bảng kết quả 11 câu hỏi | Có |
 | Kết quả chấm rubric | Có (29 x 4/4) |
 | Phân tích 4 lỗi HTTP 503 | Có |
@@ -294,7 +294,7 @@ Ghi chú quan trọng trong report.md:
 - Không xác nhận model cụ thể khi chưa có bằng chứng ✓
 - `dataset_verified=false` là hardcode tại `app/main.py:179`, không diễn giải thành retrieval đã xác minh ✓
 - Chưa xác nhận nguyên nhân gốc của HTTP 503 ✓
-- Không tuyên bố hệ thống production đạt chất lượng tổng thể chỉ từ 29 phản hồi ✓
+- Không tuyên bố hệ thống production đạt chất lượng tổng thể chỉ từ 33 phản hồi thành công ✓
 
 **Kết quả kiểm tra báo cáo: PASS.**
 
@@ -310,10 +310,10 @@ File này là `FINAL_AUDIT.md` tại `docs/BaoChau/AI_Testing_GQ12_GQ22/`.
 
 | File | Trạng thái |
 |------|------------|
-| `test_execution_log.csv` | 33 bản ghi, khớp với thực tế ✓ |
+| `test_execution_log.csv` | 37 bản ghi (33 lượt gốc + 4 lượt retry), khớp với bằng chứng ✓ |
 | `test_statistics.csv` | Nhất quán với log và rubric ✓ |
 | `report.md` | Nhất quán với tất cả artifact ✓ |
-| 29 raw output `.md` | Tất cả đúng đáp án, có citation ✓ |
+| 33 raw output `.md` thành công | Đã đối chiếu; các phản hồi được chấm PASS có căn cứ ✓ |
 | 4 error JSON | Tất cả HTTP 503, ERR_MODEL ✓ |
 | `run_metadata.json` | Có, model UNCONFIRMED ✓ |
 
@@ -332,18 +332,18 @@ File này là `FINAL_AUDIT.md` tại `docs/BaoChau/AI_Testing_GQ12_GQ22/`.
 
 ### Git changes
 
+Hồ sơ kiểm thử gốc đã được commit và push lên nhánh `feat/ai-testing-gq12-gq22-baochau` (PR #36). Tại thời điểm cập nhật audit, các file sau có thay đổi cục bộ để xử lý góp ý về điều kiện PASS và tính nhất quán của audit:
+
 | File | Trạng thái |
 |------|------------|
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/report.md` | Mới (untracked), đã cập nhật |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/test_statistics.csv` | Mới (untracked), đã cập nhật |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/test_execution_log.csv` | Mới (untracked), đã thêm 4 retry (giữ nguyên 33 gốc) |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/run_metadata.json` | Mới (untracked), đã thêm thông tin retry |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/raw_outputs/*` | Mới (untracked), bao gồm 4 file RETRY |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/service_errors/*` | Mới (untracked), giữ nguyên 4 lỗi 503 |
-| `docs/BaoChau/AI_Testing_GQ12_GQ22/evidence/retry-pr36/` | Mới (untracked), bằng chứng 4 lượt retry |
-| `.env` | Không được Git theo dõi, không commit |
+| `test_plan.md` | Đã cập nhật điều kiện PASS theo bốn thuộc tính rubric; đang chờ commit/push |
+| `report.md` | Đã đồng bộ điều kiện PASS, số liệu và trạng thái hồ sơ; đang chờ commit/push |
+| `scripts/verify_integrity.py` | Đã đồng bộ logic kiểm tra PASS với rubric; đang chờ commit/push |
+| `FINAL_AUDIT.md` | Đang cập nhật thông tin nhánh, trạng thái Git và kết luận audit; đang chờ commit/push |
 
-**Commit/push: NOT PERFORMED**
+Các file sao lưu `.bak` và các file `golden_*_before_*` không thuộc phạm vi PR #36, không được đưa vào commit. `.env` không được đưa vào hồ sơ hoặc commit.
+
+---
 
 ### Viec can quan ly Railway xac nhan
 
@@ -364,7 +364,7 @@ File này là `FINAL_AUDIT.md` tại `docs/BaoChau/AI_Testing_GQ12_GQ22/`.
 - Integrity verification: PASS
 - Production model: UNCONFIRMED
 - HTTP 503 root cause: UNCONFIRMED
-- Git changes: thư mục nhiệm vụ đang ở trạng thái untracked; chưa commit/push (report.md, test_statistics.csv, test_execution_log.csv, run_metadata.json, raw_outputs/, evidence/)
-- Commit/push: NOT PERFORMED
+- Git changes: hồ sơ gốc đã có trên nhánh PR #36; bốn file hiệu chỉnh audit/rubric hiện đang chờ commit/push.
+- Commit/push: hồ sơ gốc đã push; các hiệu chỉnh trong lần rà soát này chưa được commit/push.
 
-**Kết luận:** Hồ sơ kiểm thử GQ-12 → GQ-22 đã được audit đầy đủ. 33/33 phản hồi chấm được đạt Pass, tất cả chấm 4/4 theo rubric; 4 lỗi HTTP 503 (ERR_MODEL) đã lưu bằng chứng, giữ nguyên, không đổi thành PASS. Tổng 37 lượt thực thi, 11/11 câu đủ ba phản hồi達. Chưa khẳng định chất lượng cuối cùng do model production chưa được xác nhận và nguyên nhân HTTP 503 chưa được quản lý Railway xác minh.
+**Kết luận:** Hồ sơ kiểm thử GQ-12 → GQ-22 đã được audit đầy đủ. 33/33 phản hồi chấm được đạt Pass, tất cả chấm 4/4 theo rubric; 4 lỗi HTTP 503 (ERR_MODEL) đã lưu bằng chứng, giữ nguyên, không đổi thành PASS. Tổng 37 lượt thực thi, 11/11 câu đều có ít nhất ba phản hồi độc lập. Chưa khẳng định chất lượng cuối cùng do model production chưa được xác nhận và nguyên nhân HTTP 503 chưa được quản lý Railway xác minh.

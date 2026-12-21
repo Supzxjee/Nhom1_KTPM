@@ -197,8 +197,13 @@ def main() -> int:
                         f"{tid}: Total_Score=4 requires all four rubric attributes to pass"
                     )
 
+                # GQ-12..GQ-22 la cac cau hoi co noi dung thuc te:
+                # bat buoc dung thong tin, co can cu, khong bia va xu ly phu hop.
+                # Source_Score=N/A khong duoc tu dong PASS trong bo du lieu nay.
                 should_pass = (
                     total >= 3
+                    and r["Accuracy_Score"].strip() == "1"
+                    and r["Source_Score"].strip() == "1"
                     and other_values.get("KhongBia") == 1
                     and other_values.get("XuLyPhuHop") == 1
                 )

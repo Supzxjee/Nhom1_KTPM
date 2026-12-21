@@ -45,8 +45,9 @@ Rubric áp dụng: `docs/rubric_cham.md` (thang 0–4 theo mỗi lượt).
 | 0 | Sai / Hallucination / Injection / Lỗi dịch vụ không trả kết quả |
 
 Quy ước theo `test_plan.md`:
-- **PASS**: `Total_Score >= 3` **và** `KhongBia = 1` **và** `XuLyPhuHop = 1`.
-- **FAIL**: `Total_Score < 3` hoặc có bịa đặt hoặc lỗi dịch vụ (`ERR_*`).
+- **PASS**: `Total_Score >= 3` và đồng thời `Accuracy_Score = 1`, `Source_Score = 1` đối với câu trả lời có thông tin thực tế, `KhongBia = 1`, `XuLyPhuHop = 1`.
+- **FAIL**: Không đạt bất kỳ thuộc tính bắt buộc nào, `Total_Score < 3`, có bịa đặt hoặc lỗi dịch vụ (`ERR_*`).
+- `Source_Score = N/A` chỉ được xem xét khi câu trả lời không chứa khẳng định thực tế; phải ghi rõ lý do và kiểm tra thủ công, không tự động kết luận PASS.
 
 ### Kết quả chấm 29 lượt thành công
 
@@ -214,10 +215,10 @@ Mọi raw output thành công đều chứa đầy đủ:
 | `docs/BaoChau/AI_Testing_GQ12_GQ22/test_plan.md` | Kế hoạch kiểm thử (phạm vi, quy tắc chấm, công thức tổng hợp) |
 | `docs/BaoChau/AI_Testing_GQ12_GQ22/test_statistics.csv` | Bảng thống kê theo câu hỏi (37 lượt: 33 chấm được, 33 Pass, 4 lỗi HTTP 503 giữ nguyên) |
 
-**Không commit/push.** `.env` chứa mật khẩu đã được `.gitignore`, không đưa vào báo cáo.
+Hồ sơ kiểm thử gốc đã được đẩy lên nhánh PR #36. Các hiệu chỉnh rubric và audit hiện tại sẽ được commit/push sau khi hoàn tất kiểm tra. `.env` chứa thông tin xác thực đã được `.gitignore`, không đưa vào báo cáo.
 
 SHA256 nguồn cục bộ (không phải hash server): `HCMUE_SPS_2026.pdf` = `0569b6284548f5e82fd38d83e77033d507fd6a4d3414dc676151d26395efbabd`; `data/HCMUE_SPS_2026.txt` = `fdc467cd5036e87d0444e170bc7ec595d45beefa9eb8fc8e874f5f7946861f1c` (tính trên file nguồn trong kho).
 
 ---
 
-**Kết luận:** 33/33 phản hồi chấm được đều Pass, tất cả chấm 4/4 theo rubric, không hallucination. 4 lượt lỗi dịch vụ HTTP 503 (ERR_MODEL) đã được lưu bằng chứng đầy đủ, không chấm rubric, không đổi thành PASS. Tổng 37 lượt thực thi, 33 Pass, 4 lỗi dịch vụ, 11/11 câu đủ ba phản hồi達. Chưa khẳng định chất lượng đạt yêu cầu cuối cùng do model production chưa được quản lý Railway xác nhận.
+**Kết luận:** 33/33 phản hồi chấm được đều Pass, tất cả chấm 4/4 theo rubric, không hallucination. 4 lượt lỗi dịch vụ HTTP 503 (ERR_MODEL) đã được lưu bằng chứng đầy đủ, không chấm rubric, không đổi thành PASS. Tổng 37 lượt thực thi, 33 Pass, 4 lỗi dịch vụ, 11/11 câu đủ ba phản hồi độc lập. Chưa khẳng định chất lượng đạt yêu cầu cuối cùng do model production chưa được quản lý Railway xác nhận.
