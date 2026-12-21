@@ -1,27 +1,10 @@
-# Kiểm thử xác nhận (retest) – issue #26
+# Retest xác nhận lỗi còn tồn tại – issue #26
 
 Ngày chạy: 20/12/2026 · Người chạy: Châu Kiến Lâm · Python 3.13 · Không sửa mã ứng dụng.
 
-Có hai loại retest:
+Việc sửa lỗi thuộc bên phát triển. Đến 21/12/2026 chưa lỗi nào có commit sửa, nên tài liệu này **không có kết quả sau sửa**. Đây là lần chạy lại các ca đã phát hiện lỗi trên mã hiện tại `main` @ `81a8a0d`, để cập nhật trạng thái: lỗi còn tái hiện thì giữ Open. Khi có commit `fixes #n`, chạy lại đúng ca tương ứng dưới đây rồi mới ghi kết quả sau sửa.
 
-1. **Kiểm thử xác nhận sau sửa** – chỉ áp dụng được cho TH-09, lỗi duy nhất đã có commit sửa (`6e4b861`).
-2. **Retest xác nhận lỗi còn tồn tại** trên mã hiện tại `main` @ `81a8a0d` cho 8 lỗi đang mở. Chưa lỗi nào có commit sửa nên chưa thể đóng.
-
-## 1. Kiểm thử xác nhận sau sửa – TH-09
-
-Lỗi: câu hỏi tự nhiên về một ngành không truy xuất được đoạn tài liệu của ngành đó. Test hồi quy `tests/test_retrieval_regression.py` (thêm ở `bb29896`) làm CI thất bại; commit `6e4b861` (Lê Đức Anh, "Fix natural-language retrieval v0.7") thêm `expand_query_with_catalog()` và trọng số mã ngành trong `app/retrieval.py`.
-
-Cùng một tài liệu `data/HCMUE_SPS_2026.txt` (SHA-256 bắt đầu `608e3227a6895d85`) và cùng câu hỏi *"Ngành Sư phạm Toán học năm 2026 có bao nhiêu chỉ tiêu và các tổ hợp xét tuyển nào?"*. Đoạn chứa đáp án là Đoạn 13 (`7140209 Sư phạm Toán học 140`).
-
-| Phiên bản | 5 đoạn truy xuất | Có Đoạn 13 | Test hồi quy (4 ca) | CI GitHub Actions |
-|---|---|---|---|---|
-| `bb29896` – trước sửa | Đoạn 2, 6, 7 | Không | Lỗi thu thập: `ImportError: cannot import name 'expand_query_with_catalog'` | [43620619806](https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/43620619806) – failure |
-| `6e4b861` – sau sửa | Đoạn 13, 14, 17, 15, 16 | Có (đứng đầu) | 4/4 Pass | [43621495273](https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/43621495273) – success |
-| `81a8a0d` – hiện tại | Đoạn 13, 14, 17, 15, 16 | Có (đứng đầu) | 4/4 Pass | [50302729248](https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/50302729248) – success |
-
-**Kết luận: Đạt – đóng TH-09.** Bản sửa giữ được đến phiên bản hiện tại (không hồi quy). Minh chứng: `retest/xac-nhan-sau-sua/` (đầu dò `probe_truy_xuat.py`, kết quả `*.probe.json`, log và JUnit của test hồi quy từng phiên bản).
-
-## 2. Retest các lỗi đang mở trên `81a8a0d`
+## 1. Retest các lỗi đang mở trên `81a8a0d`
 
 Script: `retest/retest_local.py`. Kết quả gốc: `retest/ket-qua/retest_results.json`, log: `retest/ket-qua/retest_log.txt`.
 
@@ -43,7 +26,7 @@ Cách chạy lại (thư mục gốc repo):
 
 Các danh sách đoạn trên trùng khớp với ngữ cảnh ghi trong issue #31 và #37 lúc phát hiện, nên nguyên nhân ở tầng truy xuất vẫn còn nguyên.
 
-## 3. Chưa retest được
+## 2. Chưa retest được
 
 | Lỗi | Lý do | Cần làm |
 |---|---|---|

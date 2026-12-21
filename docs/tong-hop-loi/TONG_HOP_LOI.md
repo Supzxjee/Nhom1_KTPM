@@ -6,10 +6,10 @@ Nguồn đã rà: GitHub Issues #1–#37, nhánh `main`, `Lam-Chau`, `feat/chat-
 
 ## 1. Kết luận
 
-- **9 lỗi thật của chatbot**: 8 đang mở, 1 đã sửa và đóng sau kiểm thử xác nhận (TH-09).
-- **Đạt mốc 7 lỗi** của nhóm 4 người: 7 lỗi đã có issue GitHub (#28, #29, #31, #32, #33, #34, #37), thêm TH-08 (BUG-03) đang chờ tạo issue và TH-09 đã đóng.
-- Mức độ (thang của issue template): 0 Critical, 4 Major, 5 Medium, 0 Minor.
-- Chưa lỗi nào trong 8 lỗi đang mở có commit sửa, nên chưa thể retest sau sửa cho chúng. Kiểm thử xác nhận ngày 20/12 cho thấy cả 8 lỗi (ở phần chạy được không cần AI thật) **vẫn tái hiện** – xem [RETEST.md](RETEST.md). Lần kiểm thử xác nhận sau sửa duy nhất là TH-09 (commit `6e4b861`).
+- **8 lỗi thật của chatbot**, cả 8 đang mở.
+- **Đạt mốc 7 lỗi** của nhóm 4 người: 7 lỗi đã có issue GitHub (#28, #29, #31, #32, #33, #34, #37), thêm TH-08 (BUG-03) đang chờ tạo issue.
+- Mức độ (thang của issue template): 0 Critical, 3 Major, 5 Medium, 0 Minor.
+- Việc sửa lỗi thuộc bên phát triển. Đến 21/12/2026 chưa lỗi nào có commit sửa, nên hồ sơ **không ghi kết quả sau sửa** và chưa đóng issue nào. Retest ngày 20/12 xác nhận các lỗi chạy lại được không cần AI thật đều **vẫn tái hiện** – xem [RETEST.md](RETEST.md).
 
 ## 2. Danh sách lỗi sau khi loại trùng
 
@@ -23,7 +23,6 @@ Nguồn đã rà: GitHub Issues #1–#37, nhánh `main`, `Lam-Chau`, `feat/chat-
 | TH-06 | [#34](https://github.com/Supzxjee/Nhom1_KTPM/issues/34) | Không hỏi làm rõ ngành khi câu hỏi mơ hồ ("Ngành tiếng Anh tuyển bao nhiêu?") | FR-01.04 | Medium / Medium | 1/1 lượt quan sát | Open | Lê Đức Anh | DA-AI-04 (Đức Anh); gộp EXP-ISSUE-01 (Bảo Châu, mock) |
 | TH-07 | [#37](https://github.com/Supzxjee/Nhom1_KTPM/issues/37) | GQ-24 thiếu ngành Sư phạm công nghệ 7140246 trong danh sách chỉ tiêu 50 | FR-01.02 | Medium / Medium | 3/3 lượt | Open | Lê Đức Anh | DA-AI-05 (Đức Anh) |
 | TH-08 | Chưa tạo – bản nháp DuThaoIssue/BUG-03.md | Câu "chưa tìm thấy" có ký tự xuống dòng vẫn gắn 5 nguồn không hỗ trợ | FR-01.03, FR-01.05 | Medium / Medium | 1/60 lượt Gemini thật; 1/1 khi mô hình trả xuống dòng (retest có thay mô hình) | Open | Châu Kiến Lâm | BUG-03 (Kiến Lâm); gộp một phần EXP-ISSUE-05 (Bảo Châu, mock) |
-| TH-09 | Không có issue (lỗi giai đoạn phát triển, phát hiện bằng CI) | Câu hỏi tự nhiên về ngành không truy xuất được đoạn của ngành đó | FR-01.02 | Major / High | 100 % (xác định) | Closed | Lê Đức Anh (test hồi quy trên CI) | — |
 
 Bước tái hiện, môi trường, Expected/Actual, minh chứng và kết quả retest của từng lỗi: sheet BaoCaoLoi (cột P–U).
 
@@ -51,18 +50,19 @@ Nhóm theo nguyên nhân (để người sửa xử lý một lần, retest nhi�
 | Issue #1–#5, #11–#26 | GitHub | Loại | Issue giao việc |
 | TC-UI-001…012 | Bảo Châu | 0 lỗi | 12/12 Pass |
 | TC-SESSION-001…013 | Đức Anh (#17) | 0 lỗi | 13/13 Pass |
+| Lỗi truy xuất câu hỏi tự nhiên ở `bb29896` | Lịch sử CI (15/11) | Không tính | Lỗi của giai đoạn phát triển, trước đợt kiểm thử; bên phát triển đã sửa ở commit kế tiếp `6e4b861`. Không do nhóm kiểm thử phát hiện nên không đưa vào danh sách và không ghi kết quả sau sửa |
 
 ## 4. Đối chiếu mốc 7 lỗi của nhóm 4 người
 
 | Thành viên | Lỗi thật được ghi nhận | Ghi chú |
 |---|---|---|
 | Châu Kiến Lâm | TH-01 (#28), TH-02 (#29), TH-08 (BUG-03) | TH-08 cần tạo issue |
-| Lê Đức Anh | TH-03 (#31), TH-04 (#32), TH-05 (#33), TH-06 (#34), TH-07 (#37); TH-09 (phát hiện bằng CI, tự sửa) | Nhận thêm phần GQ-23…33 của Hoàng Thảo |
+| Lê Đức Anh | TH-03 (#31), TH-04 (#32), TH-05 (#33), TH-06 (#34), TH-07 (#37) | Nhận thêm phần GQ-23…33 của Hoàng Thảo |
 | Võ Trần Bảo Châu | 0 lỗi xác nhận | 5 đề xuất từ phiên thăm dò chỉ chạy mock: 2 gộp vào lỗi khác, 3 không tái hiện với AI thật. UI 12/12 Pass |
 | Lê Việt Hoàng Thảo | 0 | Phần việc AI GQ-23…33 đã chuyển cho Đức Anh (README issue-21) |
-| **Tổng** | **9 lỗi thật (≥ 7)** | 7 đã có issue; 1 chờ tạo issue; 1 đã đóng |
+| **Tổng** | **8 lỗi thật (≥ 7)** | 7 đã có issue; 1 chờ tạo issue |
 
-Mốc đạt nhưng phân bố lệch: 8/9 lỗi do hai thành viên phát hiện. Phạm vi đã kiểm thử mà không phát hiện lỗi: giao diện chat (12 ca), phiên/lịch sử/đăng nhập (13 ca), hộp trắng `validate_query` (103 unit test, 100 % nhánh), 19 kịch bản tự động API/UI (1 XFAIL đã biết là TH-01).
+Mốc đạt nhưng phân bố lệch: cả 8 lỗi do hai thành viên phát hiện. Phạm vi đã kiểm thử mà không phát hiện lỗi: giao diện chat (12 ca), phiên/lịch sử/đăng nhập (13 ca), hộp trắng `validate_query` (103 unit test, 100 % nhánh), 19 kịch bản tự động API/UI (1 XFAIL đã biết là TH-01).
 
 ## 5. Theo dõi vòng đời
 
@@ -78,6 +78,5 @@ Quy trình: **New → Open → Fixed** (commit `fixes #n`) **→ Retest → Clos
 | TH-06 | #34 | Open | 18/12 tạo; chưa retest (cần AI thật) |
 | TH-07 | #37 | Open | 18/12 tạo; 20/12 retest tầng truy xuất vẫn lỗi |
 | TH-08 | chưa có | Open (bản nháp) | 15/12 phát hiện; 20/12 tái hiện xác định |
-| TH-09 | không có | Closed | 15/11 CI failure (`bb29896`); 15/11 sửa (`6e4b861`); 20/12 kiểm thử xác nhận Đạt |
 
-Chưa có lỗi nào bị mở lại (Reopened).
+Chưa có lỗi nào chuyển sang Fixed, Closed hay Reopened. Khi bên phát triển đẩy commit `fixes #n`, người kiểm thử chạy lại ca tương ứng trong `retest/retest_local.py` và bộ hồi quy rồi mới ghi kết quả sau sửa.

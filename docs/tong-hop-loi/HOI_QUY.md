@@ -51,4 +51,4 @@ Ca API-12 vẫn XFAIL ở cả hai phiên bản. Đây là lỗi TH-01 (#28) ch�
 
 ## 5. Lịch sử CI liên quan
 
-46 lần chạy workflow "Unit and API tests" từ 14/11 đến 18/12/2026: 45 success, 1 failure. Lần failure duy nhất là `bb29896` (15/11), được sửa ngay ở `6e4b861` – xem kiểm thử xác nhận TH-09 trong [RETEST.md](RETEST.md). Mọi lần chạy trên nhánh `Lam-Chau` (`0c356fc`…`380e49c`) đều success.
+46 lần chạy workflow "Unit and API tests" từ 14/11 đến 18/12/2026: 45 success, 1 failure. Lần failure duy nhất là `bb29896` (15/11, giai đoạn phát triển, trước đợt kiểm thử); commit kế tiếp `6e4b861` của bên phát triển chạy success. Mọi lần chạy trên nhánh `Lam-Chau` (`0c356fc`…`380e49c`) đều success.

@@ -1,6 +1,6 @@
 # Phân tích 5 Whys – TH-01 (#28): lưu ngành đồng thời vượt giới hạn 5 ngành
 
-**Vì sao chọn lỗi này.** Trong 9 lỗi, TH-01 có mức ưu tiên cao nhất (issue #28: `severity:high`, `priority: P1`, Major theo template). Nó phá vỡ một quy tắc nghiệp vụ cứng của FR-03.01/03.02 và làm hỏng dữ liệu đã lưu, không chỉ hiển thị sai. Lỗi tái hiện được ổn định (15/20 phiên khi retest 20/12) và nguyên nhân kiểm chứng được trực tiếp trên mã, nên mỗi bước "tại sao" dưới đây đều có căn cứ. TH-03 (#31) cũng ở mức High nhưng nguyên nhân thuộc chất lượng truy xuất và mô hình, cần thêm lượt AI thật để kết luận.
+**Vì sao chọn lỗi này.** Trong 8 lỗi, TH-01 có mức ưu tiên cao nhất (issue #28: `severity:high`, `priority: P1`, Major theo template). Nó phá vỡ một quy tắc nghiệp vụ cứng của FR-03.01/03.02 và làm hỏng dữ liệu đã lưu, không chỉ hiển thị sai. Lỗi tái hiện được ổn định (15/20 phiên khi retest 20/12) và nguyên nhân kiểm chứng được trực tiếp trên mã, nên mỗi bước "tại sao" dưới đây đều có căn cứ. TH-03 (#31) cũng ở mức High nhưng nguyên nhân thuộc chất lượng truy xuất và mô hình, cần thêm lượt AI thật để kết luận.
 
 **Hiện tượng.** Gửi đồng thời 12 yêu cầu `POST /api/sessions/{sid}/favorites` với 12 mã khác nhau vào cùng một phiên: phiên lưu được 6–12 ngành và giao diện hiện "Đã lưu (9/5)". Mong đợi: tối đa 5 ngành, các yêu cầu sau nhận 409 `FAVORITES_FULL`.
 
@@ -17,7 +17,7 @@
 ## Đề xuất cho người sửa (tester không sửa mã)
 
 - **Khắc phục:** làm phép kiểm tra và ghi thành nguyên tử. Ví dụ mở giao dịch `BEGIN IMMEDIATE` trước khi đếm, hoặc dùng một câu `INSERT … SELECT … WHERE (SELECT COUNT(*) …) < 5` rồi kiểm tra `rowcount`, hoặc thêm trigger chặn bản ghi thứ 6. Commit cần ghi `fixes #28`.
-- **Retest sau sửa:** chạy `retest/retest_local.py` (RT-28: 20 phiên × 12 yêu cầu song song, mong đợi 0/20 phiên vượt 5) và `pytest -k API12`. Sau đó bỏ `xfail` hoặc đặt `strict=True` cho API-12.
+- **Retest khi bên phát triển có bản sửa (chưa có):** chạy `retest/retest_local.py` (RT-28: 20 phiên × 12 yêu cầu song song, mong đợi 0/20 phiên vượt 5) và `pytest -k API12`. Sau đó bỏ `xfail` hoặc đặt `strict=True` cho API-12.
 - **Hồi quy:** chạy lại bộ 173 ca ở [HOI_QUY.md](HOI_QUY.md); chú ý API-10, API-11 và TC-FR03-01…09 (luồng lưu tuần tự, ưu tiên báo trùng trước đầy theo FR-03.03).
 - **Phòng ngừa:**
   - Bổ sung yêu cầu phi chức năng: mọi bất biến trên dữ liệu dùng chung phải đúng khi có yêu cầu đồng thời (chốt CL-08).
