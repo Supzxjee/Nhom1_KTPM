@@ -1,75 +1,47 @@
 # Môi trường và CI — issue #12
 
-**Phụ trách:** Lê Đức Anh (@Supzxjee) **Reviewer:** Lê Đức Anh. Đức Anh thực hiện chuẩn bị và thực thi kiểm tra kỹ thuật. 
+**Người thực hiện và reviewer:** Lê Đức Anh (@Supzxjee).
 
-## Những phần đã thực hiện
+## Kết quả kỹ thuật
 
-| Nội dung | Kết quả và minh chứng |
+| Nội dung | Kết quả |
 |---|---|
-| Môi trường mới | Tạo venv Python 3.13.14 riêng, cài đúng requirements.txt của commit 5eb111f2443a4339d88052fdf682471107ff66b3 |
-| Kiểm tra phụ thuộc | pip check báo No broken requirements found |
-| Unit/API test | 73/73 Pass trên môi trường mới, 0 lỗi/fail, nhánh validators 100% |
-| Smoke test HTTP | 14/14 kiểm tra đạt trên server loopback thật, DB tạm và nguồn QA tổng hợp |
-| Quét tệp theo dõi | 286 tệp trong bản mã và đề xuất, 271 tệp UTF-8, 15 tệp nhị phân bỏ qua. 0 phát hiện theo quy tắc scanner |
-| Kiểm tra công cụ hỗ trợ | 4 kiểm tra đạt, gồm chặn khóa mẫu tổng hợp, chặn .env, nhận đúng ô credential rỗng và giữ báo cáo khi test lỗi chủ đích |
-| README | Có lệnh tạo venv, cài, chạy test, chạy giao diện QA, nạp nguồn QA và tải artifact |
-| Workflow đề xuất | Push/PR/manual, Python 3.12, quét tệp, test, kiểm tra nhánh ≥80%, tạo và upload báo cáo |
-| Mẫu khảo sát | Đã chuẩn bị cho 3 thành viên hiện tại. Các mục cá nhân để trống, chờ tự điền |
+| Môi trường cục bộ | Venv riêng, cài requirements.txt; pip check không phát hiện phụ thuộc lỗi |
+| Unit/API test | 73/73 Pass |
+| Coverage nhánh validators | 20/20 nhánh, 100% |
+| Smoke HTTP cục bộ | 14/14 kiểm tra Pass |
+| Kiểm tra công cụ CI | 4/4 Pass, gồm lưu báo cáo khi test thất bại |
+| Workflow | Chạy khi push, pull request và chạy thủ công; Python 3.12; lưu artifact 14 ngày |
+| README | Có lệnh cài, chạy ứng dụng, chạy test và tải báo cáo |
+| CI đã xác minh | Run 50719026017 tại commit 3557dc9375a9940b844fc553f31631d467e2222b thành công |
+| Artifact | Đã tải ZIP, mở JUnit/coverage và đối chiếu SHA-256 khớp GitHub |
 
-## Môi trường kiểm tra thực tế
+[CI thành công](https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/50719026017) · [ZIP báo cáo](CI_20261221/issue12-ci-50719026017.zip) · [JSON xác minh](CI_20261221/verification.json).
 
-- Mã nguồn cố định `5eb111f2443a4339d88052fdf682471107ff66b3`. Bản thử nằm riêng, không dùng .env hoặc DB ở checkout làm việc của người dùng.
-- Python 3.13.14, FastAPI 0.168.3, HTTPX 0.29.0, pytest 9.2.0, pytest-cov 7.1.0, coverage 7.18.0.
-- Phiên bản đầy đủ lưu tại `KiemThuCucBo/requirements-resolved.txt`. Mỗi lượt CI sẽ ghi lại phiên bản đã giải quyết từ requirements.txt.
-- Lượt test ứng dụng dùng mock. Smoke khởi động uvicorn loopback, kiểm tra /health, trang chủ, Swagger, API version, tạo phiên, nạp/verify/activate nguồn QA, chat, lịch sử, lưu ngành và xóa lịch sử.
-- Smoke không dùng mô hình thật, không gửi request tới website và không được tính thành 30–45 phút khảo sát của thành viên.
+Artifact có JUnit, coverage JSON/XML/HTML, môi trường, phiên bản thư viện, summary, kết quả quét tệp và log test. SHA-256: `7509b03a96c4c3158a3e7f5c2afebd287492ced8eaf51f6219d8359a574fee87`.
 
-## CI baseline trước khi cập nhật
+## Môi trường và cách chạy
 
-[Run hiện có đã thành công](https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/50286465896) tại commit `5eb111f2443a4339d88052fdf682471107ff66b3`. Job chạy trên ubuntu-latest với Python 3.12. [Dữ liệu đối chiếu](MinhChungCI/GitHub_CI_HienTai.json) lưu trạng thái, các bước và API artifacts.
+- Bộ kiểm tra cục bộ dùng Python 3.13.14, FastAPI 0.168.3, HTTPX 0.29.0 và pytest 9.2.0. Phiên bản đầy đủ tại `KiemThuCucBo/requirements-resolved.txt`.
+- Unit/API và smoke dùng mô hình mock, DB QA tạm và nguồn QA tổng hợp. Smoke chạy server loopback.
+- `scripts/run_ci_checks.py` thu thập `tests/`, tạo báo cáo và kiểm tra coverage nhánh tối thiểu 80%.
+- `scripts/check_tracked_secrets.py` quét các tệp Git theo dõi; không đọc `.env` cá nhân.
+- `.github/workflows/tests.yml` lưu `reports/ci/` bằng `upload-artifact` với `always()`.
 
-Run baseline trước khi cập nhật có **0 artifact**. Workflow đang chạy mới chỉ in kết quả pytest/coverage vào log. Trong bản đề xuất, bước upload-artifact lưu báo cáo để tải xuống. Workflow mới đã được đăng và xác minh trên đúng commit. Artifact đã tải được, mở kiểm tra và đối chiếu SHA-256 thành công. Xem [kết quả sau khi đăng](XacMinh_CI_SauDang.md).
+## Khảo sát cá nhân
 
-## Workflow đã cập nhật
+| Thành viên | Dữ liệu đã có | Còn thiếu |
+|---|---|---|
+| Đức Anh | Ngày 21/12/2026, hcmuehub.online, Edge; 47 ca chạy tay Pass, kết quả giống log tự động | Thời lượng khảo sát |
+| Bảo Châu | | Nhật ký khảo sát |
+| Kiến Lâm | | Nhật ký khảo sát |
 
-Giữ tên workflow Unit and API tests, trigger push/pull_request và Python 3.12. Thêm workflow_dispatch, quyền contents:read và giới hạn job 10 phút. Dùng các script ở scripts/ để mọi người chạy cùng lệnh với CI.
+[Nhật ký của ba thành viên](MauKhaoSat/KhaoSat_3ThanhVien.md).
 
-`run_ci_checks.py` thu thập duy nhất tests/, bỏ qua mã test lưu làm minh chứng trong docs. Kết quả gồm junit.xml, log, coverage JSON/XML/HTML, environment.json, requirements-resolved.txt và summary.json. Chỉ trả thành công khi pytest đạt, có báo cáo và số nhánh validators đạt ít nhất 80%.
+## Minh chứng các đợt trước
 
-`check_tracked_secrets.py` kiểm tra danh sách tệp do Git theo dõi. Không đọc .env cá nhân và không in giá trị khớp. Với bản archive, phải cấp manifest đường dẫn rõ ràng, tránh quét nhầm Git repo ở thư mục cha. Phạm vi kiểm tra gồm đường dẫn tệp trạng thái, định dạng khóa phổ biến và literal cấu hình đáng nghi trong UTF-8. Không suy ra kết quả cho nội dung nhị phân hoặc mọi dạng bí mật có thể tồn tại.
-
-Bước upload dùng always(), lưu reports/ci/ thành artifact có tên gắn run ID và attempt, thời hạn 14 ngày. Đã xác minh công cụ vẫn tạo JUnit/coverage và trả mã thất bại khi chèn một test lỗi chủ đích vào bản thử riêng. Ca đó chỉ kiểm tra công cụ CI, được gỡ sau thử và không tính là lỗi ứng dụng.
-
-## Các tệp đã cập nhật
-
-| Đường dẫn GitHub | Nội dung |
-|---|---|
-| README.md | Hướng dẫn cài/chạy/test và xem CI |
-| .github/workflows/tests.yml | Workflow tạo và upload báo cáo |
-| scripts/run_ci_checks.py | Lệnh test chung, kết quả và kiểm tra coverage nhánh |
-| scripts/check_tracked_secrets.py | Quét tệp theo dõi, báo cáo không lộ giá trị |
-| scripts/smoke_test_environment.py | Kiểm tra môi trường HTTP bằng DB QA tạm |
-| .gitignore | Bỏ qua reports/, .local-test/ và qa_source.txt |
-| Hồ sơ #12 và mẫu khảo sát | Log, báo cáo, phiên bản, bằng chứng CI hiện tại và mẫu 3 người |
-
-Các bản thay thế ở DuThaoCapNhat/, diff đầy đủ ở ThayDoiDuKien.diff. Bản checkout gốc và mã ứng dụng không bị sửa. Đã cập nhật GitHub. Người phụ trách #4/#12/#17/#21 đã chuyển sang Đức Anh, các trạng thái issue được giữ nguyên.
-
-## Phần cần làm tiếp để chốt #12
-
-1. Đã hoàn thành xác minh CI mới, tải artifact và đối chiếu JUnit/coverage với đúng commit. Xem XacMinh_CI_SauDang.md.
-2. Đức Anh, Bảo Châu và Kiến Lâm tự thực hiện khảo sát 30–45 phút, điền mẫu và dẫn minh chứng. Nhóm chưa có nhật ký cá nhân, theo xác nhận của Đức Anh.
-
-Hai nhật ký thăm dò vừa tìm thấy trên nhánh Bảo Châu thuộc #23. Nội dung đó ghi TestClient/mock và không có xác nhận người tham gia trực tiếp, nên được giữ riêng. Không dùng thay nhật ký môi trường cá nhân của #12.
-
-## Tài liệu kỹ thuật đã đối chiếu
-
-- [GitHub Docs — lưu báo cáo bằng artifacts](https://docs.github.com/en/actions/tutorials/store-and-share-data).
-- [actions/upload-artifact — đường dẫn, thời hạn và xử lý không có tệp](https://github.com/actions/upload-artifact).
-
-
-## Xuất bản và xác minh CI mới
-
-
-
-
-Kết quả xác minh CI sau xuất bản: [73 test Pass, nhánh 100%, artifact đã tải và đối chiếu digest](XacMinh_CI_SauDang.md).
+- [CI và artifact ngày 18/12](XacMinh_CI_SauDang.md).
+- `KiemThuCucBo/`: cài phụ thuộc, pytest và coverage cục bộ.
+- `SmokeMoiTruong/`: 14 kiểm tra HTTP.
+- `KiemThuCongCu/`: kiểm tra công cụ hỗ trợ và xử lý test lỗi.
+- `HienTrang/` và `MinhChungCI/`: cấu hình và CI baseline.

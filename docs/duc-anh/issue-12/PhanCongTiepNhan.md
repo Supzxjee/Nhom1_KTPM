@@ -7,4 +7,4 @@
 | Môi trường và CI | Đức Anh | 73 test Pass; 14 kiểm tra HTTP Pass |
 | AI GQ-23…33 | Đức Anh | 34 bản ghi; 30 Pass, 3 Fail nội dung, 1 lỗi dịch vụ |
 
-Nhóm gồm Đức Anh, Bảo Châu và Kiến Lâm. Nhật ký khảo sát #12: 0/3 thành viên đã điền.
+Nhóm gồm Đức Anh, Bảo Châu và Kiến Lâm. Nhật ký khảo sát #12: Đức Anh đã ghi nội dung, còn thiếu thời lượng; Bảo Châu và Kiến Lâm chưa điền.

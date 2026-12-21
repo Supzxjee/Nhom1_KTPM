@@ -40,7 +40,7 @@ Giữ thư mục đầu ra mới cho mỗi lần chạy. Không ghi đè nhật 
 
 13 ca có thiết kế và kết quả API. Các mức history_limit kiểm tra 0, 1, 3, mặc định 5, 10 và trường hợp ít tin hơn giới hạn. Lịch sử được quan sát ngay tại ranh giới gọi answer, không suy ra từ nội dung chatbot. Không có bug ứng dụng được phát hiện trong đợt này.
 
-FR-04.03 có thêm yêu cầu UI hỏi xác nhận trước xóa. Đợt này xác nhận API xóa đúng dữ liệu. UI xác nhận đã được Đức Anh thao tác trên trình duyệt và đối chiếu DB. 13 lượt người dùng chạy tay chưa có kết quả. Không dùng kết quả này để ghi đã hoàn tất số ca thủ công của học phần.
+FR-04.03 có thêm yêu cầu UI hỏi xác nhận trước xóa. Đợt này xác nhận API xóa đúng dữ liệu. UI xác nhận đã được Đức Anh thao tác trên trình duyệt và đối chiếu DB. Đức Anh chạy tay 13/13 Pass trên hcmuehub.online bằng Edge ngày 21/12/2026.
 
 ## Nhật ký công cụ chạy
 

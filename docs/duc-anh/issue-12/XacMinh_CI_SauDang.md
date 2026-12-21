@@ -11,6 +11,10 @@
 
 [JSON xác minh](CI_SauDang/verification.json) và [run/job/artifact metadata](CI_SauDang/github_run.json).
 
-Người phụ trách các issue #4, #12, #17 và #21 đã được chuyển sang Lê Đức Anh (@Supzxjee) theo cập nhật phân công. Các trạng thái issue được giữ nguyên.
+Người phụ trách các issue #4, #12, #17 và #21 đã được chuyển sang Lê Đức Anh (@Supzxjee) theo cập nhật phân công. Các issue #4, #17 và #21 đã đóng và chuyển Done ngày 21/12/2026; #12 đang In Progress.
 
 Còn chờ Đức Anh, Bảo Châu và Kiến Lâm tự thực hiện và điền [3 nhật ký khảo sát 30–45 phút](MauKhaoSat/KhaoSat_3ThanhVien.md). Chưa ghi nhật ký tự chạy thay thành viên.
+
+## Cập nhật 21/12/2026
+
+CI run [50719026017](https://github.com/Supzxjee/Nhom1_KTPM/actions/runs/50719026017): 73/73 Pass, validators 20/20 nhánh. Đã tải và mở artifact, SHA-256 khớp GitHub. [ZIP](CI_20261221/issue12-ci-50719026017.zip) · [JSON xác minh](CI_20261221/verification.json).

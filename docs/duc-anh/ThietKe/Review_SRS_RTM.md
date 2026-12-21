@@ -4,7 +4,7 @@
 
 **38/38 yêu cầu có liên kết trong RTM tổng. Bộ ca chức năng gồm 81 mã: 80 Pass, 1 Fail theo log.** Bảng bên dưới lưu đối chiếu 68 ca EP/BVA, UI và tài liệu; 13 ca phiên được lưu trong hồ sơ #17.
 
-Đối chiếu [SRS 1.2](duc_anh_15122026/ThietKe/SRS_HCMUE_Chatbot_v1.2.md), [dữ liệu truy vết](duc_anh_15122026/ThietKe/Doi_soat.json), [12 ca của Châu](https://github.com/Supzxjee/Nhom1_KTPM/pull/30) và [21 ca của Lâm](https://github.com/Supzxjee/Nhom1_KTPM/pull/10). 13 ca TC-SESSION-001…013 do Đức Anh thực hiện: API 13/13 Pass; bổ sung 8 kiểm tra UI Pass cho TC-SESSION-008. Độ phủ thiết kế không xác nhận số ca chạy tay. Cùng mã TC-DA chỉ tính một lần dù đã chạy qua nhiều công cụ.
+Đối chiếu [SRS 1.2](SRS_HCMUE_Chatbot_v1.2.md), [dữ liệu truy vết](Doi_soat.json), [12 ca của Châu](https://github.com/Supzxjee/Nhom1_KTPM/pull/30) và [21 ca của Lâm](https://github.com/Supzxjee/Nhom1_KTPM/pull/10). 13 ca TC-SESSION-001…013 do Đức Anh thực hiện: API 13/13 Pass; bổ sung 8 kiểm tra UI Pass cho TC-SESSION-008. Độ phủ thiết kế không xác nhận số ca chạy tay. Cùng mã TC-DA chỉ tính một lần dù đã chạy qua nhiều công cụ.
 
 ## Ba tiêu chí giao diện đề xuất
 
@@ -24,7 +24,7 @@ Bảo Châu xác nhận nội dung UI với nhóm trước khi thêm mã vào SR
 | Đức Anh | FR-01.04 | BS-05 cho phép liệt kê hai ngành, còn SRS yêu cầu hỏi rõ khi cần phân biệt. Chốt tiêu chí trước lần chạy lại. Phản hồi thiếu căn cứ hiện tại không thỏa cách nào. |
 | Đức Anh | FR-04.01–04 và NFR-02 | TC-SESSION-001…013: 13/13 API Pass. TC-SESSION-008: 8/8 kiểm tra UI Pass; sau xóa, phiên A, ngành đã lưu và dữ liệu phiên B giữ nguyên. |
 | Kiến Lâm | FR-05.02 | Ca nạp tệp hợp lệ chưa bao quát giới hạn tệp. Bổ sung TXT UTF-8 ở 10.485.760 byte và 10.485.761 byte, mong đợi lần lượt 201 draft và 422 không tạo bản mới. |
-| Kiến Lâm | FR-01.06 | GQ-39…43 đã thiết kế, chưa nhận log. Không đánh dấu đạt trước khi có phản hồi từng lượt. |
+| Kiến Lâm | FR-01.06 | GQ-39…43 đã có 15 phản hồi Pass trong đợt GQ-34…43 của Kiến Lâm; kết quả đã nhập Excel tổng. |
 | Cả nhóm | FR-03 và FR-05 | Giữ hai lỗi [#28](https://github.com/Supzxjee/Nhom1_KTPM/issues/28) và [#29](https://github.com/Supzxjee/Nhom1_KTPM/issues/29). TC-FR03-08 và TC-DA-014/016 cùng thử độ dài mã nhưng kiểm tra thao tác lưu và tra cứu khác nhau. |
 
 ## Truy vết từ yêu cầu đến ca
@@ -147,6 +147,6 @@ Các mục GQ, API, UI và BS có thể là ca ngoài danh sách 68 ca. Bảng n
 
 ## Cập nhật bàn giao 18/12/2026
 
-Đã nhập bộ GQ-34…43 vòng 2 của Lâm tại 380e49c, 30 lượt. RTM và TongKet trong Excel dùng dữ liệu cập nhật. Ba ca UI vẫn gắn chức năng FR-01 và chờ chốt tiêu chí chi tiết. Đã ghi một lượt TC-DA-001 do Đức Anh lưu vào Q–T của Excel. Đã bổ sung 13 TC-SESSION và kết quả GQ-12…33 vào Excel tổng. Bộ AI có 134 lần thử: 116 Pass, 13 Fail nội dung, 5 lỗi dịch vụ; 43/43 câu đủ ít nhất ba phản hồi.
+Đã nhập bộ GQ-34…43 vòng 2 của Lâm tại 380e49c, 30 lượt. RTM và TongKet trong Excel dùng dữ liệu cập nhật. Ba ca UI vẫn gắn chức năng FR-01 và chờ chốt tiêu chí chi tiết. Đức Anh chạy tay 48/48 Pass: TC-DA-001 giữ bản ghi ngày 15/12/2026; 47 ca còn lại chạy ngày 21/12/2026 trên hcmuehub.online bằng Edge. Đã bổ sung 13 TC-SESSION và kết quả GQ-12…33 vào Excel tổng. Bộ AI có 134 lần thử: 116 Pass, 13 Fail nội dung, 5 lỗi dịch vụ; 43/43 câu đủ ít nhất ba phản hồi.
 
  File Doi_soat.json có danh sách và liên kết theo mã.

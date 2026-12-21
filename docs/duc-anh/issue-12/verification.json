@@ -11,10 +11,14 @@
   "scripts_parse": true,
   "existing_github_run_success": true,
   "existing_github_run_artifacts": 0,
-  "new_github_workflow_executed": false,
+  "new_github_workflow_executed": true,
   "personal_survey_records_completed": 0,
   "personal_survey_templates": 3,
   "responsible": "Lê Đức Anh",
-  "github_modified": false,
-  "ready_for_preview": true
+  "github_modified": true,
+  "current_github_run_id": 50719026017,
+  "current_github_run_artifacts": 1,
+  "current_artifact_downloaded": true,
+  "current_artifact_digest_matches": true,
+  "personal_survey_records_partial": 1
 }

@@ -1,6 +1,6 @@
 # Kiểm thử AI GQ-23 đến GQ-33 — issue #21
 
-Người thực hiện: Đức Anh. Đức Anh thực hiện thực thi và chấm. Reviewer Lê Đức Anh. 
+Người thực hiện: Đức Anh. Đức Anh thực thi và chấm. Reviewer Lê Đức Anh. 
 
 ## Kết quả đợt chính và chạy lại
 

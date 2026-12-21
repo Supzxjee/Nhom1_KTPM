@@ -18,7 +18,7 @@
 | TC-SESSION-012 | Đăng nhập đúng bằng tài khoản nhóm | Pass |
 | TC-SESSION-013 | Health công khai và không lộ bí mật | Pass |
 
-13 ca do Đức Anh chạy API cục bộ với mô hình mock. Chưa ghi ca nào là người dùng tự chạy tay. UI xác nhận xóa đã bổ sung 8/8 kiểm tra đạt trong TC-SESSION-008.
+13 ca do Đức Anh chạy API cục bộ với mô hình mock. Đức Anh chạy tay 13/13 Pass trên hcmuehub.online bằng Edge ngày 21/12/2026. UI xác nhận xóa đã bổ sung 8/8 kiểm tra đạt trong TC-SESSION-008.
 
 ## TC-SESSION-001 — Tạo phiên mới rỗng
 
