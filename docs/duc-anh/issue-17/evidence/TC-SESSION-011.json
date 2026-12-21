@@ -7,7 +7,7 @@
   "steps": "POST sessions bằng sai mật khẩu, sai tên, Basic base64 lỗi, Basic thiếu dấu hai chấm và Bearer giả.",
   "expected": "Mọi biến thể trả 401 TEAM_LOGIN_REQUIRED, có yêu cầu Basic, không tạo phiên và không gọi answer.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:14.328936+07:00",

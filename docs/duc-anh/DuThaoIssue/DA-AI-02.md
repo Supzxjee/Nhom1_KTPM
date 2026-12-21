@@ -1,6 +1,6 @@
 # [DA-AI-02] Không xác định được tổng 48 mục theo TT trong danh mục tuyển sinh
 
-**Người phát hiện và review bằng chứng** Codex hỗ trợ Lê Đức Anh.
+**Người phát hiện và review bằng chứng** Đức Anh.
 **Ngày phát hiện** 15/12/2026. **Ngày review lại** 18/12/2026.
 **Ca liên quan** GQ-04. **Yêu cầu** FR-01.02.
 **Severity** Medium. **Priority** Medium.

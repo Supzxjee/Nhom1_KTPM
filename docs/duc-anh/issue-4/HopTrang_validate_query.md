@@ -1,6 +1,6 @@
 # Hộp trắng và unit test cho validate_query()
 
-Lê Đức Anh nhận làm bổ sung phần Hoàng Thảo. Codex thiết kế, phân tích và chạy test. Reviewer là Lê Đức Anh. Bản xem trước, chưa cập nhật GitHub.
+Lê Đức Anh nhận làm bổ sung phần Hoàng Thảo. Đức Anh thiết kế, phân tích và chạy test. Reviewer là Lê Đức Anh. Bản xem trước, chưa cập nhật GitHub.
 
 ## 1. Hàm và cơ sở kiểm thử
 

@@ -1,6 +1,6 @@
 # [DA-AI-04] Chưa hỏi làm rõ ngành khi câu hỏi chỉ nêu tiếng Anh
 
-**Người phát hiện và review bằng chứng** Codex hỗ trợ Lê Đức Anh.
+**Người phát hiện và review bằng chứng** Đức Anh.
 **Ngày phát hiện** 15/12/2026. **Ngày review lại** 18/12/2026.
 **Ca liên quan** BS-05, ngoài 33 lượt GQ. **Yêu cầu** FR-01.04.
 **Severity** Medium. **Priority** Medium.

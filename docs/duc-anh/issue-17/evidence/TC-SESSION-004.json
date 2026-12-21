@@ -7,7 +7,7 @@
   "steps": "Chat A1, B1, A2, lưu 7140209 tại A và 7140202 tại B, đọc từng phiên.",
   "expected": "A chỉ có 4 tin của A và ngành 7140209. B chỉ có 2 tin của B và ngành 7140202. Không trộn dữ liệu.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:12.692472+07:00",

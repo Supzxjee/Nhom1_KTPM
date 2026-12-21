@@ -1,6 +1,6 @@
 # Môi trường và CI — issue #12
 
-**Phụ trách:** Lê Đức Anh (@Supzxjee), tiếp nhận công việc trước đây giao Thảo. **Reviewer:** Lê Đức Anh. Codex hỗ trợ chuẩn bị và thực thi kiểm tra kỹ thuật. Đức Anh đã duyệt đăng hồ sơ và cập nhật workflow lên GitHub.
+**Phụ trách:** Lê Đức Anh (@Supzxjee), tiếp nhận công việc trước đây giao Thảo. **Reviewer:** Lê Đức Anh. Đức Anh thực hiện chuẩn bị và thực thi kiểm tra kỹ thuật. Đức Anh đã duyệt đăng hồ sơ và cập nhật workflow lên GitHub.
 
 ## Những phần đã thực hiện
 

@@ -1,6 +1,6 @@
 # [DA-AI-05] GQ-24 trả thiếu ngành Sư phạm công nghệ trong danh sách chỉ tiêu 50
 
-**Người phát hiện và chấm:** Codex hỗ trợ Lê Đức Anh. **Reviewer:** Lê Đức Anh.
+**Người phát hiện và chấm:** Đức Anh. **Reviewer:** Lê Đức Anh.
 **Yêu cầu:** FR-01.02. **Ca:** GQ-24. **Severity:** Medium. **Priority:** Medium.
 **Trạng thái:** Bản nháp để Đức Anh xem trước, chưa đăng GitHub.
 

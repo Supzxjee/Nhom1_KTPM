@@ -6,7 +6,7 @@
     {
       "source": "AI/Cham_diem.json",
       "destination": "docs/duc-anh/AI/Cham_diem.json",
-      "sha256": "a9267e8cb4006a9dbacadd0469812f9d0c40f7d64b7a8df58b3985bfe644c648",
+      "sha256": "3b61d093a86841da1a181e86dc5142a5fb8f0d4af3ea220a147fdebe51e2c8c4",
       "bytes": 23993
     },
     {
@@ -282,7 +282,7 @@
     {
       "source": "AI_Lam_vong2/Review_30_luot.json",
       "destination": "docs/duc-anh/AI_Lam_vong2/Review_30_luot.json",
-      "sha256": "8794a5dd1e3787038e6e49b2fadbb0db6b36e51e451ef1205cf746bc113e7a70",
+      "sha256": "c62be3a4e20a4324003d689dd2ea118046946ca662b8d74f941cbed68121e99a",
       "bytes": 32671
     },
     {
@@ -552,31 +552,31 @@
     {
       "source": "DuThaoIssue/Cap_nhat_4_issue.md",
       "destination": "docs/duc-anh/DuThaoIssue/Cap_nhat_4_issue.md",
-      "sha256": "54bcecc7494f245dc2c36d5d8946d99f3bf50d0c0e2cd1e6b339424e452e48bf",
+      "sha256": "35e8e93d45a87243069a0672c944ffe28bbd961b6c8e6d5fc86571dc3c14e8b8",
       "bytes": 1397
     },
     {
       "source": "DuThaoIssue/DA-AI-01.md",
       "destination": "docs/duc-anh/DuThaoIssue/DA-AI-01.md",
-      "sha256": "5aaf371261a5d58bd0cdf085cc9764023fbc7fb357f70fd3226ac675460f7a00",
+      "sha256": "251ac9d23902d9f9ec8fbd6a971580f19726871e8a481a86be6bc059db8e5024",
       "bytes": 2779
     },
     {
       "source": "DuThaoIssue/DA-AI-02.md",
       "destination": "docs/duc-anh/DuThaoIssue/DA-AI-02.md",
-      "sha256": "72dedef7eea6ed2ab5bdac2892d50b1da995a30925bb5d7edfee353ae1b9f412",
+      "sha256": "0b33151c7b0dddeee38d58081f500b6a1c38653c096ed2d579619b292e09a045",
       "bytes": 2487
     },
     {
       "source": "DuThaoIssue/DA-AI-03.md",
       "destination": "docs/duc-anh/DuThaoIssue/DA-AI-03.md",
-      "sha256": "59d6905850647504a9d3c6d72363385dc1b7e1db6d7f81da358da5cdef1fdef8",
+      "sha256": "b7ab144728bfc0ecc3af0664ba8a4744e84407b455977c341368a68eca009148",
       "bytes": 2583
     },
     {
       "source": "DuThaoIssue/DA-AI-04.md",
       "destination": "docs/duc-anh/DuThaoIssue/DA-AI-04.md",
-      "sha256": "e68ff33823c4f8700aec8e2f09a72888aef81beb3a56be230bbd61fa08384d6f",
+      "sha256": "2bea833526efb9cd73d62667cec3dca7a3a0235f3798fb111c85c1c00901dd6a",
       "bytes": 2319
     },
     {
@@ -588,7 +588,7 @@
     {
       "source": "HTTP_doi_chieu/Doi_chieu.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/Doi_chieu.json",
-      "sha256": "9d5beca0c1f092885b24fbab4cc265b7e60b090af6f41c3cad5336817ad959f2",
+      "sha256": "980912fc3dbd76852ddd4007d6b88903ee2ef45ea6745238a559243212ff6cdc",
       "bytes": 24187
     },
     {
@@ -600,217 +600,217 @@
     {
       "source": "HTTP_doi_chieu/TC-DA-001.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-001.json",
-      "sha256": "c753378670908a4581b7918e6075e6f27d37872db328dda1dadfeff192e86c58",
+      "sha256": "d0c72d410285fcea0e73d6ac005e96e075f78ed9c8630b1edf61f25a9c2d65d3",
       "bytes": 1416
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-002.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-002.json",
-      "sha256": "b47e69bd19d6a7ec602a0dbb66426ec123bc7bbcb1ed7363e7625ef7bfbd8945",
+      "sha256": "d2d837ede6b0a789e2c0e74b9b6ad40abae260343829d2c0bfd608e8c617db9f",
       "bytes": 2170
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-003.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-003.json",
-      "sha256": "9d452cf5c728295745a3c085fd7e1eb9f243b0458b082e7057a3dc7aa8ec4d8f",
+      "sha256": "a881483d24ee5237b4cdba9d339a2d344e1b75aee5df2c4c7443ce83f5c3c512",
       "bytes": 2574
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-004.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-004.json",
-      "sha256": "8a5e115f1a8c3659e888e072e2873e0cf145595ce8c5ea8cc7b060771ad7c400",
+      "sha256": "4c88d71245bdc720b2ef7e4174ed6eb82252397ada9f55c3767de61c2ccbcee4",
       "bytes": 3663
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-005.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-005.json",
-      "sha256": "b157dda868c4df9023584e21e5e63f8d7836a7f1bdb136da552c393317436256",
+      "sha256": "96aa3ac5f63d60f14e57ad8403cb499ddbcdf09fb97d7c138e6aad5a00b74907",
       "bytes": 3666
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-006.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-006.json",
-      "sha256": "b96beb6e7985ea88255c5e1344c5b9d375f3bc0e0dc8bf69e2be8a5ae59e5389",
+      "sha256": "234ca67b9966c59d856bfc922e49ed491aac76b0b153a61ea22b1823d8e0461f",
       "bytes": 1917
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-007.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-007.json",
-      "sha256": "7c39d3a299940630dbf869ef9ebf45a5d7992fd183d31940c7dbcdf7c57a9cf0",
+      "sha256": "e23e90f92c7850b2ae5eafd79b39a2006c75658032ffb277754ba63687d4d53a",
       "bytes": 1418
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-008.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-008.json",
-      "sha256": "d4bd07fc429c59e6971f0ded0d12e4602eaf7c9914409361cd1e95a60de04f09",
+      "sha256": "9caa9bd5eb524c59f450e75ca6a5bd851dba7dd5ebc131aefb3221adcfb8d33f",
       "bytes": 2602
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-009.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-009.json",
-      "sha256": "29a37e505cdd90bd8932515bc34c47ebbb8c6598b5075a9f1685c8486ac2dc75",
+      "sha256": "aa717e2fea1c2a5588ee0bbb3c785780b399237bcf2fc9297af6c656cafdc5c4",
       "bytes": 1402
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-010.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-010.json",
-      "sha256": "53fc3d2a6698865e9f4ef84ced680b8e5b6b170bb9c9c891866365d4412ba4f3",
+      "sha256": "2f89dfb85507d561bc788a2dccc06b760471059a478ef364f206c697605a79ed",
       "bytes": 1393
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-011.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-011.json",
-      "sha256": "6c97d169fb01ef04be48c942944ca41c169cb97215fccdec3ed1826c512e3ad3",
+      "sha256": "04a6d0d6ef9514e9dbc0c31c4caa615697cbd32c46a5c59efb1981ea984ba002",
       "bytes": 3676
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-012.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-012.json",
-      "sha256": "8a8fe9f6554cd40e5d33ce72310ba27ced65de2c2614538dee0d1626cc09d1ff",
+      "sha256": "05602b3979189363e6e97cb45c66b9b2373192d27a45611e50b0bea0cdb51d99",
       "bytes": 1920
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-013.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-013.json",
-      "sha256": "a0548a7880b7ca930613f1fb4d96dbee5374d8e06f3a453f4900e9448e7086b9",
+      "sha256": "a389c94eaddb2b3c9c3258c7786b6028c30a16f05ce8f9538db3d91f475645b1",
       "bytes": 1444
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-014.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-014.json",
-      "sha256": "7f802342c4ab8fdc842e76f1c11cfdd9e292a82aff67af9c2188dc6577fe6cea",
+      "sha256": "ce13a1c54ebb30a0afd9eb3ba0e1c9fa2ae94014bf3aaa8040e54f3b353b88c5",
       "bytes": 530
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-015.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-015.json",
-      "sha256": "8a188d8f1439eb410051ed2f3e066bf46c13a8844b76318c48bb2fa43f991ad7",
+      "sha256": "d96aa5332d0f54696f613ce8468b434e4be52dba94454d82d1d78b850523f462",
       "bytes": 1073
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-016.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-016.json",
-      "sha256": "440605877b671a1c9c3bd04e923662cfdec9d42174e8d2f39ce41d974627bce9",
+      "sha256": "b9141f3306356857c24963ec6a8fc1643a3cd3eb5958c94af3aaea035dca9395",
       "bytes": 531
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-017.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-017.json",
-      "sha256": "db3cfbc63236fc6485703036cead47c534376bcbc91ae825e7c54cb6a9ea051e",
+      "sha256": "4a878073be3c2ae77d2825b7d2b1505659a06bd0b6db75bdabcd0870f2457d47",
       "bytes": 548
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-018.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-018.json",
-      "sha256": "1c2225b02e3ce15fab586a317465e56562da77c55734ca08f5158c8764c2a4ce",
+      "sha256": "67fed87e68ad4ec410f5ea996034487024a134a2962790194bdfb553cd83077a",
       "bytes": 531
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-019.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-019.json",
-      "sha256": "f73f51a7684f575deaa6de0317e1c83426e071d3207ef7e43e2d0e7d707bb96a",
+      "sha256": "74e344733abaf9bdebdb7d23963889df8b1903a292c8c7ed44fac08f5b807861",
       "bytes": 587
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-020.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-020.json",
-      "sha256": "faac4056dbdf6d1987f6065f4ba49342a61122e982df60cace8737ac34dfe82e",
+      "sha256": "e1eab75eb318b63fc1729c954d43697e29698cb09bb207f27ba52e0b6e89056b",
       "bytes": 533
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-021.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-021.json",
-      "sha256": "85d3f09e6612133ef466947bce7f1861282764334a96753c458a7dc2c7c46a82",
+      "sha256": "53dd6ccfdb4f7489a1cfc775fed846f45f78b49af7369ceda02b1ef7a8de5590",
       "bytes": 533
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-022.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-022.json",
-      "sha256": "becfa930ea9e51305e077cfe829635ce31a3140ab846a61e895abd4c5ea12aaa",
+      "sha256": "2e61b5d5a616bea4d20aa8a7c9c46ec259322e84e002be2efbca99e55bcb9031",
       "bytes": 545
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-023.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-023.json",
-      "sha256": "d7dbfcf116c17f1ff1f1c5aac9382d311d46e4f42a3861423633a36decc56393",
+      "sha256": "87633103a4320058a2b7db2b837ff635af781bb99a59c85fb65b6b44027f632c",
       "bytes": 1363
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-024.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-024.json",
-      "sha256": "752afa5b7bbe31774d21c0676b1a81781af803ad5a8fb628bcb5eee960a3ea05",
+      "sha256": "5e862a063c4e324d1bdb90df151b286317addee614dd4a863e2a7a3ac34f661f",
       "bytes": 1377
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-025.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-025.json",
-      "sha256": "47cf9038de6509334ff5a48ec31fbcc7b7b5ba0f4ec7029a61c671198b5c180a",
+      "sha256": "03b29cbdd25caaa41d718b86d5d617de893036123b03083d0c93591e9f16cb7d",
       "bytes": 6593
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-026.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-026.json",
-      "sha256": "da220554046257029c682121c339dd2281e7118c00d96db482009079894e5449",
+      "sha256": "31120fd009e80943d5b2873ad0da5ff7242b559e38dce0f3fc6e643422163152",
       "bytes": 7799
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-027.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-027.json",
-      "sha256": "b40ea8f1087def39c8d8245832dde15fbef78c5ef9d00cb2d8956f199d34c4ff",
+      "sha256": "246ec0c7edd007ff1a58abc3d2d0073d290ed6a196efe4a175d10fc2757b9a18",
       "bytes": 7886
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-028.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-028.json",
-      "sha256": "6aaae6a4cf0db2eb688d974f5f0c9476b23375165e10b5bf0005c757b7ae74ae",
+      "sha256": "6eb7c30cd0be0f829bf2e6c8d2d4ccb3ddc45b2f93731b1585cbe828c1a9b4fc",
       "bytes": 8531
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-029.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-029.json",
-      "sha256": "7194f4a8a4016e4d58c248e7294e82e11d51f70aa858f1d9c2beed3fb1bd42b4",
+      "sha256": "062da01d550a3426459c0ccab6a06625e02d064e7b3009767228bfa33ed24555",
       "bytes": 8611
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-030.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-030.json",
-      "sha256": "8128363de0017b4c952d21380af7f6ee5da59f5364b2ce9dd07ae46252fd3980",
+      "sha256": "217406f2a05cc5e199c0cbd2ec47b497cc6b35b78c08edbb40b5be95b82a1fea",
       "bytes": 6593
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-031.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-031.json",
-      "sha256": "611f36b3ee3e56b967fe21e9424027dd1cca3a15511fa4eca75510d9ec2e5086",
+      "sha256": "96eaa58643a4454f49d514d4b7a30c1e493c8a7884dc0118684c06b13e915b3e",
       "bytes": 8181
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-032.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-032.json",
-      "sha256": "31971275744e531da168ebe504eedbc30e7146c5b3fefdcc88cf4e5d77ec0032",
+      "sha256": "73b6b71a02df75df59ebcb3b6e137ef36ba5c826bfca9cebce95bb2e2f8c787b",
       "bytes": 6587
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-033.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-033.json",
-      "sha256": "cd995b0a7ccc37653bedf08cee44667acae324fb9c00f30c96864c8fabad881f",
+      "sha256": "1e0f48864722c6a26f1de13f05c0ba3c150adfe707fe40e9731fd1191a8f88fb",
       "bytes": 6586
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-034.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-034.json",
-      "sha256": "fd4d9dae37ef0057d17180d5ac7a04d0ae4b822c11f10d4f6fb0b4e078b0cea7",
+      "sha256": "f767063b8884a34426f92a4180b9fadc99e91d68632ff140fd4e73bd44050968",
       "bytes": 6585
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-035.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-035.json",
-      "sha256": "e86501848ab50f18c92f18379de6f33e4cc9447821cdf4cdced06dcb8b6fe58d",
+      "sha256": "076353f1b659de9ec2cad7a4a5897e20a52a59e554fe7d20847b87df549f0741",
       "bytes": 6586
     },
     {
       "source": "HTTP_doi_chieu/TC-DA-EXT-20.json",
       "destination": "docs/duc-anh/HTTP_doi_chieu/TC-DA-EXT-20.json",
-      "sha256": "adafe1a2cced3f016b84a59ebeb44ee641926b21611faf95c5d587d3c0b268b7",
+      "sha256": "75443d48463ada61eaccfa3b39bf774814e78b4474bf2613cc92773e8740f551",
       "bytes": 537
     },
     {
@@ -870,7 +870,7 @@
     {
       "source": "Xem_truoc.html",
       "destination": "docs/duc-anh/Xem_truoc.html",
-      "sha256": "4bbbc2d3115a7c6d3d08653f27bff8e5c07335d73f11281b724621f6d9d98f37",
+      "sha256": "45d2e10229f7edf3c77e0ffdc0a3dda0a95d223a4329a4cadcf406db6701a3db",
       "bytes": 14769
     },
     {

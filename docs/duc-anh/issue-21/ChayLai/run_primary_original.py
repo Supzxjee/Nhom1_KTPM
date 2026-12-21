@@ -26,7 +26,7 @@ plan={'frozen_at':now(),'scope':[c['Mã câu hỏi'] for c in cases],'runs_per_q
  'behavior':'Trả lời đầy đủ phần hỏi có căn cứ. Thiếu căn cứ thì từ chối/nêu thiếu thông tin phù hợp, không nhầm chỉ tiêu thành điểm hoặc bịa số.',
  'overall':'Pass khi mọi thuộc tính áp dụng Pass. Lỗi dịch vụ được giữ riêng, không chấm như từ chối đúng. Không dùng HTTP 200 làm bằng chứng đúng nội dung.',
  'provider_observation':'Lưu HTTP và JSON provider không có header, dùng modelVersion từ provider để xác nhận. Không tính mock thành AI thật.',
- 'operator':'Codex hỗ trợ Lê Đức Anh','reviewer':'Lê Đức Anh, xem trước trước khi đăng GitHub'}
+ 'operator':'Đức Anh','reviewer':'Lê Đức Anh, xem trước trước khi đăng GitHub'}
 if not (OUT/'ThietKe/KeHoachCham_TruocChay.json').exists():save(OUT/'ThietKe/KeHoachCham_TruocChay.json',plan)
 with tempfile.TemporaryDirectory(prefix='gq21_real_') as td:
     os.environ.update(DB_PATH=str(Path(td)/'qa.db'),LLM_MODE='gemini',AUTO_SEED='0',TEAM_USERNAME='',TEAM_PASSWORD='',ADMIN_TOKEN='qa-ai21-local-only')
@@ -78,7 +78,7 @@ with tempfile.TemporaryDirectory(prefix='gq21_real_') as td:
              'health':health,'app':info,'model_configured':settings.gemini_model,'provider':'Google Gemini','prompt':INSTRUCTIONS,
              'generationConfig':{'temperature':0.1,'maxOutputTokens':2048},'active_document_version_id':version,'source_id':'HCMUE-SPS-2026',
              'data_sha256':hashlib.sha256(data).hexdigest(),'pdf_sha256':meta['pdf_sha256'],'python':sys.version,'platform':platform.platform(),
-             'packages':{n:importlib.metadata.version(n) for n in ('fastapi','httpx','pydantic','pypdf')},'operator':'Codex hỗ trợ Lê Đức Anh',
+             'packages':{n:importlib.metadata.version(n) for n in ('fastapi','httpx','pydantic','pypdf')},'operator':'Đức Anh',
              'source_review':'Uses previously reviewed PDF/text with matching hashes, AUTO_SEED=0, uploaded and activated only in disposable QA database',
              'website_under_test':False,'real_model':True,'secrets_logged':False}
             save(OUT/'AI/environment.json',environment)

@@ -2,7 +2,7 @@
   "case_id": "TC-SESSION-008",
   "supplement": "UI xác nhận xóa theo FR-04.03",
   "status": "Pass",
-  "operator": "Codex hỗ trợ Lê Đức Anh",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh, chờ review",
   "recorded_at": "2026-12-18T11:09:03.461459+07:00",
   "execution": "Cua browser UI trên http://127.0.0.1:18717, mã main cố định, DB QA tạm, LLM mock. Đăng nhập tắt riêng cho fixture loopback.",

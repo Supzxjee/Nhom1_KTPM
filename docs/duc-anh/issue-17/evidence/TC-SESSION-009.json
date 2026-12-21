@@ -7,7 +7,7 @@
   "steps": "GET và DELETE messages của UUID không tồn tại, POST chat dùng UUID đó, đối chiếu phiên thật trước/sau.",
   "expected": "Cả 3 trả 404 SESSION_NOT_FOUND, field=session_id, không gọi answer, không đổi dữ liệu phiên đối chứng.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:14.033117+07:00",

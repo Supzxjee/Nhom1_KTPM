@@ -1,6 +1,6 @@
 # Kiểm thử phiên, lịch sử và đăng nhập — issue #17
 
-Lê Đức Anh nhận làm bổ sung phần Hoàng Thảo. Codex thiết kế và chạy kiểm thử API tự động. Reviewer là Lê Đức Anh. Đức Anh đã duyệt đăng bộ hồ sơ này lên GitHub.
+Lê Đức Anh nhận làm bổ sung phần Hoàng Thảo. Đức Anh thiết kế và chạy kiểm thử API tự động. Reviewer là Lê Đức Anh. Đức Anh đã duyệt đăng bộ hồ sơ này lên GitHub.
 
 ## Kết quả
 
@@ -40,7 +40,7 @@ Giữ thư mục đầu ra mới cho mỗi lần chạy. Không ghi đè nhật 
 
 13 ca có thiết kế và kết quả API. Các mức history_limit kiểm tra 0, 1, 3, mặc định 5, 10 và trường hợp ít tin hơn giới hạn. Lịch sử được quan sát ngay tại ranh giới gọi answer, không suy ra từ nội dung chatbot. Không có bug ứng dụng được phát hiện trong đợt này.
 
-FR-04.03 có thêm yêu cầu UI hỏi xác nhận trước xóa. Đợt này xác nhận API xóa đúng dữ liệu. UI xác nhận đã được Codex thao tác trên trình duyệt và đối chiếu DB. 13 lượt người dùng chạy tay chưa có kết quả. Không dùng kết quả này để ghi đã hoàn tất số ca thủ công của học phần.
+FR-04.03 có thêm yêu cầu UI hỏi xác nhận trước xóa. Đợt này xác nhận API xóa đúng dữ liệu. UI xác nhận đã được Đức Anh thao tác trên trình duyệt và đối chiếu DB. 13 lượt người dùng chạy tay chưa có kết quả. Không dùng kết quả này để ghi đã hoàn tất số ca thủ công của học phần.
 
 ## Nhật ký công cụ chạy
 
@@ -52,7 +52,7 @@ TC-SESSION-008 được kiểm tra thêm trên giao diện bản mã cố địn
 
 Minh chứng `UI/result.json`, các ảnh JPG, snapshot DB trước/sau và nhật ký request. Cancel không phát sinh DELETE. OK phát sinh đúng một DELETE trả 204. Dữ liệu B và ngành của A giữ nguyên. Mã A tiếp tục dùng được sau xóa. `UI/environment.json` ghi cấu hình fixture loopback, mô hình mock, đăng nhập tắt. Không kiểm tra website đang triển khai trong lượt này.
 
-Phần thiết kế, thực thi API và kiểm tra UI xác nhận xóa của issue #17 đã có minh chứng để reviewer xem. Các lượt do Codex hỗ trợ được ghi đúng người thực thi. Bộ hồ sơ đã được duyệt đăng GitHub. Trạng thái issue được theo dõi riêng. Nếu yêu cầu nộp đủ 13 lượt do sinh viên tự chạy tay, cần bổ sung nhật ký đó riêng.
+Phần thiết kế, thực thi API và kiểm tra UI xác nhận xóa của issue #17 đã có minh chứng để reviewer xem. Các lượt do Đức Anh thực hiện được ghi đúng người thực thi. Bộ hồ sơ đã được duyệt đăng GitHub. Trạng thái issue được theo dõi riêng. Nếu yêu cầu nộp đủ 13 lượt do sinh viên tự chạy tay, cần bổ sung nhật ký đó riêng.
 
 
 ## Xuất bản

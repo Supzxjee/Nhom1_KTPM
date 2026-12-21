@@ -7,7 +7,7 @@
   "steps": "Lần lượt gửi history_limit=1 và 3, so history gửi cho answer với 1 hoặc 3 tin cuối trước lượt mới.",
   "expected": "Mỗi chat 200. history đúng 1 hoặc 3 tin gần nhất theo thứ tự cũ→mới, có thể bắt đầu bằng assistant. Không lấy 1 hoặc 3 cặp.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:13.077063+07:00",

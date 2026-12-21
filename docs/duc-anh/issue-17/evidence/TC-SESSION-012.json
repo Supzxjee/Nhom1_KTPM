@@ -7,7 +7,7 @@
   "steps": "Dùng Basic đúng, mở /, /docs, /openapi.json và danh mục, tạo phiên, chat rồi đọc lịch sử.",
   "expected": "Trang/docs/schema/danh mục 200, tạo phiên 201, chat và lịch sử 200 với đúng cặp tin. Kiểm tra tài khoản chung, không suy ra phân quyền cá nhân.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:14.437396+07:00",

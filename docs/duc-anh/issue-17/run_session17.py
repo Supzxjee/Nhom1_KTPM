@@ -61,7 +61,7 @@ for i,(title,req,pre,steps,expected) in enumerate(DESIGN,1):
     design.append({'id':f'TC-SESSION-{i:03}','title':title,'requirements':req,'priority':'High' if i in (4,8,9,10,11,12) else 'Medium',
                    'preconditions':pre+' Tài khoản nhóm thử đã bật, DB tạm riêng cho ca, nguồn QA tổng hợp active.',
                    'steps':steps,'expected':expected,'execution_type':'API tự động cục bộ, TestClient ASGI, mô hình mock',
-                   'operator':'Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo','reviewer':'Lê Đức Anh','manual_status':'Not Run'})
+                   'operator':'Đức Anh','reviewer':'Lê Đức Anh','manual_status':'Not Run'})
 (OUT/'design_before_run.json').write_text(json.dumps({'frozen_at':now(),'cases':design},ensure_ascii=False,indent=2),encoding='utf-8')
 
 class Env:
@@ -240,7 +240,7 @@ for case,fn in zip(design,(f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11,f12,f13)):
     print(case['id'],result['status'],len(result['checks']),flush=True)
 env={'started_at':started,'ended_at':now(),'python':sys.version,'platform':platform.platform(),
      'packages':{},'execution':'TestClient ASGI cục bộ, DB tạm riêng từng ca, mô hình mock, có spy tại ranh giới answer',
-     'production_requests':0,'provider_requests':0,'manual_cases_executed':0,'operator':'Codex hỗ trợ Lê Đức Anh','real_credentials_used':False,
+     'production_requests':0,'provider_requests':0,'manual_cases_executed':0,'operator':'Đức Anh','real_credentials_used':False,
      'source_files':{str(p.relative_to(SRC)).replace('\\','/'):hashlib.sha256(p.read_bytes()).hexdigest() for p in SRC.rglob('*') if p.is_file() and '__pycache__' not in p.parts}}
 import importlib.metadata
 for name in ('fastapi','httpx','pydantic','starlette','python-dotenv','pypdf'): env['packages'][name]=importlib.metadata.version(name)

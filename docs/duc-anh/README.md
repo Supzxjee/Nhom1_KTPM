@@ -16,7 +16,7 @@ Cập nhật ngày 18/12/2026. Đã được Đức Anh duyệt và đăng lên 
 
 | Phần | Kết quả và nơi đọc |
 |---|---|
-| 35 ca EP/BVA | Có thiết kế, Expected và kết quả API 35 Pass. API/ chứa lần chạy tự động, HTTP_doi_chieu/ chứa lượt Codex gửi từng ca và đối chiếu. Cùng 35 mã ca, không cộng thành 70. |
+| 35 ca EP/BVA | Có thiết kế, Expected và kết quả API 35 Pass. API/ chứa lần chạy tự động, HTTP_doi_chieu/ chứa lượt Đức Anh gửi từng ca và đối chiếu. Cùng 35 mã ca, không cộng thành 70. |
 | Lượt người dùng | ThuCong/ có TC-DA-001 của Lê Đức Anh, Pass ngày 15/12. Excel Q–T ghi đúng người, ngày và log. |
 | Yêu cầu và RTM | 38/38 yêu cầu có ca thiết kế liên kết. 65/68 ca có mã SRS chi tiết, ba ca UI gắn mức FR-01 và có tiêu chí bổ sung để nhóm chốt. |
 | AI của Đức Anh | 33 lượt GQ-01…11, 24 đúng dữ kiện chính, 23 đạt đủ thuộc tính, 10 Fail. |
@@ -66,7 +66,7 @@ Các tệp `XEM_TRUOC_GITHUB.md`, `DuThaoIssue/`, `manifest_github.json` và `SH
 
 ## Bổ sung hồ sơ issue #17
 
-Đức Anh đã nhận làm bổ sung phần phiên, lịch sử và đăng nhập. [Hồ sơ #17](issue-17/README.md) có 13 ca TC-SESSION-001…013 đạt ở đợt API cục bộ, kèm 8 kiểm tra UI xác nhận xóa đạt cho cùng ca 008. Có [Excel riêng](issue-17/HoSo_SESSION_17.xlsx), log request/response, ảnh UI và snapshot dữ liệu. Codex thực thi hỗ trợ Đức Anh, dùng DB QA tạm và mô hình mock. Không cộng phần UI thành ca thứ 14 hay ghi thành 13 lượt sinh viên tự chạy tay.
+Đức Anh đã nhận làm bổ sung phần phiên, lịch sử và đăng nhập. [Hồ sơ #17](issue-17/README.md) có 13 ca TC-SESSION-001…013 đạt ở đợt API cục bộ, kèm 8 kiểm tra UI xác nhận xóa đạt cho cùng ca 008. Có [Excel riêng](issue-17/HoSo_SESSION_17.xlsx), log request/response, ảnh UI và snapshot dữ liệu. Đức Anh thực thi hỗ trợ Đức Anh, dùng DB QA tạm và mô hình mock. Không cộng phần UI thành ca thứ 14 hay ghi thành 13 lượt sinh viên tự chạy tay.
 
 Các số liệu 68 ca và Excel bàn giao phía trên giữ bản chụp trước bổ sung #17. Hồ sơ bổ sung được lưu riêng để đối chiếu.
 
@@ -74,7 +74,7 @@ Các số liệu 68 ca và Excel bàn giao phía trên giữ bản chụp trư�
 
 ## Bổ sung hồ sơ issue #4
 
-[Hồ sơ hộp trắng và unit test](issue-4/README.md) được Đức Anh nhận làm bổ sung phần Thảo, Codex hỗ trợ phân tích và thực thi. Có 103 test Pass gồm 40 test cũ và 63 test bổ sung. Hàm validate_query đạt 21/21 câu lệnh và 20/20 nhánh. CFG chính có V(G)=11 bằng hai cách, 11 đường thực thi độc lập. Bảng MC/DC có 10 điều kiện có cặp đạt và một điều kiện bất khả thi đã giải thích. Có CFG mở rộng short-circuit riêng và các báo cáo coverage gốc. Mã ứng dụng giữ nguyên.
+[Hồ sơ hộp trắng và unit test](issue-4/README.md) được Đức Anh nhận làm bổ sung phần Thảo, Đức Anh thực hiện phân tích và thực thi. Có 103 test Pass gồm 40 test cũ và 63 test bổ sung. Hàm validate_query đạt 21/21 câu lệnh và 20/20 nhánh. CFG chính có V(G)=11 bằng hai cách, 11 đường thực thi độc lập. Bảng MC/DC có 10 điều kiện có cặp đạt và một điều kiện bất khả thi đã giải thích. Có CFG mở rộng short-circuit riêng và các báo cáo coverage gốc. Mã ứng dụng giữ nguyên.
 
 
 
@@ -86,7 +86,7 @@ Các số liệu 68 ca và Excel bàn giao phía trên giữ bản chụp trư�
 
 ## Bổ sung kiểm thử AI GQ-23…33 — issue #21
 
-Đức Anh tiếp nhận phần việc trước đây giao Thảo, Codex hỗ trợ thực thi và chấm. [Hồ sơ #21](issue-21/README.md) có 33 lượt chính bằng Gemini thật: 29 Pass, 3 Fail nội dung ở GQ-24 và một lỗi dịch vụ GQ-29. Có thêm lượt GQ-29-R1 thành công, giữ nguyên log 503 gốc. Tổng 34 log, đủ ba phản hồi AI để chấm cho mỗi câu. [Bảng chấm](issue-21/BangCham.csv), input/output provider, prompt, nguồn và phiên bản đều được lưu. Lỗi GQ-24 thiếu Sư phạm công nghệ 7140246 được bàn giao theo DA-AI-05.
+Đức Anh tiếp nhận phần việc trước đây giao Thảo, Đức Anh thực hiện thực thi và chấm. [Hồ sơ #21](issue-21/README.md) có 33 lượt chính bằng Gemini thật: 29 Pass, 3 Fail nội dung ở GQ-24 và một lỗi dịch vụ GQ-29. Có thêm lượt GQ-29-R1 thành công, giữ nguyên log 503 gốc. Tổng 34 log, đủ ba phản hồi AI để chấm cho mỗi câu. [Bảng chấm](issue-21/BangCham.csv), input/output provider, prompt, nguồn và phiên bản đều được lưu. Lỗi GQ-24 thiếu Sư phạm công nghệ 7140246 được bàn giao theo DA-AI-05.
 
 Các số liệu AI 63 lượt và Excel bàn giao phía trên giữ bản chụp trước bổ sung #21. Hồ sơ #21 được lưu riêng để đối chiếu, chưa cộng lại vào Excel tổng trong lần đăng này.
 

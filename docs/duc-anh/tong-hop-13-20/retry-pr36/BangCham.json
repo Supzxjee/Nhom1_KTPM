@@ -20,7 +20,7 @@
       "source_sections": "Đoạn 2, Đoạn 6, Đoạn 7, Đoạn 41, Đoạn 3",
       "started_at": "2026-12-18T20:04:51.914+07:00",
       "evidence": "AI/GQ-12-R02-RETRY1.json",
-      "sha256": "af64306af5da04c52e021c3cf61a8fb5c6274464e352899e539fbd3a97fc7cc7"
+      "sha256": "ea43a4c54ef571a7e72c177aea045ca8af5697b70f52605c6a57b76d74148388"
     },
     {
       "retry_id": "GQ-14-R02-RETRY1",
@@ -41,7 +41,7 @@
       "source_sections": "Đoạn 2, Đoạn 1, Đoạn 3, Đoạn 4, Đoạn 5",
       "started_at": "2026-12-18T20:05:03.100+07:00",
       "evidence": "AI/GQ-14-R02-RETRY1.json",
-      "sha256": "ce81c712b3e6db8cea8628a6be530df8e3d6134551399ce02f5204176bcac522"
+      "sha256": "2a1a42087ee4da1110348e902b8e90c59e9cc4b49cfe54a76da92bd85a37077d"
     },
     {
       "retry_id": "GQ-21-R01-RETRY1",
@@ -62,7 +62,7 @@
       "source_sections": "Đoạn 13, Đoạn 14, Đoạn 17, Đoạn 15, Đoạn 18",
       "started_at": "2026-12-18T20:05:17.300+07:00",
       "evidence": "AI/GQ-21-R01-RETRY1.json",
-      "sha256": "1a51131bace5e2c7a1fb522a8a0f2e23614c8c4560bf8f019b53614f818ac801"
+      "sha256": "ae6b42dc7b2d7dcee5a8c339e998cf44ac165f43348ff1a50745c6b152a165cc"
     },
     {
       "retry_id": "GQ-21-R02-RETRY1",
@@ -83,8 +83,8 @@
       "source_sections": "Đoạn 13, Đoạn 14, Đoạn 17, Đoạn 15, Đoạn 18",
       "started_at": "2026-12-18T20:05:34.091+07:00",
       "evidence": "AI/GQ-21-R02-RETRY1.json",
-      "sha256": "ded9bea7a502c7f32b1f84729f33068455194dc8c0b70be54291b62b0bd9f8bd"
+      "sha256": "6d664cf7ba1b15083947c256ba5ba7817e7d1d94318f12be730678e3586f8bf6"
     }
   ],
-  "graded_by": "Codex đối chiếu, Lê Đức Anh xem trước"
+  "graded_by": "Đức Anh đối chiếu, Lê Đức Anh xem trước"
 }

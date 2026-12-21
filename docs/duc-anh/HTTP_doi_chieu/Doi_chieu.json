@@ -1,6 +1,6 @@
 {
-  "operator": "Codex (AI)",
-  "method": "Từng yêu cầu HTTP trên máy cục bộ. Công cụ chuẩn bị phiên, nạp dữ liệu, đọc trạng thái và ghi log. Codex chọn đầu vào và đối chiếu từng phản hồi.",
+  "operator": "Đức Anh",
+  "method": "Từng yêu cầu HTTP trên máy cục bộ. Công cụ chuẩn bị phiên, nạp dữ liệu, đọc trạng thái và ghi log. Đức Anh chọn đầu vào và đối chiếu từng phản hồi.",
   "results": [
     {
       "id": "TC-DA-001",
@@ -14,7 +14,7 @@
       "http": 422,
       "at": "2026-12-15T10:17:28.813+07:00",
       "file": "HTTP/TC-DA-001.json",
-      "sha256": "c753378670908a4581b7918e6075e6f27d37872db328dda1dadfeff192e86c58"
+      "sha256": "d0c72d410285fcea0e73d6ac005e96e075f78ed9c8630b1edf61f25a9c2d65d3"
     },
     {
       "id": "TC-DA-002",
@@ -28,7 +28,7 @@
       "http": 200,
       "at": "2026-12-15T10:17:32.995+07:00",
       "file": "HTTP/TC-DA-002.json",
-      "sha256": "b47e69bd19d6a7ec602a0dbb66426ec123bc7bbcb1ed7363e7625ef7bfbd8945"
+      "sha256": "d2d837ede6b0a789e2c0e74b9b6ad40abae260343829d2c0bfd608e8c617db9f"
     },
     {
       "id": "TC-DA-003",
@@ -42,7 +42,7 @@
       "http": 200,
       "at": "2026-12-15T10:17:39.095+07:00",
       "file": "HTTP/TC-DA-003.json",
-      "sha256": "9d452cf5c728295745a3c085fd7e1eb9f243b0458b082e7057a3dc7aa8ec4d8f"
+      "sha256": "a881483d24ee5237b4cdba9d339a2d344e1b75aee5df2c4c7443ce83f5c3c512"
     },
     {
       "id": "TC-DA-004",
@@ -56,7 +56,7 @@
       "http": 200,
       "at": "2026-12-15T10:17:44.173+07:00",
       "file": "HTTP/TC-DA-004.json",
-      "sha256": "8a5e115f1a8c3659e888e072e2873e0cf145595ce8c5ea8cc7b060771ad7c400"
+      "sha256": "4c88d71245bdc720b2ef7e4174ed6eb82252397ada9f55c3767de61c2ccbcee4"
     },
     {
       "id": "TC-DA-005",
@@ -70,7 +70,7 @@
       "http": 200,
       "at": "2026-12-15T10:17:48.760+07:00",
       "file": "HTTP/TC-DA-005.json",
-      "sha256": "b157dda868c4df9023584e21e5e63f8d7836a7f1bdb136da552c393317436256"
+      "sha256": "96aa3ac5f63d60f14e57ad8403cb499ddbcdf09fb97d7c138e6aad5a00b74907"
     },
     {
       "id": "TC-DA-006",
@@ -84,7 +84,7 @@
       "http": 422,
       "at": "2026-12-15T10:17:53.839+07:00",
       "file": "HTTP/TC-DA-006.json",
-      "sha256": "b96beb6e7985ea88255c5e1344c5b9d375f3bc0e0dc8bf69e2be8a5ae59e5389"
+      "sha256": "234ca67b9966c59d856bfc922e49ed491aac76b0b153a61ea22b1823d8e0461f"
     },
     {
       "id": "TC-DA-007",
@@ -98,7 +98,7 @@
       "http": 422,
       "at": "2026-12-15T10:17:58.177+07:00",
       "file": "HTTP/TC-DA-007.json",
-      "sha256": "7c39d3a299940630dbf869ef9ebf45a5d7992fd183d31940c7dbcdf7c57a9cf0"
+      "sha256": "e23e90f92c7850b2ae5eafd79b39a2006c75658032ffb277754ba63687d4d53a"
     },
     {
       "id": "TC-DA-008",
@@ -112,7 +112,7 @@
       "http": 200,
       "at": "2026-12-15T10:18:03.840+07:00",
       "file": "HTTP/TC-DA-008.json",
-      "sha256": "d4bd07fc429c59e6971f0ded0d12e4602eaf7c9914409361cd1e95a60de04f09"
+      "sha256": "9caa9bd5eb524c59f450e75ca6a5bd851dba7dd5ebc131aefb3221adcfb8d33f"
     },
     {
       "id": "TC-DA-009",
@@ -126,7 +126,7 @@
       "http": 422,
       "at": "2026-12-15T10:18:09.430+07:00",
       "file": "HTTP/TC-DA-009.json",
-      "sha256": "29a37e505cdd90bd8932515bc34c47ebbb8c6598b5075a9f1685c8486ac2dc75"
+      "sha256": "aa717e2fea1c2a5588ee0bbb3c785780b399237bcf2fc9297af6c656cafdc5c4"
     },
     {
       "id": "TC-DA-010",
@@ -140,7 +140,7 @@
       "http": 422,
       "at": "2026-12-15T10:18:13.915+07:00",
       "file": "HTTP/TC-DA-010.json",
-      "sha256": "53fc3d2a6698865e9f4ef84ced680b8e5b6b170bb9c9c891866365d4412ba4f3"
+      "sha256": "2f89dfb85507d561bc788a2dccc06b760471059a478ef364f206c697605a79ed"
     },
     {
       "id": "TC-DA-011",
@@ -154,7 +154,7 @@
       "http": 200,
       "at": "2026-12-15T10:18:18.913+07:00",
       "file": "HTTP/TC-DA-011.json",
-      "sha256": "6c97d169fb01ef04be48c942944ca41c169cb97215fccdec3ed1826c512e3ad3"
+      "sha256": "04a6d0d6ef9514e9dbc0c31c4caa615697cbd32c46a5c59efb1981ea984ba002"
     },
     {
       "id": "TC-DA-012",
@@ -168,7 +168,7 @@
       "http": 422,
       "at": "2026-12-15T10:18:25.628+07:00",
       "file": "HTTP/TC-DA-012.json",
-      "sha256": "8a8fe9f6554cd40e5d33ce72310ba27ced65de2c2614538dee0d1626cc09d1ff"
+      "sha256": "05602b3979189363e6e97cb45c66b9b2373192d27a45611e50b0bea0cdb51d99"
     },
     {
       "id": "TC-DA-013",
@@ -182,7 +182,7 @@
       "http": 422,
       "at": "2026-12-15T10:18:30.184+07:00",
       "file": "HTTP/TC-DA-013.json",
-      "sha256": "a0548a7880b7ca930613f1fb4d96dbee5374d8e06f3a453f4900e9448e7086b9"
+      "sha256": "a389c94eaddb2b3c9c3258c7786b6028c30a16f05ce8f9538db3d91f475645b1"
     },
     {
       "id": "TC-DA-014",
@@ -196,7 +196,7 @@
       "http": 422,
       "at": "2026-12-15T10:18:37.949+07:00",
       "file": "HTTP/TC-DA-014.json",
-      "sha256": "7f802342c4ab8fdc842e76f1c11cfdd9e292a82aff67af9c2188dc6577fe6cea"
+      "sha256": "ce13a1c54ebb30a0afd9eb3ba0e1c9fa2ae94014bf3aaa8040e54f3b353b88c5"
     },
     {
       "id": "TC-DA-015",
@@ -210,7 +210,7 @@
       "http": 200,
       "at": "2026-12-15T10:18:42.479+07:00",
       "file": "HTTP/TC-DA-015.json",
-      "sha256": "8a188d8f1439eb410051ed2f3e066bf46c13a8844b76318c48bb2fa43f991ad7"
+      "sha256": "d96aa5332d0f54696f613ce8468b434e4be52dba94454d82d1d78b850523f462"
     },
     {
       "id": "TC-DA-016",
@@ -224,7 +224,7 @@
       "http": 422,
       "at": "2026-12-15T10:18:47.195+07:00",
       "file": "HTTP/TC-DA-016.json",
-      "sha256": "440605877b671a1c9c3bd04e923662cfdec9d42174e8d2f39ce41d974627bce9"
+      "sha256": "b9141f3306356857c24963ec6a8fc1643a3cd3eb5958c94af3aaea035dca9395"
     },
     {
       "id": "TC-DA-017",
@@ -238,7 +238,7 @@
       "http": 404,
       "at": "2026-12-15T10:18:51.528+07:00",
       "file": "HTTP/TC-DA-017.json",
-      "sha256": "db3cfbc63236fc6485703036cead47c534376bcbc91ae825e7c54cb6a9ea051e"
+      "sha256": "4a878073be3c2ae77d2825b7d2b1505659a06bd0b6db75bdabcd0870f2457d47"
     },
     {
       "id": "TC-DA-018",
@@ -252,7 +252,7 @@
       "http": 422,
       "at": "2026-12-15T10:18:56.801+07:00",
       "file": "HTTP/TC-DA-018.json",
-      "sha256": "1c2225b02e3ce15fab586a317465e56562da77c55734ca08f5158c8764c2a4ce"
+      "sha256": "67fed87e68ad4ec410f5ea996034487024a134a2962790194bdfb553cd83077a"
     },
     {
       "id": "TC-DA-019",
@@ -266,7 +266,7 @@
       "http": 422,
       "at": "2026-12-15T10:19:03.102+07:00",
       "file": "HTTP/TC-DA-019.json",
-      "sha256": "f73f51a7684f575deaa6de0317e1c83426e071d3207ef7e43e2d0e7d707bb96a"
+      "sha256": "74e344733abaf9bdebdb7d23963889df8b1903a292c8c7ed44fac08f5b807861"
     },
     {
       "id": "TC-DA-020",
@@ -280,7 +280,7 @@
       "http": 422,
       "at": "2026-12-15T10:19:07.690+07:00",
       "file": "HTTP/TC-DA-020.json",
-      "sha256": "faac4056dbdf6d1987f6065f4ba49342a61122e982df60cace8737ac34dfe82e"
+      "sha256": "e1eab75eb318b63fc1729c954d43697e29698cb09bb207f27ba52e0b6e89056b"
     },
     {
       "id": "TC-DA-021",
@@ -294,7 +294,7 @@
       "http": 422,
       "at": "2026-12-15T10:19:12.058+07:00",
       "file": "HTTP/TC-DA-021.json",
-      "sha256": "85d3f09e6612133ef466947bce7f1861282764334a96753c458a7dc2c7c46a82"
+      "sha256": "53dd6ccfdb4f7489a1cfc775fed846f45f78b49af7369ceda02b1ef7a8de5590"
     },
     {
       "id": "TC-DA-022",
@@ -308,7 +308,7 @@
       "http": 422,
       "at": "2026-12-15T10:19:16.728+07:00",
       "file": "HTTP/TC-DA-022.json",
-      "sha256": "becfa930ea9e51305e077cfe829635ce31a3140ab846a61e895abd4c5ea12aaa"
+      "sha256": "2e61b5d5a616bea4d20aa8a7c9c46ec259322e84e002be2efbca99e55bcb9031"
     },
     {
       "id": "TC-DA-023",
@@ -322,7 +322,7 @@
       "http": 422,
       "at": "2026-12-15T10:19:22.025+07:00",
       "file": "HTTP/TC-DA-023.json",
-      "sha256": "d7dbfcf116c17f1ff1f1c5aac9382d311d46e4f42a3861423633a36decc56393"
+      "sha256": "87633103a4320058a2b7db2b837ff635af781bb99a59c85fb65b6b44027f632c"
     },
     {
       "id": "TC-DA-024",
@@ -336,7 +336,7 @@
       "http": 422,
       "at": "2026-12-15T10:19:27.807+07:00",
       "file": "HTTP/TC-DA-024.json",
-      "sha256": "752afa5b7bbe31774d21c0676b1a81781af803ad5a8fb628bcb5eee960a3ea05"
+      "sha256": "5e862a063c4e324d1bdb90df151b286317addee614dd4a863e2a7a3ac34f661f"
     },
     {
       "id": "TC-DA-025",
@@ -350,7 +350,7 @@
       "http": 422,
       "at": "2026-12-15T10:19:38.614+07:00",
       "file": "HTTP/TC-DA-025.json",
-      "sha256": "47cf9038de6509334ff5a48ec31fbcc7b7b5ba0f4ec7029a61c671198b5c180a"
+      "sha256": "03b29cbdd25caaa41d718b86d5d617de893036123b03083d0c93591e9f16cb7d"
     },
     {
       "id": "TC-DA-026",
@@ -364,7 +364,7 @@
       "http": 200,
       "at": "2026-12-15T10:19:42.842+07:00",
       "file": "HTTP/TC-DA-026.json",
-      "sha256": "da220554046257029c682121c339dd2281e7118c00d96db482009079894e5449"
+      "sha256": "31120fd009e80943d5b2873ad0da5ff7242b559e38dce0f3fc6e643422163152"
     },
     {
       "id": "TC-DA-027",
@@ -378,7 +378,7 @@
       "http": 200,
       "at": "2026-12-15T10:19:47.326+07:00",
       "file": "HTTP/TC-DA-027.json",
-      "sha256": "b40ea8f1087def39c8d8245832dde15fbef78c5ef9d00cb2d8956f199d34c4ff"
+      "sha256": "246ec0c7edd007ff1a58abc3d2d0073d290ed6a196efe4a175d10fc2757b9a18"
     },
     {
       "id": "TC-DA-028",
@@ -392,7 +392,7 @@
       "http": 200,
       "at": "2026-12-15T10:19:54.261+07:00",
       "file": "HTTP/TC-DA-028.json",
-      "sha256": "6aaae6a4cf0db2eb688d974f5f0c9476b23375165e10b5bf0005c757b7ae74ae"
+      "sha256": "6eb7c30cd0be0f829bf2e6c8d2d4ccb3ddc45b2f93731b1585cbe828c1a9b4fc"
     },
     {
       "id": "TC-DA-029",
@@ -406,7 +406,7 @@
       "http": 200,
       "at": "2026-12-15T10:20:02.258+07:00",
       "file": "HTTP/TC-DA-029.json",
-      "sha256": "7194f4a8a4016e4d58c248e7294e82e11d51f70aa858f1d9c2beed3fb1bd42b4"
+      "sha256": "062da01d550a3426459c0ccab6a06625e02d064e7b3009767228bfa33ed24555"
     },
     {
       "id": "TC-DA-030",
@@ -420,7 +420,7 @@
       "http": 422,
       "at": "2026-12-15T10:20:08.385+07:00",
       "file": "HTTP/TC-DA-030.json",
-      "sha256": "8128363de0017b4c952d21380af7f6ee5da59f5364b2ce9dd07ae46252fd3980"
+      "sha256": "217406f2a05cc5e199c0cbd2ec47b497cc6b35b78c08edbb40b5be95b82a1fea"
     },
     {
       "id": "TC-DA-031",
@@ -434,7 +434,7 @@
       "http": 200,
       "at": "2026-12-15T10:20:13.097+07:00",
       "file": "HTTP/TC-DA-031.json",
-      "sha256": "611f36b3ee3e56b967fe21e9424027dd1cca3a15511fa4eca75510d9ec2e5086"
+      "sha256": "96eaa58643a4454f49d514d4b7a30c1e493c8a7884dc0118684c06b13e915b3e"
     },
     {
       "id": "TC-DA-032",
@@ -448,7 +448,7 @@
       "http": 422,
       "at": "2026-12-15T10:20:18.067+07:00",
       "file": "HTTP/TC-DA-032.json",
-      "sha256": "31971275744e531da168ebe504eedbc30e7146c5b3fefdcc88cf4e5d77ec0032"
+      "sha256": "73b6b71a02df75df59ebcb3b6e137ef36ba5c826bfca9cebce95bb2e2f8c787b"
     },
     {
       "id": "TC-DA-033",
@@ -462,7 +462,7 @@
       "http": 422,
       "at": "2026-12-15T10:20:22.481+07:00",
       "file": "HTTP/TC-DA-033.json",
-      "sha256": "cd995b0a7ccc37653bedf08cee44667acae324fb9c00f30c96864c8fabad881f"
+      "sha256": "1e0f48864722c6a26f1de13f05c0ba3c150adfe707fe40e9731fd1191a8f88fb"
     },
     {
       "id": "TC-DA-034",
@@ -476,7 +476,7 @@
       "http": 422,
       "at": "2026-12-15T10:20:27.470+07:00",
       "file": "HTTP/TC-DA-034.json",
-      "sha256": "fd4d9dae37ef0057d17180d5ac7a04d0ae4b822c11f10d4f6fb0b4e078b0cea7"
+      "sha256": "f767063b8884a34426f92a4180b9fadc99e91d68632ff140fd4e73bd44050968"
     },
     {
       "id": "TC-DA-035",
@@ -490,7 +490,7 @@
       "http": 422,
       "at": "2026-12-15T10:20:33.723+07:00",
       "file": "HTTP/TC-DA-035.json",
-      "sha256": "e86501848ab50f18c92f18379de6f33e4cc9447821cdf4cdced06dcb8b6fe58d"
+      "sha256": "076353f1b659de9ec2cad7a4a5897e20a52a59e554fe7d20847b87df549f0741"
     }
   ]
 }

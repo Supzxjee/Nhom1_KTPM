@@ -2,7 +2,7 @@
 
 ## #1
 
-Đã chuẩn bị bảng EP/BVA, 35 ca có Expected, kết quả API và minh chứng. 35/35 đạt ở môi trường QA cục bộ, mô hình giả lập. Có một lượt trực tiếp TC-DA-001 do Lê Đức Anh lưu ngày 15/12. Kết quả gửi từng ca do Codex được giữ riêng. Các lượt không có log người dùng không được ghi là người dùng đã tự chạy.
+Đã chuẩn bị bảng EP/BVA, 35 ca có Expected, kết quả API và minh chứng. 35/35 đạt ở môi trường QA cục bộ, mô hình giả lập. Có một lượt trực tiếp TC-DA-001 do Lê Đức Anh lưu ngày 15/12. Kết quả gửi từng ca do Đức Anh được giữ riêng. Các lượt không có log người dùng không được ghi là người dùng đã tự chạy.
 
 ## #13
 

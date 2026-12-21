@@ -1,6 +1,6 @@
 # [DA-AI-03] Câu trả lời dẫn Đoạn 20 ngoài ngữ cảnh và danh sách nguồn của lượt chạy
 
-**Người phát hiện và review bằng chứng** Codex hỗ trợ Lê Đức Anh.
+**Người phát hiện và review bằng chứng** Đức Anh.
 **Ngày phát hiện** 15/12/2026. **Ngày review lại** 18/12/2026.
 **Ca liên quan** GQ-03 lượt 1. **Yêu cầu** FR-01.03.
 **Severity** Medium. **Priority** High.

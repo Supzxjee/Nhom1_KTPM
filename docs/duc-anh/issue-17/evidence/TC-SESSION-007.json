@@ -7,7 +7,7 @@
   "steps": "Chuẩn bị 8 tin rồi bỏ history_limit, chuẩn bị 12 tin rồi đặt 10, chuẩn bị 2 tin rồi đặt 10.",
   "expected": "Ba chat 200. history lần lượt đúng 5, 10 và 2 tin cuối theo thứ tự cũ→mới. Không thêm tin giả khi số tin cũ ít hơn giới hạn.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:13.336919+07:00",

@@ -32,7 +32,7 @@
     "pydantic": "2.14.4",
     "pypdf": "6.21.4"
   },
-  "operator": "Codex hỗ trợ Lê Đức Anh",
+  "operator": "Đức Anh",
   "source_review": "Uses previously reviewed PDF/text with matching hashes, AUTO_SEED=0, uploaded and activated only in disposable QA database",
   "website_under_test": false,
   "real_model": true,

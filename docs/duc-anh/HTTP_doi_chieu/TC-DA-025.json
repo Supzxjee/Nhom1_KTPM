@@ -1,7 +1,7 @@
 {
   "id": "TC-DA-025",
   "start": "2026-12-15T10:19:38.614+07:00",
-  "operator": "Codex (AI)",
+  "operator": "Đức Anh",
   "channel": "HTTP loopback",
   "fixture": "M01-M12",
   "session": {

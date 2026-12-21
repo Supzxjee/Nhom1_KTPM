@@ -7,7 +7,7 @@
   "steps": "GET /health không đăng nhập và bằng header sai. Đối chiếu JSON với cấu hình thử.",
   "expected": "Cả hai trả 200, ok=true, llm_mode=mock, llm_configured=true. Không chứa giá trị mật khẩu/token hoặc trường khóa bí mật. Không đổi DB và không gọi answer.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:14.687244+07:00",

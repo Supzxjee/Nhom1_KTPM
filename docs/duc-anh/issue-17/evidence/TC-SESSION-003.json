@@ -7,7 +7,7 @@
   "steps": "Tạo phiên, gửi hai câu hỏi phân biệt, đọc lịch sử hai lần.",
   "expected": "Mỗi chat trả 200. Lịch sử gồm đúng 4 tin theo user→assistant→user→assistant, đúng nội dung, nguồn và document_version_id đã trả. Đọc lại giữ nguyên.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:12.548942+07:00",

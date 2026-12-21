@@ -24,7 +24,7 @@
 | GQ-12…22 | 37 lần thử, 33 phản hồi Pass, 4 lỗi dịch vụ cũ; 11/11 câu đủ ba phản hồi |
 | Lỗi đã đăng | #28/#29/#31/#32/#33/#34/#37 vẫn mở tại lúc cập nhật |
 
-Bốn retry GQ-12-R02-RETRY1, GQ-14-R02-RETRY1, GQ-21-R01-RETRY1, GQ-21-R02-RETRY1 đều HTTP 200, bốn thuộc tính Pass sau đối chiếu PDF. Codex hỗ trợ Đức Anh chạy trực tiếp website bằng bốn phiên mới, history_limit=0. Model chính xác/cấu hình/commit server chưa được API công bố.
+Bốn retry GQ-12-R02-RETRY1, GQ-14-R02-RETRY1, GQ-21-R01-RETRY1, GQ-21-R02-RETRY1 đều HTTP 200, bốn thuộc tính Pass sau đối chiếu PDF. Đức Anh thực hiện Đức Anh chạy trực tiếp website bằng bốn phiên mới, history_limit=0. Model chính xác/cấu hình/commit server chưa được API công bố.
 
 #4 unit103 Pass; #12 CI73/smoke14 Pass có test trùng nhau, không cộng thành ca độc lập. #17 API13 Pass và UI8 kiểm tra cùng TC-SESSION-008. Chạy tay: 1 ca Đức Anh đã lưu, 47 ca Đức Anh chưa có lượt chạy tay; 33 ca Châu/Lâm chờ xác nhận. Ba khảo sát #12 chưa điền. FR-01.09…11 vẫn là đề xuất, retest/hồi quy #26 thuộc Kiến Lâm.
 

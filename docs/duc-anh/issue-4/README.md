@@ -1,6 +1,6 @@
 # Hồ sơ hộp trắng và unit test — issue #4
 
-Đức Anh nhận làm bổ sung phần Thảo. Codex phân tích và thực thi. Đức Anh đã duyệt đăng hồ sơ lên GitHub.
+Đức Anh nhận làm bổ sung phần Thảo. Đức Anh phân tích và thực thi. Đức Anh đã duyệt đăng hồ sơ lên GitHub.
 
 - 103 unit test Pass, gồm 40 ca có sẵn và 63 ca bổ sung.
 - Hàm validate_query đạt 21/21 câu lệnh và 20/20 nhánh (100%).

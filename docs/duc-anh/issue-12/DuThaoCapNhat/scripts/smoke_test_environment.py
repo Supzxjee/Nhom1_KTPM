@@ -57,7 +57,7 @@ def main():
                 except subprocess.TimeoutExpired:proc.kill();proc.wait()
     result={'recorded_at':datetime.now(timezone.utc).isoformat(),'python':sys.version,'server':base,'checks':checks,'requests':requests,'error':error,
       'success':error is None and len(checks)==14 and all(c['passed'] for c in checks),'scope':'Loopback HTTP, disposable SQLite, synthetic source, LLM mock',
-      'production_requests':0,'provider_calls':0,'operator':'Codex hỗ trợ Lê Đức Anh','human_survey_minutes':0,'secret_values_logged':False}
+      'production_requests':0,'provider_calls':0,'operator':'Đức Anh','human_survey_minutes':0,'secret_values_logged':False}
     (out/'smoke-result.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps({'success':result['success'],'checks':len(checks),'error':error},ensure_ascii=True))
     return 0 if result['success'] else 1

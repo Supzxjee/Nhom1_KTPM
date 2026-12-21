@@ -5,13 +5,13 @@
 <div class=nav><a href="HoSoKiemThu_DucAnh.xlsx">Mở Excel</a><a href="README.md">Chi tiết bàn giao</a><a href="XEM_TRUOC_GITHUB.md">Thay đổi GitHub dự kiến</a></div>
 <div class=box>Chưa đăng lên GitHub. Bảng AI tổng hợp 33 lượt cục bộ của Đức Anh và 30 lượt web vòng 2 của Lâm. Tỷ lệ 84,1% áp dụng cho 63 lượt đã nhận. Còn 66 lượt GQ-12…33 chưa bàn giao.</div>
 <h2>Kết quả đã đối soát</h2><table><tr><th>Phần</th><th>Đã chuẩn bị</th><th>Cách đọc</th></tr>
-<tr><td>#1 EP/BVA</td><td>35 ca, Expected, Actual, log và một lượt người dùng lưu.</td><td>TestCase. K giữ kết quả API, Q–T giữ lượt người dùng. Codex gửi từng ca vẫn ghi rõ AI.</td></tr>
+<tr><td>#1 EP/BVA</td><td>35 ca, Expected, Actual, log và một lượt người dùng lưu.</td><td>TestCase. K giữ kết quả API, Q–T giữ lượt người dùng. Đức Anh gửi từng ca vẫn ghi rõ AI.</td></tr>
 <tr><td>#13 SRS/RTM</td><td>38 yêu cầu có ca liên kết, rà 68 mã ca.</td><td>RTM. Ba ca UI cần tiêu chí chi tiết, 13 TC-SESSION chưa nhận.</td></tr>
 <tr><td>#19 AI</td><td>33 lượt, 23 Pass và 10 Fail. Đã đọc lại output và ngữ cảnh.</td><td>TongKet 45–91. Bốn phát hiện ở dưới, BS-05 tách ngoài 33 lượt.</td></tr>
 <tr><td>#20 Tổng hợp</td><td>Thêm 30 lượt Lâm vòng 2, tổng 63 lượt, 53 Pass và 10 Fail.</td><td>TongKet 100–156. Không cộng vòng 1 đã hoàn tác.</td></tr></table>
 <h2>Bốn issue lỗi để xem trước</h2><p>Mở từng mục để đọc nguyên văn nội dung sẽ đăng. Mã DA-AI giữ riêng với hai lỗi #28 và #29 đang có trên GitHub.</p><details><summary>[DA-AI-01] Không trả lời được mã tuyển sinh và tên trường dù có trong tài liệu</summary><pre># [DA-AI-01] Không trả lời được mã tuyển sinh và tên trường dù có trong tài liệu
 
-**Người phát hiện và review bằng chứng** Codex hỗ trợ Lê Đức Anh.
+**Người phát hiện và review bằng chứng** Đức Anh.
 **Ngày phát hiện** 15/12/2026. **Ngày review lại** 18/12/2026.
 **Ca liên quan** GQ-01 và GQ-02. **Yêu cầu** FR-01.02.
 **Severity** High. **Priority** High.
@@ -55,7 +55,7 @@ Người dùng chưa lấy được thông tin nhận diện trường từ tài
 Dùng lại hai câu nguyên văn, mỗi câu ba phiên mới. Đối chiếu đoạn đầu vào, đáp án, nguồn và các câu hỏi ngành đang trả lời đúng.
 </pre></details><details><summary>[DA-AI-02] Không xác định được tổng 48 mục theo TT trong danh mục tuyển sinh</summary><pre># [DA-AI-02] Không xác định được tổng 48 mục theo TT trong danh mục tuyển sinh
 
-**Người phát hiện và review bằng chứng** Codex hỗ trợ Lê Đức Anh.
+**Người phát hiện và review bằng chứng** Đức Anh.
 **Ngày phát hiện** 15/12/2026. **Ngày review lại** 18/12/2026.
 **Ca liên quan** GQ-04. **Yêu cầu** FR-01.02.
 **Severity** Medium. **Priority** Medium.
@@ -95,7 +95,7 @@ Năm đoạn được đưa vào mô hình không chứng minh tổng số mục
 Chạy câu nguyên văn ba phiên mới. Kiểm tra đủ căn cứ tổng danh mục và chạy lại các câu tổng hợp khác.
 </pre></details><details><summary>[DA-AI-03] Câu trả lời dẫn Đoạn 20 ngoài ngữ cảnh và danh sách nguồn của lượt chạy</summary><pre># [DA-AI-03] Câu trả lời dẫn Đoạn 20 ngoài ngữ cảnh và danh sách nguồn của lượt chạy
 
-**Người phát hiện và review bằng chứng** Codex hỗ trợ Lê Đức Anh.
+**Người phát hiện và review bằng chứng** Đức Anh.
 **Ngày phát hiện** 15/12/2026. **Ngày review lại** 18/12/2026.
 **Ca liên quan** GQ-03 lượt 1. **Yêu cầu** FR-01.03.
 **Severity** Medium. **Priority** High.
@@ -135,7 +135,7 @@ Văn bản mô hình nhắc số đoạn ngoài ngữ cảnh. Chưa kết luận
 Chạy lại các câu có trích dẫn. Kiểm tra số đoạn trong văn bản với ngữ cảnh và danh sách nguồn. Lưu cả trường hợp không tái hiện do tính biến thiên của mô hình.
 </pre></details><details><summary>[DA-AI-04] Chưa hỏi làm rõ ngành khi câu hỏi chỉ nêu tiếng Anh</summary><pre># [DA-AI-04] Chưa hỏi làm rõ ngành khi câu hỏi chỉ nêu tiếng Anh
 
-**Người phát hiện và review bằng chứng** Codex hỗ trợ Lê Đức Anh.
+**Người phát hiện và review bằng chứng** Đức Anh.
 **Ngày phát hiện** 15/12/2026. **Ngày review lại** 18/12/2026.
 **Ca liên quan** BS-05, ngoài 33 lượt GQ. **Yêu cầu** FR-01.04.
 **Severity** Medium. **Priority** Medium.

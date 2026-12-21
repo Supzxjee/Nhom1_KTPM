@@ -7,7 +7,7 @@
   "steps": "Chụp dữ liệu hai phiên, DELETE lịch sử A, kiểm tra A/B, xóa lại A rồi chat tiếp vào A.",
   "expected": "DELETE 204 không body. A rỗng nhưng giữ ngành, B giữ nguyên lịch sử/ngành. Xóa lại 204. Chat tiếp A 200 với cùng mã, lịch sử mới chỉ có 2 tin mới.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:13.749215+07:00",

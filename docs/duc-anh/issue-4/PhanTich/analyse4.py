@@ -173,7 +173,7 @@ adot.append('}');(OUT/'CFG_short_circuit.dot').write_text('\n'.join(adot),encodi
 subprocess.run([DOT,'-Tsvg',str(OUT/'CFG_short_circuit.dot'),'-o',str(OUT/'CFG_short_circuit.svg')],check=True)
 environment={'recorded_at':datetime.now(timezone.utc).astimezone().isoformat(),'python':sys.version,'platform':platform.platform(),
  'packages':{name:importlib.metadata.version(name) for name in ('pytest','pytest-cov','coverage')},
- 'execution':'Local unit tests against frozen validators.py. No app server, database or model calls.','operator':'Codex hỗ trợ Lê Đức Anh','github_modified':False}
+ 'execution':'Local unit tests against frozen validators.py. No app server, database or model calls.','operator':'Đức Anh','github_modified':False}
 (OUT/'environment.json').write_text(json.dumps(environment,ensure_ascii=False,indent=2),encoding='utf-8')
 with (OUT/'UnitTest.csv').open('w',encoding='utf-8-sig',newline='') as f:
     writer=csv.writer(f);writer.writerow(['Mã','Nội dung','Yêu cầu','Input JSON','Expected field/code','Actual JSON','Kết quả','Đường CFG'])

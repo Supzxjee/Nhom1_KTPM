@@ -1,6 +1,6 @@
 # Mẫu khảo sát môi trường của 3 thành viên hiện tại — issue #12
 
-Phụ trách hỗ trợ môi trường và CI là Lê Đức Anh, tiếp nhận công việc trước đây giao Thảo theo cập nhật của nhóm. Ba thành viên hiện tại tự cài/chạy và khảo sát 30–45 phút, rồi điền phần của mình. Các ô để trống là chưa có dữ liệu. Lượt smoke test tự động của Codex được lưu riêng, không điền thay thời gian hay thao tác của thành viên.
+Phụ trách hỗ trợ môi trường và CI là Lê Đức Anh, tiếp nhận công việc trước đây giao Thảo theo cập nhật của nhóm. Ba thành viên hiện tại tự cài/chạy và khảo sát 30–45 phút, rồi điền phần của mình. Các ô để trống là chưa có dữ liệu. Lượt smoke test tự động của Đức Anh được lưu riêng, không điền thay thời gian hay thao tác của thành viên.
 
 Các mục nên thử gồm mở ứng dụng, tạo/chuyển phiên, gửi câu hỏi, xem nguồn, tra cứu/lưu ngành, xem/xóa lịch sử và một tình huống lỗi. Ghi điều đã thực hiện và quan sát được. Gặp lỗi có sẵn thì dẫn link để tránh lập trùng.
 

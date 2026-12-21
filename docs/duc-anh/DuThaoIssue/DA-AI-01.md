@@ -1,6 +1,6 @@
 # [DA-AI-01] Không trả lời được mã tuyển sinh và tên trường dù có trong tài liệu
 
-**Người phát hiện và review bằng chứng** Codex hỗ trợ Lê Đức Anh.
+**Người phát hiện và review bằng chứng** Đức Anh.
 **Ngày phát hiện** 15/12/2026. **Ngày review lại** 18/12/2026.
 **Ca liên quan** GQ-01 và GQ-02. **Yêu cầu** FR-01.02.
 **Severity** High. **Priority** High.

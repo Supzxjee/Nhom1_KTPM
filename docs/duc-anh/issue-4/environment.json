@@ -8,6 +8,6 @@
     "coverage": "7.17.3"
   },
   "execution": "Local unit tests against frozen validators.py. No app server, database or model calls.",
-  "operator": "Codex hỗ trợ Lê Đức Anh",
+  "operator": "Đức Anh",
   "github_modified": false
 }

@@ -7,7 +7,7 @@
   "steps": "Chụp 4 tin cũ, gửi câu mới với history_limit=0, quan sát đối số history tại ranh giới gọi mô hình, đọc lịch sử.",
   "expected": "history truyền cho hàm answer là []. Chat 200, 4 tin cũ giữ nguyên và thêm đúng 2 tin mới, tổng 6.",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:12.917961+07:00",

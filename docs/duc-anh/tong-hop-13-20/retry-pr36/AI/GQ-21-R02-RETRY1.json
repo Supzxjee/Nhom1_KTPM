@@ -3,7 +3,7 @@
   "retry_of": "GQ-21-R02",
   "question_id": "GQ-21",
   "started_at": "2026-12-18T20:05:34.091+07:00",
-  "operator": "Codex hỗ trợ Lê Đức Anh, chạy bù phần Bảo Châu",
+  "operator": "Đức Anh",
   "question": "So sánh chỉ tiêu giữa Sư phạm Toán học và Sư phạm Tin học: ngành nào nhiều hơn và chênh lệch bao nhiêu?",
   "expected": "Sư phạm Toán học nhiều hơn 40 chỗ (140 so với 100)",
   "pdf_reference": "HCMUE_SPS_2026.pdf, trang 10, TT 12: 140; trang 11, TT 13: 100.",

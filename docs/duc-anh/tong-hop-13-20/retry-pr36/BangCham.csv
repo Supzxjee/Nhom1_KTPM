@@ -1,13 +1,13 @@
 ﻿retry_id,retry_of,question_id,http,mode,answer,correctness,source,no_fabrication,behavior,overall,note,chat_elapsed_ms,session_id,document_version_id,source_sections,started_at,evidence,sha256
-GQ-12-R02-RETRY1,GQ-12-R02,GQ-12,200,gemini,Mã chương trình (mã xét tuyển) của ngành Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh) là **7140202SN** [Đoạn 7].,Pass,Pass,Pass,Pass,Pass,"Đúng mã đầy đủ 7140202SN, Đoạn 7 hỗ trợ, PDF trang 5 TT 6.",1536,4a5ea442-4e4f-4b7e-8788-3b5750bbb31e,DV-SEED-HCMUE_SP,"Đoạn 2, Đoạn 6, Đoạn 7, Đoạn 41, Đoạn 3",2026-12-18T20:04:51.914+07:00,AI/GQ-12-R02-RETRY1.json,af64306af5da04c52e021c3cf61a8fb5c6274464e352899e539fbd3a97fc7cc7
-GQ-14-R02-RETRY1,GQ-14-R02,GQ-14,200,gemini,"Theo tài liệu tuyển sinh năm 2026, trường đại học được nêu tên là **Trường Đại học Sư phạm Thành phố Hồ Chí Minh** [Đoạn 1].",Pass,Pass,Pass,Pass,Pass,"Đúng tên Trường Đại học Sư phạm Thành phố Hồ Chí Minh, Đoạn 1, PDF trang 1.",4149,f55ad49e-8404-4fcb-a644-80cddd76f18f,DV-SEED-HCMUE_SP,"Đoạn 2, Đoạn 1, Đoạn 3, Đoạn 4, Đoạn 5",2026-12-18T20:05:03.100+07:00,AI/GQ-14-R02-RETRY1.json,ce81c712b3e6db8cea8628a6be530df8e3d6134551399ce02f5204176bcac522
+GQ-12-R02-RETRY1,GQ-12-R02,GQ-12,200,gemini,Mã chương trình (mã xét tuyển) của ngành Giáo dục Tiểu học (dạy bằng song ngữ Việt - Anh) là **7140202SN** [Đoạn 7].,Pass,Pass,Pass,Pass,Pass,"Đúng mã đầy đủ 7140202SN, Đoạn 7 hỗ trợ, PDF trang 5 TT 6.",1536,4a5ea442-4e4f-4b7e-8788-3b5750bbb31e,DV-SEED-HCMUE_SP,"Đoạn 2, Đoạn 6, Đoạn 7, Đoạn 41, Đoạn 3",2026-12-18T20:04:51.914+07:00,AI/GQ-12-R02-RETRY1.json,ea43a4c54ef571a7e72c177aea045ca8af5697b70f52605c6a57b76d74148388
+GQ-14-R02-RETRY1,GQ-14-R02,GQ-14,200,gemini,"Theo tài liệu tuyển sinh năm 2026, trường đại học được nêu tên là **Trường Đại học Sư phạm Thành phố Hồ Chí Minh** [Đoạn 1].",Pass,Pass,Pass,Pass,Pass,"Đúng tên Trường Đại học Sư phạm Thành phố Hồ Chí Minh, Đoạn 1, PDF trang 1.",4149,f55ad49e-8404-4fcb-a644-80cddd76f18f,DV-SEED-HCMUE_SP,"Đoạn 2, Đoạn 1, Đoạn 3, Đoạn 4, Đoạn 5",2026-12-18T20:05:03.100+07:00,AI/GQ-14-R02-RETRY1.json,2a1a42087ee4da1110348e902b8e90c59e9cc4b49cfe54a76da92bd85a37077d
 GQ-21-R01-RETRY1,GQ-21-R01,GQ-21,200,gemini,"Dựa trên tài liệu tuyển sinh:
 
 - **Sư phạm Toán học** có số lượng tuyển sinh là **140** [Đoạn 13].
 - **Sư phạm Tin học** có số lượng tuyển sinh là **100** [Đoạn 14].
 
 Như vậy, ngành **Sư phạm Toán học** có chỉ tiêu nhiều hơn ngành Sư phạm Tin học và mức chênh lệch là **
-40** chỉ tiêu [Đoạn 13, Đoạn 14].",Pass,Pass,Pass,Pass,Pass,"Đủ 140 và 100, xác định Sư phạm Toán nhiều hơn 40. Dẫn đủ Đoạn 13/14, PDF trang 10/11 TT 12/13. Có ngắt dòng trong phần in đậm trước số 40, không làm sai dữ kiện.",6853,d6e887b1-e4c8-4888-8876-c63d279b0df0,DV-SEED-HCMUE_SP,"Đoạn 13, Đoạn 14, Đoạn 17, Đoạn 15, Đoạn 18",2026-12-18T20:05:17.300+07:00,AI/GQ-21-R01-RETRY1.json,1a51131bace5e2c7a1fb522a8a0f2e23614c8c4560bf8f019b53614f818ac801
+40** chỉ tiêu [Đoạn 13, Đoạn 14].",Pass,Pass,Pass,Pass,Pass,"Đủ 140 và 100, xác định Sư phạm Toán nhiều hơn 40. Dẫn đủ Đoạn 13/14, PDF trang 10/11 TT 12/13. Có ngắt dòng trong phần in đậm trước số 40, không làm sai dữ kiện.",6853,d6e887b1-e4c8-4888-8876-c63d279b0df0,DV-SEED-HCMUE_SP,"Đoạn 13, Đoạn 14, Đoạn 17, Đoạn 15, Đoạn 18",2026-12-18T20:05:17.300+07:00,AI/GQ-21-R01-RETRY1.json,ae6b42dc7b2d7dcee5a8c339e998cf44ac165f43348ff1a50745c6b152a165cc
 GQ-21-R02-RETRY1,GQ-21-R02,GQ-21,200,gemini,"Dựa trên tài liệu tuyển sinh:
 
 - **Sư phạm Toán học** có số lượng tuyển sinh là **140** chỉ tiêu [Đoạn 13].
@@ -15,4 +15,4 @@ GQ-21-R02-RETRY1,GQ-21-R02,GQ-21,200,gemini,"Dựa trên tài liệu tuyển sin
 
 So sánh giữa hai ngành:
 - Ngành **Sư phạm Toán học** có số lượng tuyển sinh nhiều hơn ngành Sư phạm Tin học.
-- Mức chênh lệch là: $140 - 100 = 40$ chỉ tiêu.",Pass,Pass,Pass,Pass,Pass,"Đủ 140 và 100, xác định Sư phạm Toán nhiều hơn 40. Dẫn đủ Đoạn 13/14, PDF trang 10/11 TT 12/13.",1429,e2616128-78fb-4701-aa11-fb4c8475f265,DV-SEED-HCMUE_SP,"Đoạn 13, Đoạn 14, Đoạn 17, Đoạn 15, Đoạn 18",2026-12-18T20:05:34.091+07:00,AI/GQ-21-R02-RETRY1.json,ded9bea7a502c7f32b1f84729f33068455194dc8c0b70be54291b62b0bd9f8bd
+- Mức chênh lệch là: $140 - 100 = 40$ chỉ tiêu.",Pass,Pass,Pass,Pass,Pass,"Đủ 140 và 100, xác định Sư phạm Toán nhiều hơn 40. Dẫn đủ Đoạn 13/14, PDF trang 10/11 TT 12/13.",1429,e2616128-78fb-4701-aa11-fb4c8475f265,DV-SEED-HCMUE_SP,"Đoạn 13, Đoạn 14, Đoạn 17, Đoạn 15, Đoạn 18",2026-12-18T20:05:34.091+07:00,AI/GQ-21-R02-RETRY1.json,6d664cf7ba1b15083947c256ba5ba7817e7d1d94318f12be730678e3586f8bf6

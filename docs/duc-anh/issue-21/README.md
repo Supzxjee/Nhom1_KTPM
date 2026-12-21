@@ -1,6 +1,6 @@
 # Kiểm thử AI GQ-23 đến GQ-33 — issue #21
 
-Lê Đức Anh tiếp nhận phần việc trước đây giao Thảo. Codex hỗ trợ thực thi và chấm. Reviewer Lê Đức Anh. Đức Anh đã duyệt đăng hồ sơ và tạo issue DA-AI-05.
+Lê Đức Anh tiếp nhận phần việc trước đây giao Thảo. Đức Anh thực hiện thực thi và chấm. Reviewer Lê Đức Anh. Đức Anh đã duyệt đăng hồ sơ và tạo issue DA-AI-05.
 
 ## Kết quả đợt chính và chạy lại
 

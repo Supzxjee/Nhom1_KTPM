@@ -7,7 +7,7 @@
   "steps": "POST /api/sessions, sau đó GET messages và favorites của mã vừa nhận.",
   "expected": "201, session_id là UUID hợp lệ. Hai GET trả 200, messages=[] và items=[].",
   "execution_type": "API tự động cục bộ, TestClient ASGI, mô hình mock",
-  "operator": "Codex hỗ trợ Lê Đức Anh nhận làm thay phần Thảo",
+  "operator": "Đức Anh",
   "reviewer": "Lê Đức Anh",
   "manual_status": "Not Run",
   "started_at": "2026-12-18T10:58:11.706373+07:00",

@@ -5,7 +5,7 @@
     {
       "path": "docs/duc-anh/tong-hop-13-20/HoSoKiemThu_TongHop_13_20.xlsx",
       "git_blob": "f64516c1ac04c9f6e52cb655cefb51aaec7e06dd",
-      "sha256": "26d67aa1b3dd2b4f60102979dac80645cbdad34d4df8723019bcde81dcc16d90"
+      "sha256": "1c30ddc98b99877a953bac354bb0b3554377c8c67ad53d83de25f1c01a8e3e4d"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/RTM_TongHop.csv",
@@ -20,42 +20,42 @@
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/AI/GQ-12-R02-RETRY1.json",
       "git_blob": "d5469d7707c5e655f75b4a01abbbb2ff8a6f218c",
-      "sha256": "af64306af5da04c52e021c3cf61a8fb5c6274464e352899e539fbd3a97fc7cc7"
+      "sha256": "ea43a4c54ef571a7e72c177aea045ca8af5697b70f52605c6a57b76d74148388"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/AI/GQ-14-R02-RETRY1.json",
       "git_blob": "a44ced8a327088e44d4b8e6fcd9b2c353e4885a9",
-      "sha256": "ce81c712b3e6db8cea8628a6be530df8e3d6134551399ce02f5204176bcac522"
+      "sha256": "2a1a42087ee4da1110348e902b8e90c59e9cc4b49cfe54a76da92bd85a37077d"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/AI/GQ-21-R01-RETRY1.json",
       "git_blob": "776b7ec0e9b0986a3f6d312d96457510982f5802",
-      "sha256": "1a51131bace5e2c7a1fb522a8a0f2e23614c8c4560bf8f019b53614f818ac801"
+      "sha256": "ae6b42dc7b2d7dcee5a8c339e998cf44ac165f43348ff1a50745c6b152a165cc"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/AI/GQ-21-R02-RETRY1.json",
       "git_blob": "f3bd4df48271c327490123340eb6e02e1c365426",
-      "sha256": "ded9bea7a502c7f32b1f84729f33068455194dc8c0b70be54291b62b0bd9f8bd"
+      "sha256": "6d664cf7ba1b15083947c256ba5ba7817e7d1d94318f12be730678e3586f8bf6"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/BangCham.csv",
       "git_blob": "79ba4dad25d37c0d7c57e3d2e303d24edd478d87",
-      "sha256": "4c297ddb24e2d297c506dfe5aeeebae4d2579252fbde061c17416987fe32f575"
+      "sha256": "9f527d7f31757d08422aa35c5820a39d945b02fc1e0f356f88e28a77510a996e"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/BangCham.json",
       "git_blob": "1cf5221318acb778b00058697f53433584036ff5",
-      "sha256": "53819452e1f9a743e66a4bcf6b05dd329372447355dc9519dcea26cbda46c7f4"
+      "sha256": "3a029d915e5ac8ca1fc9c46346ab90f9e1cf8f8a8d49d86079d6a88c17e143e6"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/KeHoach_TruocChay.json",
       "git_blob": "2aee3c74f2ec20e58c641f9a523ac006f5025aca",
-      "sha256": "56e012cb7d648bbec8f83c3c39d7dc2ab3668fefd6e48486d6096e121f52475c"
+      "sha256": "3e58ad5a086a0e56f1887b219265d06e7857def6ec65731e14b50e0c6c434599"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/KetQua_ChayBu_XemTruoc.md",
       "git_blob": "40a7db6a6fab09a1b9856be4e23ed660727a0929",
-      "sha256": "9cd077ac383b508e74ad79f3ecc2a6de2e0b2844fea5d2b7b633fc03e7f74a6c"
+      "sha256": "032043064a955bbd4b65610da241cb5cd82ee1abb50b9b2522280153c4c80169"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/LogCu_4Luot503/GQ-12-R02.md",
@@ -105,17 +105,17 @@
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/MoiTruong.json",
       "git_blob": "9465c443c71285132de520c8b3da1dc01a106bc0",
-      "sha256": "e52351a747fd62174d2b891119f99986c83dec6b513c76800455a18740e3981e"
+      "sha256": "8a0e7f7f159766db20e188c268835c7fa20458bedbb63e0a7450a35c5edb8b39"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/NhatKy_Chay.json",
       "git_blob": "61645c5abab9d522a32b82c0d9d988493d618ecb",
-      "sha256": "d83c602a7cc81a93a65bdacedadf2400dd58a25f490dd75cfbb514560d9767cb"
+      "sha256": "adde794de3217884cce790d8a2c17ac77b281b7f89d3049a45cdf2b6396e6b2e"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/SHA256.json",
       "git_blob": "b0e1dd38828e109d83114874a89223929e21f876",
-      "sha256": "c794b3e804d4308ae6fdbc79b34940d2622f9ae8a9947a3d2bb8dd6e5684677b"
+      "sha256": "c39f1e54e32ab96075ed2a1656244a602f87208acf09918106386e07daf654b6"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/TongKet.json",
