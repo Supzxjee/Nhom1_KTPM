@@ -7,9 +7,9 @@ Người thực hiện: Đức Anh. Đức Anh thiết kế và chạy kiểm th
 - 13 mã ca TC-SESSION-001…013, 13 Pass, 0 Fail.
 - 319 kiểm tra, 209 request ASGI gồm chuẩn bị và thực thi.
 - 37 lần gọi hàm answer ở chế độ mock, 0 lượt gọi nhà cung cấp AI.
-- 0 ca được ghi nhận là người dùng chạy tay. Đã bổ sung kiểm tra UI xác nhận trước khi xóa cho TC-SESSION-008, 8/8 kiểm tra đạt.
+- Đức Anh chạy tay 13/13 Pass trên hcmuehub.online bằng Microsoft Edge ngày 21/12/2026. Đã bổ sung kiểm tra UI xác nhận trước khi xóa cho TC-SESSION-008, 8/8 kiểm tra đạt.
 
-## Môi trường
+## Môi trường đợt API ngày 18/12/2026
 
 - Mã nguồn main tại `24139cd6a7cbaa47751ee00077fa74c6db61250d`, API 0.7.0.
 - SRS 1.2 bản làm việc tại cùng commit, bản sao `SRS_ThamChieu.md`.
@@ -52,6 +52,6 @@ TC-SESSION-008 được kiểm tra thêm trên giao diện bản mã cố địn
 
 Minh chứng `UI/result.json`, các ảnh JPG, snapshot DB trước/sau và nhật ký request. Cancel không phát sinh DELETE. OK phát sinh đúng một DELETE trả 204. Dữ liệu B và ngành của A giữ nguyên. Mã A tiếp tục dùng được sau xóa. `UI/environment.json` ghi cấu hình fixture loopback, mô hình mock, đăng nhập tắt. Không kiểm tra website đang triển khai trong lượt này.
 
-Phần thiết kế, thực thi API và kiểm tra UI xác nhận xóa của issue #17 đã có minh chứng để reviewer xem. Các lượt do Đức Anh thực hiện được ghi đúng người thực thi. Trạng thái issue được theo dõi riêng. Nếu yêu cầu nộp đủ 13 lượt do sinh viên tự chạy tay, cần bổ sung nhật ký đó riêng.
+Phần thiết kế, thực thi API và kiểm tra UI xác nhận xóa của issue #17 đã có minh chứng để reviewer xem. Các lượt do Đức Anh thực hiện được ghi đúng người thực thi. Trạng thái issue được theo dõi riêng. Chạy tay 13/13 Pass được ghi trong [kết quả ngày 21/12/2026](../ThuCong/KetQua_20261221.csv).
 
 

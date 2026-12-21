@@ -14,7 +14,7 @@
 
 | Thành viên | Số ca chức năng | Chạy tay đã xác nhận |
 |---|---:|---:|
-| Đức Anh | 48 | 1 |
+| Đức Anh | 48 | 48 |
 | Bảo Châu | 12 | Chờ xác nhận |
 | Kiến Lâm | 21 | Chờ xác nhận |
 

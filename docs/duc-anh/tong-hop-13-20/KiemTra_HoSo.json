@@ -3,8 +3,8 @@
     "B10": 81,
     "C10": 80,
     "D10": 1,
-    "D28": 1,
-    "G28": 47,
+    "D28": 48,
+    "G28": 0,
     "B142": 37,
     "C142": 33,
     "E142": 4,
@@ -24,12 +24,25 @@
     "B289": 5,
     "C289": 5,
     "D289": 0,
-    "E289": 0
+    "E289": 0,
+    "D24": 48,
+    "G24": 0,
+    "H28": 33
   },
   "errors": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
   "old_33_chau_rows": "Preserved",
-  "unrelated_sheets": "TestCase/BaoCaoLoi/RuiRo/UocLuong data, styles and link targets unchanged; relationship IDs may be regenerated",
+  "unrelated_sheets": "BaoCaoLoi/RuiRo/UocLuong preserved; automatic logs, original TC-DA-001 manual record and peer manual results preserved.",
   "mutation": "116/13 -> 115/14, retry Pass5 ->4, discarded",
   "ooxml": "No errors or duplicate/out-of-order worksheet elements",
-  "retry_links_checked": 8
+  "retry_links_checked": 8,
+  "manual_execution": {
+    "tester": "Đức Anh",
+    "date": "2026-12-21",
+    "environment": "https://hcmuehub.online/",
+    "browser": "Microsoft Edge",
+    "added_cases": 47,
+    "manual_total": 48,
+    "manual_pass": 48
+  },
+  "manual_summary_mutation": "48 Pass/0 Fail -> 47 Pass/1 Fail; discarded after verification."
 }

@@ -4,18 +4,18 @@
   "files": [
     {
       "path": "docs/duc-anh/tong-hop-13-20/HoSoKiemThu_TongHop_13_20.xlsx",
-      "git_blob": "f64516c1ac04c9f6e52cb655cefb51aaec7e06dd",
-      "sha256": "5e413b3b391bb895a42e448441fbe235e8d2cf3048dedb7ad1b17a93b7b7bdfe"
+      "git_blob": "f98246f146dacaf5310cece32dd438364c296e0b",
+      "sha256": "2307cc7c8c8b44071b4ff4c442bad9a37b6ac1bca5780efc1938ec6c88cabd55"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/RTM_TongHop.csv",
-      "git_blob": "b4f9f5df03c063376b7ccb7e72c23fcd7569d59c",
-      "sha256": "899a3b732aed2fd27fc67015bd77f3bf62250cfb181b89ffaea3b0f6e615c6c9"
+      "git_blob": "ef54b46c01cfb2d9b589b5e707321b8491dc4233",
+      "sha256": "45911656553fe260b577523b85aa190e0923352c5f3a051e39e904390947d43b"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/KiemTra_HoSo.json",
-      "git_blob": "c36dbf57f282c62c786b70f2f7fc947e333f2147",
-      "sha256": "11fecfbd3c56fdd63aa6eb6528f2d4f5b2be727c9e0bc58f6b2f1d160a4b61b0"
+      "git_blob": "e7fc5bf00f57197be09a91e504dd0d2bda124880",
+      "sha256": "db7c82e08f6b4d81d307790fbc6a85908e11d689a43f7bcc999c8b26caab3a05"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/AI/GQ-12-R02-RETRY1.json",
@@ -114,8 +114,8 @@
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/SHA256.json",
-      "git_blob": "b0e1dd38828e109d83114874a89223929e21f876",
-      "sha256": "c39f1e54e32ab96075ed2a1656244a602f87208acf09918106386e07daf654b6"
+      "git_blob": "79c2f25dbe0972f02e9b63d6d46e7c0da6c5cd67",
+      "sha256": "ad547842aa808e6c50fce4baad6048efea4c98d9cccd0da20d195afda0ff69b5"
     },
     {
       "path": "docs/duc-anh/tong-hop-13-20/retry-pr36/TongKet.json",
