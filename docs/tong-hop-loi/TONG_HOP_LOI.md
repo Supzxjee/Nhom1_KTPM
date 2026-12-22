@@ -22,7 +22,7 @@ Nguồn đã rà: GitHub Issues #1–#37, nhánh `main`, `Lam-Chau`, `feat/chat-
 | TH-05 | [#33](https://github.com/Supzxjee/Nhom1_KTPM/issues/33) | Câu trả lời dẫn Đoạn 20 nằm ngoài ngữ cảnh và danh sách nguồn | FR-01.03 | Medium / High | 1/3 lượt | Open | Lê Đức Anh | DA-AI-03 (Đức Anh) |
 | TH-06 | [#34](https://github.com/Supzxjee/Nhom1_KTPM/issues/34) | Không hỏi làm rõ ngành khi câu hỏi mơ hồ ("Ngành tiếng Anh tuyển bao nhiêu?") | FR-01.04 | Medium / Medium | 1/1 lượt quan sát | Open | Lê Đức Anh | DA-AI-04 (Đức Anh); gộp EXP-ISSUE-01 (Bảo Châu, mock) |
 | TH-07 | [#37](https://github.com/Supzxjee/Nhom1_KTPM/issues/37) | GQ-24 thiếu ngành Sư phạm công nghệ 7140246 trong danh sách chỉ tiêu 50 | FR-01.02 | Medium / Medium | 3/3 lượt | Open | Lê Đức Anh | DA-AI-05 (Đức Anh) |
-| TH-08 | Chưa tạo – bản nháp DuThaoIssue/BUG-03.md | Câu "chưa tìm thấy" có ký tự xuống dòng vẫn gắn 5 nguồn không hỗ trợ | FR-01.03, FR-01.05 | Medium / Medium | 1/60 lượt Gemini thật; 1/1 khi mô hình trả xuống dòng (retest có thay mô hình) | Open | Châu Kiến Lâm | BUG-03 (Kiến Lâm); gộp một phần EXP-ISSUE-05 (Bảo Châu, mock) |
+| TH-08 | Chưa tạo, bản nháp [DuThaoIssue/TH-08_BUG-03.md](DuThaoIssue/TH-08_BUG-03.md) | Câu "chưa tìm thấy" có ký tự xuống dòng vẫn gắn 5 nguồn không hỗ trợ | FR-01.03, FR-01.05 | Medium / Medium (P2) | 1/60 lượt Gemini thật; 1/1 khi mô hình trả xuống dòng (retest có thay mô hình) | Open | Châu Kiến Lâm | BUG-03 (Kiến Lâm); gộp một phần EXP-ISSUE-05 (Bảo Châu, mock) |
 
 Bước tái hiện, môi trường, Expected/Actual, minh chứng và kết quả retest của từng lỗi: sheet BaoCaoLoi (cột P–U).
 
