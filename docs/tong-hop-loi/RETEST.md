@@ -18,7 +18,7 @@ Cách chạy lại (thư mục gốc repo):
 |---|---|---|---|---|
 | RT-28 | TH-01 (#28) | uvicorn thật, 1 worker, LLM mock; 20 phiên × 12 yêu cầu lưu song song | 15/20 phiên lưu quá 5 ngành; số ngành lưu được 5–12 (lần chạy thử trước đó: 16/20) | Vẫn lỗi |
 | RT-29 | TH-02 (#29) | DB mới, không đặt `AUTO_SEED` | `DV-SEED-HCMUE_SP` = `active` ngay khi khởi động; chat trả 200 thay vì 503 | Vẫn lỗi |
-| RT-B03 | TH-08 (BUG-03) | Thay mô hình bằng hàm trả cố định, câu GQ-38 | Fallback có xuống dòng → citations Đoạn 2, 5, 11, 12, 18; fallback nguyên văn (đối chứng) → citations rỗng | Vẫn lỗi, nay tái hiện được 100 % |
+| RT-B03 | TH-08 (#38, BUG-03) | Thay mô hình bằng hàm trả cố định, câu GQ-38 | Fallback có xuống dòng → citations Đoạn 2, 5, 11, 12, 18; fallback nguyên văn (đối chứng) → citations rỗng | Vẫn lỗi, nay tái hiện được 100 % |
 | RT-31a | TH-03 (#31) | Retrieval của ứng dụng, câu GQ-01 | 5 đoạn: 14, 17, 15, 18, 13; đoạn chứa "Mã tuyển sinh: SPS" là Đoạn 2 | Vẫn lỗi (tầng truy xuất) |
 | RT-31b | TH-03 (#31) | Như trên, câu GQ-02 | 5 đoạn: 2, 5, 11, 12, 18; tên trường nằm ở Đoạn 1 | Vẫn lỗi (tầng truy xuất) |
 | RT-32 | TH-04 (#32) | Như trên, câu GQ-04 | Chỉ 5/50 đoạn vào ngữ cảnh; danh mục TT 1–48 trải nhiều đoạn | Vẫn lỗi (tầng truy xuất) |

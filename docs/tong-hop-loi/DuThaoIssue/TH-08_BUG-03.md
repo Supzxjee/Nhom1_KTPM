@@ -1,3 +1,5 @@
+> Đã đăng thành [issue #38](https://github.com/Supzxjee/Nhom1_KTPM/issues/38) ngày 22/12/2026. Tệp này giữ bản nội dung đã đăng.
+
 **Tiêu đề:** [BUG] Câu trả lời "chưa tìm thấy" có ký tự xuống dòng vẫn gắn 5 nguồn không hỗ trợ (FR-01.03)
 
 **Label:** `bug`, `severity:medium`, `priority:P2`

@@ -7,7 +7,7 @@ Nguồn đã rà: GitHub Issues #1–#37, nhánh `main`, `Lam-Chau`, `feat/chat-
 ## 1. Kết luận
 
 - **8 lỗi thật của chatbot**, cả 8 đang mở.
-- **Đạt mốc 7 lỗi** của nhóm 4 người: 7 lỗi đã có issue GitHub (#28, #29, #31, #32, #33, #34, #37), thêm TH-08 (BUG-03) đang chờ tạo issue.
+- **Đạt mốc 7 lỗi** của nhóm 4 người: cả 8 lỗi đã có issue GitHub (#28, #29, #31, #32, #33, #34, #37, #38). TH-08 (BUG-03) được đăng thành #38 ngày 22/12/2026.
 - Mức độ (thang của issue template): 0 Critical, 3 Major, 5 Medium, 0 Minor.
 - Việc sửa lỗi thuộc bên phát triển. Đến 21/12/2026 chưa lỗi nào có commit sửa, nên hồ sơ **không ghi kết quả sau sửa** và chưa đóng issue nào. Retest ngày 20/12 xác nhận các lỗi chạy lại được không cần AI thật đều **vẫn tái hiện** – xem [RETEST.md](RETEST.md).
 
@@ -22,7 +22,7 @@ Nguồn đã rà: GitHub Issues #1–#37, nhánh `main`, `Lam-Chau`, `feat/chat-
 | TH-05 | [#33](https://github.com/Supzxjee/Nhom1_KTPM/issues/33) | Câu trả lời dẫn Đoạn 20 nằm ngoài ngữ cảnh và danh sách nguồn | FR-01.03 | Medium / High | 1/3 lượt | Open | Lê Đức Anh | DA-AI-03 (Đức Anh) |
 | TH-06 | [#34](https://github.com/Supzxjee/Nhom1_KTPM/issues/34) | Không hỏi làm rõ ngành khi câu hỏi mơ hồ ("Ngành tiếng Anh tuyển bao nhiêu?") | FR-01.04 | Medium / Medium | 1/1 lượt quan sát | Open | Lê Đức Anh | DA-AI-04 (Đức Anh); gộp EXP-ISSUE-01 (Bảo Châu, mock) |
 | TH-07 | [#37](https://github.com/Supzxjee/Nhom1_KTPM/issues/37) | GQ-24 thiếu ngành Sư phạm công nghệ 7140246 trong danh sách chỉ tiêu 50 | FR-01.02 | Medium / Medium | 3/3 lượt | Open | Lê Đức Anh | DA-AI-05 (Đức Anh) |
-| TH-08 | Chưa tạo, bản nháp [DuThaoIssue/TH-08_BUG-03.md](DuThaoIssue/TH-08_BUG-03.md) | Câu "chưa tìm thấy" có ký tự xuống dòng vẫn gắn 5 nguồn không hỗ trợ | FR-01.03, FR-01.05 | Medium / Medium (P2) | 1/60 lượt Gemini thật; 1/1 khi mô hình trả xuống dòng (retest có thay mô hình) | Open | Châu Kiến Lâm | BUG-03 (Kiến Lâm); gộp một phần EXP-ISSUE-05 (Bảo Châu, mock) |
+| TH-08 | [#38](https://github.com/Supzxjee/Nhom1_KTPM/issues/38) | Câu "chưa tìm thấy" có ký tự xuống dòng vẫn gắn 5 nguồn không hỗ trợ | FR-01.03, FR-01.05 | Medium / Medium (P2) | 1/60 lượt Gemini thật; 1/1 khi mô hình trả xuống dòng (retest có thay mô hình) | Open | Châu Kiến Lâm | BUG-03 (Kiến Lâm); gộp một phần EXP-ISSUE-05 (Bảo Châu, mock) |
 
 Bước tái hiện, môi trường, Expected/Actual, minh chứng và kết quả retest của từng lỗi: sheet BaoCaoLoi (cột P–U).
 
@@ -56,11 +56,11 @@ Nhóm theo nguyên nhân (để người sửa xử lý một lần, retest nhi�
 
 | Thành viên | Lỗi thật được ghi nhận | Ghi chú |
 |---|---|---|
-| Châu Kiến Lâm | TH-01 (#28), TH-02 (#29), TH-08 (BUG-03) | TH-08 cần tạo issue |
+| Châu Kiến Lâm | TH-01 (#28), TH-02 (#29), TH-08 (#38, BUG-03) | |
 | Lê Đức Anh | TH-03 (#31), TH-04 (#32), TH-05 (#33), TH-06 (#34), TH-07 (#37) | Nhận thêm phần GQ-23…33 của Hoàng Thảo |
 | Võ Trần Bảo Châu | 0 lỗi xác nhận | 5 đề xuất từ phiên thăm dò chỉ chạy mock: 2 gộp vào lỗi khác, 3 không tái hiện với AI thật. UI 12/12 Pass |
 | Lê Việt Hoàng Thảo | 0 | Phần việc AI GQ-23…33 đã chuyển cho Đức Anh (README issue-21) |
-| **Tổng** | **8 lỗi thật (≥ 7)** | 7 đã có issue; 1 chờ tạo issue |
+| **Tổng** | **8 lỗi thật (≥ 7)** | Cả 8 đã có issue |
 
 Mốc đạt nhưng phân bố lệch: cả 8 lỗi do hai thành viên phát hiện. Phạm vi đã kiểm thử mà không phát hiện lỗi: giao diện chat (12 ca), phiên/lịch sử/đăng nhập (13 ca), hộp trắng `validate_query` (103 unit test, 100 % nhánh), 19 kịch bản tự động API/UI (1 XFAIL đã biết là TH-01).
 
@@ -77,6 +77,6 @@ Quy trình: **New → Open → Fixed** (commit `fixes #n`) **→ Retest → Clos
 | TH-05 | #33 | Open | 18/12 tạo; chưa retest (cần AI thật) |
 | TH-06 | #34 | Open | 18/12 tạo; chưa retest (cần AI thật) |
 | TH-07 | #37 | Open | 18/12 tạo; 20/12 retest tầng truy xuất vẫn lỗi |
-| TH-08 | chưa có | Open (bản nháp) | 15/12 phát hiện; 20/12 tái hiện xác định |
+| TH-08 | #38 | Open | 15/12 phát hiện; 20/12 tái hiện xác định; 22/12 tạo issue #38 (Medium / Medium P2) |
 
 Chưa có lỗi nào chuyển sang Fixed, Closed hay Reopened. Khi bên phát triển đẩy commit `fixes #n`, người kiểm thử chạy lại ca tương ứng trong `retest/retest_local.py` và bộ hồi quy rồi mới ghi kết quả sau sửa.
