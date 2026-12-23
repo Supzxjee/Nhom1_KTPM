@@ -4,6 +4,8 @@ Người thực hiện: Châu Kiến Lâm · Ngày tổng hợp: 20/12/2026 · N
 
 Nguồn đã rà: GitHub Issues #1–#37, nhánh `main`, `Lam-Chau`, `feat/chat-ui-testing-baochau`, `feat/ai-exploratory-testing-baochau`, `feat/ai-testing-gq12-gq22-baochau`, `feat/golden-questions-baochau`, lịch sử CI GitHub Actions (46 lần chạy). Bảng chi tiết đầy đủ cột nằm ở sheet **BaoCaoLoi** của `docs/HoSoKiemThu_Nhom01.xlsx`.
 
+> Cập nhật 23/12/2026: TH-01 (#28) và TH-08 (#38) đã sửa ở commit 08947e6, đạt kiểm thử xác nhận và hồi quy ([docs/duc-anh/hoi-quy-28-38](../duc-anh/hoi-quy-28-38/)). #38 chưa chạy lại với Gemini thật. Nội dung bên dưới giữ nguyên tại thời điểm tổng hợp.
+
 ## 1. Kết luận
 
 - **8 lỗi thật của chatbot**, cả 8 đang mở.

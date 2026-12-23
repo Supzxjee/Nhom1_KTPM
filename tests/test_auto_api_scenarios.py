@@ -245,11 +245,10 @@ def test_API11_nganh_quan_tam_tach_biet_theo_phien(api):
     assert api.post(f'/api/sessions/{b}/favorites', json={'major_code': '7140209'}).status_code == 200
 
 
-@pytest.mark.xfail(reason='BUG-01 (issue #28): lưu đồng thời vượt giới hạn 5 ngành (check-then-act trong add_favorite). '
-                          'Giữ ca để kiểm thử hồi quy khi lỗi được sửa.', strict=False)
 def test_API12_gioi_han_5_nganh_khi_luu_dong_thoi(api, sid):
     """API-12 | FR-03 | 12 yêu cầu lưu 12 mã khác nhau gửi đồng thời (12 luồng), lặp 10 phiên.
-    Expected: mỗi phiên có tối đa 5 ngành; đúng 5 yêu cầu 200, còn lại 409 FAVORITES_FULL."""
+    Expected: mỗi phiên có tối đa 5 ngành; đúng 5 yêu cầu 200, còn lại 409 FAVORITES_FULL.
+    Ca này từng XFAIL vì lỗi #28; bỏ xfail từ khi có bản sửa ở commit 08947e6."""
     codes = ['7140201', '7140202', '7140203', '7140204', '7140205', '7140206',
              '7140208', '7140209', '7140210', '7140211', '7140212', '7140213']
     worst = 0

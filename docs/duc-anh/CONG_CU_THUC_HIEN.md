@@ -12,3 +12,4 @@ Bảng này lập từ ghi chú gốc trước commit fb1810b và nhật ký ng�
 | #21 GQ-23…33 | Codex chạy và chấm | Lê Đức Anh |
 | Bốn retry GQ-12/14/21 | Codex chạy trên website | Lê Đức Anh |
 | Sửa #28, #38, test, hồi quy; 47 ca trình duyệt 23/12/2026 | Claude | Lê Đức Anh |
+| Gộp các nhánh vào `nop-bai`, cập nhật README, bỏ xfail API-12 | Claude | Lê Đức Anh |

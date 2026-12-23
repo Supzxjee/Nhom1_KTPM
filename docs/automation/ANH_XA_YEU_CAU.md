@@ -55,6 +55,8 @@ Cột Kết quả là kết quả lần chạy in-process (LLM **mock**): 18 Pas
 
 Tổng lần chạy 14/12/2026: **110 test, 109 Pass, 1 XFAIL (BUG-01), 0 Fail, 0 Error** (`ket-qua-2026-12-14/junit.xml`).
 
+Cập nhật 23/12/2026: lỗi #28 đã sửa ở commit 08947e6, API-12 chạy Pass và đã bỏ dấu xfail. Bảng trên giữ nguyên kết quả của lần chạy 14/12/2026.
+
 **Phần bổ sung so với test cũ:** test cũ gộp nhiều kiểm tra vào một hàm và không có UI. Bộ mới tách thành từng kịch bản có mã, yêu cầu, dữ liệu và Expected riêng. Bộ mới cũng bổ sung những phần test cũ chưa có:
 - BVA đủ 2 biên của câu hỏi và `history_limit`.
 - 404 `SESSION_NOT_FOUND` cho cả 5 endpoint theo phiên.
