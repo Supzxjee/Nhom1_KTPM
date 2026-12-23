@@ -1,0 +1,26 @@
+{
+ "id": "TC-DA-022",
+ "at": "2026-12-23T09:12:18+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true
+ },
+ "actual": "HTTP 422. INVALID_YEAR (admission_year): Phiên bản này chỉ hỗ trợ năm 2026 (số nguyên).",
+ "http": [
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:55191/api/majors/7140209?year=2025",
+   "sent": null,
+   "status": 422,
+   "body": {
+    "error": {
+     "code": "INVALID_YEAR",
+     "message": "Phiên bản này chỉ hỗ trợ năm 2026 (số nguyên).",
+     "field": "admission_year"
+    }
+   },
+   "text": null
+  }
+ ]
+}

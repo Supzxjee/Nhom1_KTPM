@@ -1,0 +1,65 @@
+{
+ "id": "TC-DA-002",
+ "at": "2026-12-23T09:11:51+07:00",
+ "checks": {
+  "http": true,
+  "phan_hoi": true,
+  "mot_lan_goi": true,
+  "lich_su_gui": true,
+  "luu": true
+ },
+ "actual": "HTTP 200. 1 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 2 tin sau thử.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/chat",
+   "sent": {
+    "question": "A",
+    "history_limit": 0,
+    "session_id": "85c9cb36-1011-4825-8f84-0bfb1b2b3a37"
+   },
+   "status": 200,
+   "body": {
+    "session_id": "85c9cb36-1011-4825-8f84-0bfb1b2b3a37",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "DV-60E5439768DB",
+    "mode": "mock"
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/85c9cb36-1011-4825-8f84-0bfb1b2b3a37/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "85c9cb36-1011-4825-8f84-0bfb1b2b3a37",
+    "messages": [
+     {
+      "message_id": "9253cd6b-0ebf-4146-a364-39d627c03d13",
+      "role": "user",
+      "content": "A",
+      "citations_json": "[]",
+      "document_version_id": "DV-60E5439768DB",
+      "created_at": "2026-12-23 02:11:49",
+      "citations": []
+     },
+     {
+      "message_id": "d29ab057-1b25-4734-85b5-e83210e1c063",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-60E5439768DB",
+      "created_at": "2026-12-23 02:11:49",
+      "citations": []
+     }
+    ]
+   },
+   "text": null,
+   "len": 533,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}

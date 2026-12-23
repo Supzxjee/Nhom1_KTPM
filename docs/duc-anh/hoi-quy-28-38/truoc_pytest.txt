@@ -1,0 +1,111 @@
+........................................x...F.FFF....................... [ 40%]
+........................................................................ [ 80%]
+...................................                                      [100%]
+=================================== FAILURES ===================================
+___________________ test_28_luu_dong_thoi_khong_vuot_5_nganh ___________________
+
+client = <starlette.testclient.TestClient object at 0x7f4db839c380>
+
+    def test_28_luu_dong_thoi_khong_vuot_5_nganh(client):
+        """FR-03.01/03.02: 12 yêu cầu song song, đúng 5 yêu cầu 200, còn lại 409 FAVORITES_FULL."""
+        for _ in range(20):
+            sid = client.post('/api/sessions').json()['session_id']
+            with ThreadPoolExecutor(max_workers=12) as pool:
+                rs = list(pool.map(lambda c: client.post(f'/api/sessions/{sid}/favorites', json={'major_code': c}), CODES))
+            items = client.get(f'/api/sessions/{sid}/favorites').json()['items']
+>           assert len(items) == 5
+E           AssertionError: assert 7 == 5
+E            +  where 7 = len([{'major_code': '7140202', 'major_name': 'Giáo dục Tiểu học'}, {'major_code': '7140201', 'major_name': 'Giáo dục Mầm n...08', 'major_name': 'Giáo dục Quốc phòng - An ninh'}, {'major_code': '7140203', 'major_name': 'Giáo dục Đặc biệt'}, ...])
+
+tests/test_fix_28_38.py:20: AssertionError
+_______________ test_38_cau_fallback_khong_gan_nguon[xuong-dong] _______________
+
+client = <starlette.testclient.TestClient object at 0x7f4db8db2250>
+session_id = '73e294f5-e2f8-4352-b5af-5922d78c8a3e'
+activated_document = 'DV-D276606B1063'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f4db82924a0>
+text = 'Chưa\ntìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.'
+
+    @pytest.mark.parametrize('text', [
+        FALLBACK,
+        FALLBACK.replace('Chưa ', 'Chưa\n', 1),
+        '  ' + FALLBACK + '\n',
+        FALLBACK.replace(' ', '  '),
+    ], ids=['nguyen-van', 'xuong-dong', 'khoang-trang-dau-cuoi', 'khoang-trang-kep'])
+    def test_38_cau_fallback_khong_gan_nguon(client, session_id, activated_document, monkeypatch, text):
+        """FR-01.03/01.05: không có căn cứ thì citations rỗng, dù mô hình đổi khoảng trắng."""
+        monkeypatch.setattr(main, 'answer', lambda *a, **k: text)
+        r = client.post('/api/chat', json={'session_id': session_id, 'question': 'Sư phạm Toán học', 'history_limit': 0})
+        assert r.status_code == 200
+>       assert r.json()['citations'] == []
+E       AssertionError: assert [{'source_id'...n': 'Đoạn 2'}] == []
+E         
+E         Left contains 2 more items, first extra item: {'source_id': 'SRC-TEST-01', 'document_version_id': 'DV-D276606B1063', 'section': 'Đoạn 1'}
+E         Use -v to get more diff
+
+tests/test_fix_28_38.py:36: AssertionError
+_________ test_38_cau_fallback_khong_gan_nguon[khoang-trang-dau-cuoi] __________
+
+client = <starlette.testclient.TestClient object at 0x7f4db839d6a0>
+session_id = '244bb22e-7d8d-4818-b6d4-68c57205ee79'
+activated_document = 'DV-114AB3163745'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f4db834cfa0>
+text = '  Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.\n'
+
+    @pytest.mark.parametrize('text', [
+        FALLBACK,
+        FALLBACK.replace('Chưa ', 'Chưa\n', 1),
+        '  ' + FALLBACK + '\n',
+        FALLBACK.replace(' ', '  '),
+    ], ids=['nguyen-van', 'xuong-dong', 'khoang-trang-dau-cuoi', 'khoang-trang-kep'])
+    def test_38_cau_fallback_khong_gan_nguon(client, session_id, activated_document, monkeypatch, text):
+        """FR-01.03/01.05: không có căn cứ thì citations rỗng, dù mô hình đổi khoảng trắng."""
+        monkeypatch.setattr(main, 'answer', lambda *a, **k: text)
+        r = client.post('/api/chat', json={'session_id': session_id, 'question': 'Sư phạm Toán học', 'history_limit': 0})
+        assert r.status_code == 200
+>       assert r.json()['citations'] == []
+E       AssertionError: assert [{'source_id'...n': 'Đoạn 2'}] == []
+E         
+E         Left contains 2 more items, first extra item: {'source_id': 'SRC-TEST-01', 'document_version_id': 'DV-114AB3163745', 'section': 'Đoạn 1'}
+E         Use -v to get more diff
+
+tests/test_fix_28_38.py:36: AssertionError
+____________ test_38_cau_fallback_khong_gan_nguon[khoang-trang-kep] ____________
+
+client = <starlette.testclient.TestClient object at 0x7f4db832a030>
+session_id = '249d8347-c9fc-4f55-b0f5-4babafb5de09'
+activated_document = 'DV-B73B48C7365D'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f4db8179240>
+text = 'Chưa  tìm  thấy  thông  tin  có  căn  cứ  trong  tài  liệu  tuyển  sinh  đang  kích  hoạt.'
+
+    @pytest.mark.parametrize('text', [
+        FALLBACK,
+        FALLBACK.replace('Chưa ', 'Chưa\n', 1),
+        '  ' + FALLBACK + '\n',
+        FALLBACK.replace(' ', '  '),
+    ], ids=['nguyen-van', 'xuong-dong', 'khoang-trang-dau-cuoi', 'khoang-trang-kep'])
+    def test_38_cau_fallback_khong_gan_nguon(client, session_id, activated_document, monkeypatch, text):
+        """FR-01.03/01.05: không có căn cứ thì citations rỗng, dù mô hình đổi khoảng trắng."""
+        monkeypatch.setattr(main, 'answer', lambda *a, **k: text)
+        r = client.post('/api/chat', json={'session_id': session_id, 'question': 'Sư phạm Toán học', 'history_limit': 0})
+        assert r.status_code == 200
+>       assert r.json()['citations'] == []
+E       AssertionError: assert [{'source_id'...n': 'Đoạn 2'}] == []
+E         
+E         Left contains 2 more items, first extra item: {'source_id': 'SRC-TEST-01', 'document_version_id': 'DV-B73B48C7365D', 'section': 'Đoạn 1'}
+E         Use -v to get more diff
+
+tests/test_fix_28_38.py:36: AssertionError
+=============================== warnings summary ===============================
+../../venv/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /home/claude/venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+XFAIL tests/test_auto_api_scenarios.py::test_API12_gioi_han_5_nganh_khi_luu_dong_thoi - BUG-01 (issue #28): lưu đồng thời vượt giới hạn 5 ngành (check-then-act trong add_favorite). Giữ ca để kiểm thử hồi quy khi lỗi được sửa.
+FAILED tests/test_fix_28_38.py::test_28_luu_dong_thoi_khong_vuot_5_nganh - As...
+FAILED tests/test_fix_28_38.py::test_38_cau_fallback_khong_gan_nguon[xuong-dong]
+FAILED tests/test_fix_28_38.py::test_38_cau_fallback_khong_gan_nguon[khoang-trang-dau-cuoi]
+FAILED tests/test_fix_28_38.py::test_38_cau_fallback_khong_gan_nguon[khoang-trang-kep]
+4 failed, 174 passed, 1 xfailed, 1 warning in 7.37s

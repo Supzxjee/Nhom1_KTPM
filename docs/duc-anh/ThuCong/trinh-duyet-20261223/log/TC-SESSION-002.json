@@ -1,0 +1,892 @@
+{
+ "id": "TC-SESSION-002",
+ "at": "2026-12-23T09:12:41+07:00",
+ "checks": {
+  "201": true,
+  "duy_nhat": true,
+  "rong": true
+ },
+ "actual": "20/20 lần tạo trả 201, 20 UUID khác nhau, dữ liệu rỗng.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "5c9fcf03-715a-4c39-ab5b-859aa0171f49"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "c4d46f63-d179-43fa-8c03-f96bbd002cb7"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "b5bd0fa0-0c34-4a2b-aefa-a38d5cf7c7bf"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "1119777f-e435-410a-a71b-d85d05d30dba"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "7c164bc8-b9da-4d46-b012-bf6a7e6174b1"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "90d4f45e-907e-46ec-a374-b529fc51e76b"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "211c3867-d876-40ec-89de-b16d80e45f5c"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "18924350-84cc-4614-a4c1-bb977fbca64c"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "aa1ecaf6-be60-4a54-bdd1-1dba4fe7feb5"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "41cbaf5b-b934-48db-a9c1-170245e74ea5"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "806acee7-be61-4ebe-9955-824af8de54d2"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "35350466-a248-4bc0-8e65-2b57b1aa468e"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "a89c8074-1f66-423e-a3fc-0e3940dc1353"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "f2f8e2a3-fada-4917-8bae-33a7d17f3099"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "2fbdd8de-c77b-4341-9ecc-fd0cda01710c"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "55b3f96d-ace1-4186-a19d-805a02e168ff"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "a23eedb6-7f7c-4751-b830-4a1c66c4968f"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "1ab24e6d-d1a1-4b34-9e5b-aee68a1abae1"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "d8fcddf5-e240-40e5-aa7c-b4ac3bfa1cfe"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "99780027-a3b9-4f3a-a46b-032cfaea0532"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/5c9fcf03-715a-4c39-ab5b-859aa0171f49/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "5c9fcf03-715a-4c39-ab5b-859aa0171f49",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/5c9fcf03-715a-4c39-ab5b-859aa0171f49/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "5c9fcf03-715a-4c39-ab5b-859aa0171f49",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/c4d46f63-d179-43fa-8c03-f96bbd002cb7/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "c4d46f63-d179-43fa-8c03-f96bbd002cb7",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/c4d46f63-d179-43fa-8c03-f96bbd002cb7/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "c4d46f63-d179-43fa-8c03-f96bbd002cb7",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/b5bd0fa0-0c34-4a2b-aefa-a38d5cf7c7bf/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "b5bd0fa0-0c34-4a2b-aefa-a38d5cf7c7bf",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/b5bd0fa0-0c34-4a2b-aefa-a38d5cf7c7bf/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "b5bd0fa0-0c34-4a2b-aefa-a38d5cf7c7bf",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/1119777f-e435-410a-a71b-d85d05d30dba/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "1119777f-e435-410a-a71b-d85d05d30dba",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/1119777f-e435-410a-a71b-d85d05d30dba/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "1119777f-e435-410a-a71b-d85d05d30dba",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/7c164bc8-b9da-4d46-b012-bf6a7e6174b1/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "7c164bc8-b9da-4d46-b012-bf6a7e6174b1",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/7c164bc8-b9da-4d46-b012-bf6a7e6174b1/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "7c164bc8-b9da-4d46-b012-bf6a7e6174b1",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/90d4f45e-907e-46ec-a374-b529fc51e76b/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "90d4f45e-907e-46ec-a374-b529fc51e76b",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/90d4f45e-907e-46ec-a374-b529fc51e76b/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "90d4f45e-907e-46ec-a374-b529fc51e76b",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/211c3867-d876-40ec-89de-b16d80e45f5c/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "211c3867-d876-40ec-89de-b16d80e45f5c",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/211c3867-d876-40ec-89de-b16d80e45f5c/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "211c3867-d876-40ec-89de-b16d80e45f5c",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/18924350-84cc-4614-a4c1-bb977fbca64c/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "18924350-84cc-4614-a4c1-bb977fbca64c",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/18924350-84cc-4614-a4c1-bb977fbca64c/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "18924350-84cc-4614-a4c1-bb977fbca64c",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/aa1ecaf6-be60-4a54-bdd1-1dba4fe7feb5/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "aa1ecaf6-be60-4a54-bdd1-1dba4fe7feb5",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/aa1ecaf6-be60-4a54-bdd1-1dba4fe7feb5/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "aa1ecaf6-be60-4a54-bdd1-1dba4fe7feb5",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/41cbaf5b-b934-48db-a9c1-170245e74ea5/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "41cbaf5b-b934-48db-a9c1-170245e74ea5",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/41cbaf5b-b934-48db-a9c1-170245e74ea5/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "41cbaf5b-b934-48db-a9c1-170245e74ea5",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/806acee7-be61-4ebe-9955-824af8de54d2/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "806acee7-be61-4ebe-9955-824af8de54d2",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/806acee7-be61-4ebe-9955-824af8de54d2/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "806acee7-be61-4ebe-9955-824af8de54d2",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/35350466-a248-4bc0-8e65-2b57b1aa468e/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "35350466-a248-4bc0-8e65-2b57b1aa468e",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/35350466-a248-4bc0-8e65-2b57b1aa468e/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "35350466-a248-4bc0-8e65-2b57b1aa468e",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/a89c8074-1f66-423e-a3fc-0e3940dc1353/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "a89c8074-1f66-423e-a3fc-0e3940dc1353",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/a89c8074-1f66-423e-a3fc-0e3940dc1353/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "a89c8074-1f66-423e-a3fc-0e3940dc1353",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/f2f8e2a3-fada-4917-8bae-33a7d17f3099/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "f2f8e2a3-fada-4917-8bae-33a7d17f3099",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/f2f8e2a3-fada-4917-8bae-33a7d17f3099/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "f2f8e2a3-fada-4917-8bae-33a7d17f3099",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/2fbdd8de-c77b-4341-9ecc-fd0cda01710c/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "2fbdd8de-c77b-4341-9ecc-fd0cda01710c",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/2fbdd8de-c77b-4341-9ecc-fd0cda01710c/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "2fbdd8de-c77b-4341-9ecc-fd0cda01710c",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/55b3f96d-ace1-4186-a19d-805a02e168ff/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "55b3f96d-ace1-4186-a19d-805a02e168ff",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/55b3f96d-ace1-4186-a19d-805a02e168ff/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "55b3f96d-ace1-4186-a19d-805a02e168ff",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/a23eedb6-7f7c-4751-b830-4a1c66c4968f/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "a23eedb6-7f7c-4751-b830-4a1c66c4968f",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/a23eedb6-7f7c-4751-b830-4a1c66c4968f/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "a23eedb6-7f7c-4751-b830-4a1c66c4968f",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/1ab24e6d-d1a1-4b34-9e5b-aee68a1abae1/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "1ab24e6d-d1a1-4b34-9e5b-aee68a1abae1",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/1ab24e6d-d1a1-4b34-9e5b-aee68a1abae1/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "1ab24e6d-d1a1-4b34-9e5b-aee68a1abae1",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/d8fcddf5-e240-40e5-aa7c-b4ac3bfa1cfe/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "d8fcddf5-e240-40e5-aa7c-b4ac3bfa1cfe",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/d8fcddf5-e240-40e5-aa7c-b4ac3bfa1cfe/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "d8fcddf5-e240-40e5-aa7c-b4ac3bfa1cfe",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/99780027-a3b9-4f3a-a46b-032cfaea0532/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "99780027-a3b9-4f3a-a46b-032cfaea0532",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/99780027-a3b9-4f3a-a46b-032cfaea0532/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "99780027-a3b9-4f3a-a46b-032cfaea0532",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  }
+ ]
+}

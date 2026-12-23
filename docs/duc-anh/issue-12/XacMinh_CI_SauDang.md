@@ -13,7 +13,7 @@
 
 Người phụ trách các issue #4, #12, #17 và #21 đã được chuyển sang Lê Đức Anh (@Supzxjee) theo cập nhật phân công. Các issue #4, #17 và #21 đã đóng và chuyển Done ngày 21/12/2026; #12 đang In Progress.
 
-Đức Anh đã hoàn thành [nhật ký khảo sát](MauKhaoSat/KhaoSat_3ThanhVien.md): khoảng 45 phút ngày 21/12/2026 trên hcmuehub.online bằng Edge. Bảo Châu và Kiến Lâm chưa điền nhật ký.
+Cả ba thành viên chưa điền [nhật ký khảo sát](MauKhaoSat/KhaoSat_3ThanhVien.md).
 
 ## Cập nhật 21/12/2026
 

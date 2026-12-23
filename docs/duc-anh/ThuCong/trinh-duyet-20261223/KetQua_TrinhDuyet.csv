@@ -1,0 +1,48 @@
+﻿Mã ca,Kết quả,Kết quả thực tế,Ảnh,Thời điểm (UTC+7)
+TC-DA-002,Pass,HTTP 200. 1 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 2 tin sau thử.,anh/TC-DA-002.png; anh/TC-DA-002_giao-dien.png,2026-12-23T09:11:51+07:00
+TC-DA-003,Pass,HTTP 200. 2 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 2 tin sau thử.,anh/TC-DA-003.png; anh/TC-DA-003_giao-dien.png,2026-12-23T09:11:53+07:00
+TC-DA-004,Pass,HTTP 200. 499 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 2 tin sau thử.,anh/TC-DA-004.png; anh/TC-DA-004_giao-dien.png,2026-12-23T09:11:54+07:00
+TC-DA-005,Pass,HTTP 200. 500 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 2 tin sau thử.,anh/TC-DA-005.png; anh/TC-DA-005_giao-dien.png,2026-12-23T09:11:56+07:00
+TC-DA-006,Pass,"HTTP 422. INVALID_QUESTION (question): Câu hỏi phải dài 1–500 ký tự sau trim. 0 lần gọi mô hình; 0 tin, giữ nguyên.",anh/TC-DA-006.png,2026-12-23T09:11:58+07:00
+TC-DA-007,Pass,"HTTP 422. INVALID_QUESTION (question): Câu hỏi phải dài 1–500 ký tự sau trim. 0 lần gọi mô hình; 0 tin, giữ nguyên.",anh/TC-DA-007.png,2026-12-23T09:11:59+07:00
+TC-DA-008,Pass,HTTP 200. 9 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 2 tin sau thử.,anh/TC-DA-008.png; anh/TC-DA-008_giao-dien.png,2026-12-23T09:12:01+07:00
+TC-DA-009,Pass,"HTTP 422. MISSING_INPUT (question): Cần câu hỏi hoặc mã ngành. 0 lần gọi mô hình; 0 tin, giữ nguyên.",anh/TC-DA-009.png,2026-12-23T09:12:02+07:00
+TC-DA-010,Pass,"HTTP 422. INVALID_TYPE (question): Câu hỏi phải là chuỗi. 0 lần gọi mô hình; 0 tin, giữ nguyên.",anh/TC-DA-010.png,2026-12-23T09:12:03+07:00
+TC-DA-011,Pass,HTTP 200. 500 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 2 tin sau thử.,anh/TC-DA-011.png; anh/TC-DA-011_giao-dien.png,2026-12-23T09:12:05+07:00
+TC-DA-012,Pass,"HTTP 422. INVALID_QUESTION (question): Câu hỏi phải dài 1–500 ký tự sau trim. 0 lần gọi mô hình; 0 tin, giữ nguyên.",anh/TC-DA-012.png,2026-12-23T09:12:06+07:00
+TC-DA-013,Pass,"HTTP 422. INVALID_REQUEST (body.extra): Dữ liệu yêu cầu không đúng định dạng. 0 lần gọi mô hình; 0 tin, giữ nguyên.",anh/TC-DA-013.png,2026-12-23T09:12:08+07:00
+TC-DA-014,Pass,HTTP 422. INVALID_MAJOR_CODE (major_code): Mã tra cứu phải là 7 chữ số ASCII.,anh/TC-DA-014.png,2026-12-23T09:12:09+07:00
+TC-DA-015,Pass,HTTP 200. Sư phạm Toán học,anh/TC-DA-015.png,2026-12-23T09:12:10+07:00
+TC-DA-016,Pass,HTTP 422. INVALID_MAJOR_CODE (major_code): Mã tra cứu phải là 7 chữ số ASCII.,anh/TC-DA-016.png,2026-12-23T09:12:11+07:00
+TC-DA-017,Pass,HTTP 404. MAJOR_NOT_FOUND (major_code): Không tìm thấy mã ngành trong danh mục đang hỗ trợ.,anh/TC-DA-017.png,2026-12-23T09:12:12+07:00
+TC-DA-018,Pass,HTTP 422. INVALID_MAJOR_CODE (major_code): Mã tra cứu phải là 7 chữ số ASCII.,anh/TC-DA-018.png,2026-12-23T09:12:13+07:00
+TC-DA-019,Pass,HTTP 422. INVALID_MAJOR_CODE (major_code): Mã tra cứu phải là 7 chữ số ASCII.,anh/TC-DA-019.png,2026-12-23T09:12:15+07:00
+TC-DA-020,Pass,HTTP 422. INVALID_MAJOR_CODE (major_code): Mã tra cứu phải là 7 chữ số ASCII.,anh/TC-DA-020.png,2026-12-23T09:12:16+07:00
+TC-DA-021,Pass,HTTP 422. INVALID_MAJOR_CODE (major_code): Mã tra cứu phải là 7 chữ số ASCII.,anh/TC-DA-021.png,2026-12-23T09:12:17+07:00
+TC-DA-022,Pass,HTTP 422. INVALID_YEAR (admission_year): Phiên bản này chỉ hỗ trợ năm 2026 (số nguyên).,anh/TC-DA-022.png,2026-12-23T09:12:18+07:00
+TC-DA-023,Pass,HTTP 422. INVALID_TYPE (major_code): Mã ngành phải là chuỗi. Danh sách vẫn rỗng.,anh/TC-DA-023.png,2026-12-23T09:12:20+07:00
+TC-DA-024,Pass,HTTP 422. INVALID_MAJOR_CODE (major_code): Mã tra cứu phải là 7 chữ số ASCII. Danh sách vẫn rỗng.,anh/TC-DA-024.png,2026-12-23T09:12:21+07:00
+TC-DA-025,Pass,"HTTP 422. INVALID_HISTORY_LIMIT (history_limit): history_limit phải từ 0 đến 10. 0 lần gọi mô hình; 12 tin, giữ nguyên.",anh/TC-DA-025.png,2026-12-23T09:12:22+07:00
+TC-DA-026,Pass,HTTP 200. 22 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 14 tin sau thử.,anh/TC-DA-026.png; anh/TC-DA-026_giao-dien.png,2026-12-23T09:12:24+07:00
+TC-DA-027,Pass,HTTP 200. 22 ký tự; gửi 1 tin cũ; 1 lần gọi mô hình; 14 tin sau thử.,anh/TC-DA-027.png; anh/TC-DA-027_giao-dien.png,2026-12-23T09:12:26+07:00
+TC-DA-028,Pass,HTTP 200. 22 ký tự; gửi 9 tin cũ; 1 lần gọi mô hình; 14 tin sau thử.,anh/TC-DA-028.png; anh/TC-DA-028_giao-dien.png,2026-12-23T09:12:28+07:00
+TC-DA-029,Pass,HTTP 200. 22 ký tự; gửi 10 tin cũ; 1 lần gọi mô hình; 14 tin sau thử.,anh/TC-DA-029.png; anh/TC-DA-029_giao-dien.png,2026-12-23T09:12:30+07:00
+TC-DA-030,Pass,"HTTP 422. INVALID_HISTORY_LIMIT (history_limit): history_limit phải từ 0 đến 10. 0 lần gọi mô hình; 12 tin, giữ nguyên.",anh/TC-DA-030.png,2026-12-23T09:12:31+07:00
+TC-DA-031,Pass,HTTP 200. 22 ký tự; gửi 5 tin cũ; 1 lần gọi mô hình; 14 tin sau thử.,anh/TC-DA-031.png; anh/TC-DA-031_giao-dien.png,2026-12-23T09:12:33+07:00
+TC-DA-032,Pass,"HTTP 422. INVALID_TYPE (history_limit): history_limit phải là số nguyên. 0 lần gọi mô hình; 12 tin, giữ nguyên.",anh/TC-DA-032.png,2026-12-23T09:12:34+07:00
+TC-DA-033,Pass,"HTTP 422. INVALID_TYPE (history_limit): history_limit phải là số nguyên. 0 lần gọi mô hình; 12 tin, giữ nguyên.",anh/TC-DA-033.png,2026-12-23T09:12:35+07:00
+TC-DA-034,Pass,"HTTP 422. INVALID_TYPE (history_limit): history_limit phải là số nguyên. 0 lần gọi mô hình; 12 tin, giữ nguyên.",anh/TC-DA-034.png,2026-12-23T09:12:37+07:00
+TC-DA-035,Pass,"HTTP 422. INVALID_TYPE (history_limit): history_limit phải là số nguyên. 0 lần gọi mô hình; 12 tin, giữ nguyên.",anh/TC-DA-035.png,2026-12-23T09:12:38+07:00
+TC-SESSION-001,Pass,"201, UUID hợp lệ, lịch sử và ngành đều rỗng.",anh/TC-SESSION-001_giao-dien.png; anh/TC-SESSION-001_bang-http.png,2026-12-23T09:12:39+07:00
+TC-SESSION-002,Pass,"20/20 lần tạo trả 201, 20 UUID khác nhau, dữ liệu rỗng.",anh/TC-SESSION-002_bang-http.png,2026-12-23T09:12:41+07:00
+TC-SESSION-003,Pass,"4 tin đúng thứ tự, nội dung và nguồn; đọc lại không đổi.",anh/TC-SESSION-003_giao-dien.png; anh/TC-SESSION-003_bang-http.png,2026-12-23T09:12:42+07:00
+TC-SESSION-004,Pass,A có 4 tin và ngành 7140209; B có 2 tin và ngành 7140202.,anh/TC-SESSION-004_A.png; anh/TC-SESSION-004_B.png; anh/TC-SESSION-004_bang-http.png,2026-12-23T09:12:44+07:00
+TC-SESSION-005,Pass,"4 tin, limit=0: gửi 0 tin, còn 6 tin. ",anh/TC-SESSION-005_bang-http.png,2026-12-23T09:12:45+07:00
+TC-SESSION-006,Pass,"6 tin, limit=1: gửi 1 tin, còn 8 tin. 6 tin, limit=3: gửi 3 tin, còn 8 tin. ",anh/TC-SESSION-006_bang-http.png,2026-12-23T09:12:46+07:00
+TC-SESSION-007,Pass,"8 tin, limit=mặc định: gửi 5 tin, còn 10 tin. 12 tin, limit=10: gửi 10 tin, còn 14 tin. 2 tin, limit=10: gửi 2 tin, còn 4 tin. ",anh/TC-SESSION-007_bang-http.png,2026-12-23T09:12:47+07:00
+TC-SESSION-008,Pass,"Hai lần xóa đều 204; A rỗng và giữ ngành, B giữ nguyên; chat tiếp chỉ có 2 tin mới.",anh/TC-SESSION-008_1-truoc-xoa.png; anh/TC-SESSION-008_2-sau-xoa.png; anh/TC-SESSION-008_3-chat-tiep.png; anh/TC-SESSION-008_bang-http.png,2026-12-23T09:12:50+07:00
+TC-SESSION-009,Pass,Cả 3 yêu cầu trả 404 SESSION_NOT_FOUND; phiên đối chứng giữ nguyên.,anh/TC-SESSION-009_bang-http.png,2026-12-23T09:12:50+07:00
+TC-SESSION-010,Pass,"8/8 yêu cầu trả 401 TEAM_LOGIN_REQUIRED, có Basic và no-store; DB không đổi, không gọi mô hình.",anh/TC-SESSION-010_bang-http.png,2026-12-23T09:12:51+07:00
+TC-SESSION-011,Pass,"5/5 yêu cầu trả 401 TEAM_LOGIN_REQUIRED, có Basic và no-store; DB không đổi, không gọi mô hình.",anh/TC-SESSION-011_bang-http.png,2026-12-23T09:12:52+07:00
+TC-SESSION-012,Pass,"Trang, docs, schema, danh mục 200; tạo phiên 201; chat và lịch sử đúng 2 tin.",anh/TC-SESSION-012_giao-dien.png; anh/TC-SESSION-012_bang-http.png,2026-12-23T09:12:53+07:00
+TC-SESSION-013,Pass,"Cả hai 200, llm_mode=mock, không lộ mật khẩu/token.",anh/TC-SESSION-013_health.png; anh/TC-SESSION-013_bang-http.png,2026-12-23T09:12:54+07:00

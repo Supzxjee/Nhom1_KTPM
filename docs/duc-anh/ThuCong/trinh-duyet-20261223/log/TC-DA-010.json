@@ -1,0 +1,46 @@
+{
+ "id": "TC-DA-010",
+ "at": "2026-12-23T09:12:03+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true,
+  "khong_goi": true,
+  "lich_su_nguyen": true
+ },
+ "actual": "HTTP 422. INVALID_TYPE (question): Câu hỏi phải là chuỗi. 0 lần gọi mô hình; 0 tin, giữ nguyên.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/chat",
+   "sent": {
+    "question": 123,
+    "history_limit": 0,
+    "session_id": "87bdaddf-e2ce-439d-b520-1f3080fb6b25"
+   },
+   "status": 422,
+   "body": {
+    "error": {
+     "code": "INVALID_TYPE",
+     "message": "Câu hỏi phải là chuỗi.",
+     "field": "question"
+    }
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/87bdaddf-e2ce-439d-b520-1f3080fb6b25/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "87bdaddf-e2ce-439d-b520-1f3080fb6b25",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}

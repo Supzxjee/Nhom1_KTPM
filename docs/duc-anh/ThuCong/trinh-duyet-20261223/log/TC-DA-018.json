@@ -1,0 +1,26 @@
+{
+ "id": "TC-DA-018",
+ "at": "2026-12-23T09:12:13+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true
+ },
+ "actual": "HTTP 422. INVALID_MAJOR_CODE (major_code): Mã tra cứu phải là 7 chữ số ASCII.",
+ "http": [
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:55191/api/majors/71402A9?year=2026",
+   "sent": null,
+   "status": 422,
+   "body": {
+    "error": {
+     "code": "INVALID_MAJOR_CODE",
+     "message": "Mã tra cứu phải là 7 chữ số ASCII.",
+     "field": "major_code"
+    }
+   },
+   "text": null
+  }
+ ]
+}

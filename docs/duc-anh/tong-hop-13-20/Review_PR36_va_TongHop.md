@@ -44,7 +44,7 @@ HTTP 503 chỉ xác nhận lỗi dịch vụ theo response và log đã lưu. Ch
 - Đã nhận dữ liệu cho đủ 43 câu. 40/43 câu có ít nhất ba phản hồi chấm được. GQ-12/14/21 còn thiếu bốn phản hồi.
 - BaoCaoLoi theo dõi 7 issue đang mở: #28, #29, #31, #32, #33, #34, #37. Chưa ghi nhận sửa/retest. GQ-13/14 của Châu đạt ở lần chạy khác không được dùng đóng lỗi #31 trên môi trường cũ.
 - Hộp trắng #4: 103 test Pass, coverage hàm 100% statement/branch. CI #12: 73 test ứng dụng Pass, HTTP smoke 14 Pass. Suite CI có test trùng bộ hộp trắng, không cộng thành 176 ca độc lập.
-- Đức Anh chạy tay 48/48 Pass. Bổ sung 34 ca EP/BVA và 13 ca phiên trên hcmuehub.online bằng Microsoft Edge ngày 21/12/2026, kết quả giống log tự động. 33 ca của Châu/Lâm giữ trạng thái chờ xác nhận. Ba mẫu khảo sát cá nhân #12 còn chưa điền.
+- TC-DA-001 chạy tay ngày 15/12/2026. Lượt trình duyệt ngày 23/12/2026: 47/47 ca còn lại Pass trên máy chủ QA cục bộ, Claude điều khiển Chrome, phụ trách Đức Anh. 33 ca của Châu/Lâm giữ trạng thái chờ xác nhận. Ba mẫu khảo sát cá nhân #12 còn chưa điền.
 - Giữ ba tiêu chí UI FR-01.09…11 là đề xuất cần chốt. Giữ việc retest/hồi quy #26 và biên tệp 10 MiB thuộc phần Kiến Lâm.
 
 ## Căn cứ

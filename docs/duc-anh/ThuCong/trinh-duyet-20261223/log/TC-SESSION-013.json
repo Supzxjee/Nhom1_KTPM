@@ -1,0 +1,48 @@
+{
+ "id": "TC-SESSION-013",
+ "at": "2026-12-23T09:12:54+07:00",
+ "checks": {
+  "200": true,
+  "bi_mat": true,
+  "db": true
+ },
+ "actual": "Cả hai 200, llm_mode=mock, không lộ mật khẩu/token.",
+ "http": [
+  {
+   "method": "GET",
+   "url": "/health",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "ok": true,
+    "llm_mode": "mock",
+    "llm_configured": true,
+    "dataset": "SPS_2026",
+    "dataset_verified": false
+   },
+   "text": null,
+   "len": 97,
+   "auth": null,
+   "cache": null,
+   "note": "Không đăng nhập"
+  },
+  {
+   "method": "GET",
+   "url": "/health",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "ok": true,
+    "llm_mode": "mock",
+    "llm_configured": true,
+    "dataset": "SPS_2026",
+    "dataset_verified": false
+   },
+   "text": null,
+   "len": 97,
+   "auth": null,
+   "cache": null,
+   "note": "Header sai"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "TC-SESSION-001",
+ "at": "2026-12-23T09:12:39+07:00",
+ "checks": {
+  "201": true,
+  "rong": true
+ },
+ "actual": "201, UUID hợp lệ, lịch sử và ngành đều rỗng.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "9032af2c-2edc-46a3-9300-e382ec8f2e7e"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/9032af2c-2edc-46a3-9300-e382ec8f2e7e/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "9032af2c-2edc-46a3-9300-e382ec8f2e7e",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/9032af2c-2edc-46a3-9300-e382ec8f2e7e/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "9032af2c-2edc-46a3-9300-e382ec8f2e7e",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  }
+ ]
+}

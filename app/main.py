@@ -235,6 +235,8 @@ def create_app():
         require_valid(validate_query(major_code=item.major_code))
         code = item.major_code
         with db_connect(settings.db_path) as conn:
+            # Khóa ghi trước khi đếm để hai yêu cầu đồng thời không cùng vượt giới hạn (#28).
+            conn.execute('BEGIN IMMEDIATE')
             require_session(conn, session_id)
             exists = conn.execute('''SELECT 1 FROM majors WHERE official_program_code=? AND major_code_7=?
                                      AND admission_year=2026 AND campus_code='SPS' ''', (code, code)).fetchone()
@@ -350,7 +352,8 @@ def create_app():
                 logger.warning('LLM call failed (%s)', type(exc).__name__)
                 raise ApiError(503, 'LLM_UNAVAILABLE', 'Dịch vụ mô hình AI tạm không sẵn sàng.') from exc
             # No source claim when text retrieval found nothing.
-            if response == FALLBACK:
+            # Bỏ qua khác biệt khoảng trắng/xuống dòng do mô hình định dạng (#38).
+            if ' '.join(response.split()) == FALLBACK:
                 citations = []
             conn.execute('''INSERT INTO messages(message_id,session_id,role,content,citations_json,document_version_id)
                             VALUES (?,?,?,?,?,?)''', (str(uuid4()), data.session_id, 'user', data.question.strip(), '[]', row['version_id']))

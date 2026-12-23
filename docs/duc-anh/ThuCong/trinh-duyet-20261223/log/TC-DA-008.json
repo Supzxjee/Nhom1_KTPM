@@ -1,0 +1,77 @@
+{
+ "id": "TC-DA-008",
+ "at": "2026-12-23T09:12:01+07:00",
+ "checks": {
+  "http": true,
+  "phan_hoi": true,
+  "mot_lan_goi": true,
+  "lich_su_gui": true,
+  "luu": true
+ },
+ "actual": "HTTP 200. 9 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 2 tin sau thử.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/chat",
+   "sent": {
+    "question": "  Toán  SPS  ",
+    "history_limit": 0,
+    "session_id": "a31274fa-8fec-447e-9255-6ab283af1f70"
+   },
+   "status": 200,
+   "body": {
+    "session_id": "a31274fa-8fec-447e-9255-6ab283af1f70",
+    "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+    "citations": [
+     {
+      "source_id": "QA",
+      "document_version_id": "DV-60E5439768DB",
+      "section": "Đoạn 1"
+     }
+    ],
+    "document_version_id": "DV-60E5439768DB",
+    "mode": "mock"
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/a31274fa-8fec-447e-9255-6ab283af1f70/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "a31274fa-8fec-447e-9255-6ab283af1f70",
+    "messages": [
+     {
+      "message_id": "b45d7e73-191d-4dfa-b36d-9be32b72e810",
+      "role": "user",
+      "content": "Toán  SPS",
+      "citations_json": "[]",
+      "document_version_id": "DV-60E5439768DB",
+      "created_at": "2026-12-23 02:12:00",
+      "citations": []
+     },
+     {
+      "message_id": "29515d9a-1c9c-4cbf-80f9-d48bd93a9ef8",
+      "role": "assistant",
+      "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+      "citations_json": "[{\"source_id\": \"QA\", \"document_version_id\": \"DV-60E5439768DB\", \"section\": \"Đoạn 1\"}]",
+      "document_version_id": "DV-60E5439768DB",
+      "created_at": "2026-12-23 02:12:00",
+      "citations": [
+       {
+        "source_id": "QA",
+        "document_version_id": "DV-60E5439768DB",
+        "section": "Đoạn 1"
+       }
+      ]
+     }
+    ]
+   },
+   "text": null,
+   "len": 746,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}

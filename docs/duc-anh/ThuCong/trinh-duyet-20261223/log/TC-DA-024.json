@@ -1,0 +1,43 @@
+{
+ "id": "TC-DA-024",
+ "at": "2026-12-23T09:12:21+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true,
+  "ds_rong": true
+ },
+ "actual": "HTTP 422. INVALID_MAJOR_CODE (major_code): Mã tra cứu phải là 7 chữ số ASCII. Danh sách vẫn rỗng.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/sessions/6079069d-ec07-477f-868a-42017a082bad/favorites",
+   "sent": {
+    "major_code": ""
+   },
+   "status": 422,
+   "body": {
+    "error": {
+     "code": "INVALID_MAJOR_CODE",
+     "message": "Mã tra cứu phải là 7 chữ số ASCII.",
+     "field": "major_code"
+    }
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/6079069d-ec07-477f-868a-42017a082bad/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "6079069d-ec07-477f-868a-42017a082bad",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}

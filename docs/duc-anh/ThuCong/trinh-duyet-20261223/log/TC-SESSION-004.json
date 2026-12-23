@@ -1,0 +1,266 @@
+{
+ "id": "TC-SESSION-004",
+ "at": "2026-12-23T09:12:44+07:00",
+ "checks": {
+  "A": true,
+  "B": true,
+  "nganh": true
+ },
+ "actual": "A có 4 tin và ngành 7140209; B có 2 tin và ngành 7140202.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "91fbc028-e11b-488e-9cdd-d9ad2e8cfff6"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "71500138-a63f-45b3-9f23-c36657135adf"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/chat",
+   "sent": {
+    "session_id": "91fbc028-e11b-488e-9cdd-d9ad2e8cfff6",
+    "question": "A1",
+    "history_limit": 0
+   },
+   "status": 200,
+   "body": {
+    "session_id": "91fbc028-e11b-488e-9cdd-d9ad2e8cfff6",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "DV-8AA811C9D344",
+    "mode": "mock"
+   },
+   "text": null,
+   "len": 209,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/chat",
+   "sent": {
+    "session_id": "71500138-a63f-45b3-9f23-c36657135adf",
+    "question": "B1",
+    "history_limit": 0
+   },
+   "status": 200,
+   "body": {
+    "session_id": "71500138-a63f-45b3-9f23-c36657135adf",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "DV-8AA811C9D344",
+    "mode": "mock"
+   },
+   "text": null,
+   "len": 209,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/chat",
+   "sent": {
+    "session_id": "91fbc028-e11b-488e-9cdd-d9ad2e8cfff6",
+    "question": "A2",
+    "history_limit": 0
+   },
+   "status": 200,
+   "body": {
+    "session_id": "91fbc028-e11b-488e-9cdd-d9ad2e8cfff6",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "DV-8AA811C9D344",
+    "mode": "mock"
+   },
+   "text": null,
+   "len": 209,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions/91fbc028-e11b-488e-9cdd-d9ad2e8cfff6/favorites",
+   "sent": {
+    "major_code": "7140209"
+   },
+   "status": 200,
+   "body": {
+    "added": "7140209",
+    "count": 1
+   },
+   "text": null,
+   "len": 29,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions/71500138-a63f-45b3-9f23-c36657135adf/favorites",
+   "sent": {
+    "major_code": "7140202"
+   },
+   "status": 200,
+   "body": {
+    "added": "7140202",
+    "count": 1
+   },
+   "text": null,
+   "len": 29,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/91fbc028-e11b-488e-9cdd-d9ad2e8cfff6/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "91fbc028-e11b-488e-9cdd-d9ad2e8cfff6",
+    "messages": [
+     {
+      "message_id": "51b1fe44-ed8a-495e-bbd5-ae1f85637936",
+      "role": "user",
+      "content": "A1",
+      "citations_json": "[]",
+      "document_version_id": "DV-8AA811C9D344",
+      "created_at": "2026-12-23 02:12:43",
+      "citations": []
+     },
+     {
+      "message_id": "17576135-3a7b-4153-9a2e-9affec9600dc",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-8AA811C9D344",
+      "created_at": "2026-12-23 02:12:43",
+      "citations": []
+     },
+     {
+      "message_id": "3c6ac4ad-f412-4147-9a09-518ef65a740b",
+      "role": "user",
+      "content": "A2",
+      "citations_json": "[]",
+      "document_version_id": "DV-8AA811C9D344",
+      "created_at": "2026-12-23 02:12:43",
+      "citations": []
+     },
+     {
+      "message_id": "50cab857-1247-413b-b666-20d028ed6dc9",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-8AA811C9D344",
+      "created_at": "2026-12-23 02:12:43",
+      "citations": []
+     }
+    ]
+   },
+   "text": null,
+   "len": 1002,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/71500138-a63f-45b3-9f23-c36657135adf/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "71500138-a63f-45b3-9f23-c36657135adf",
+    "messages": [
+     {
+      "message_id": "bdfb99d5-f689-4796-bc3d-5d3cddaebcdb",
+      "role": "user",
+      "content": "B1",
+      "citations_json": "[]",
+      "document_version_id": "DV-8AA811C9D344",
+      "created_at": "2026-12-23 02:12:43",
+      "citations": []
+     },
+     {
+      "message_id": "dedcde66-4140-4c62-bac3-93392c12c49b",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-8AA811C9D344",
+      "created_at": "2026-12-23 02:12:43",
+      "citations": []
+     }
+    ]
+   },
+   "text": null,
+   "len": 534,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/91fbc028-e11b-488e-9cdd-d9ad2e8cfff6/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "91fbc028-e11b-488e-9cdd-d9ad2e8cfff6",
+    "items": [
+     {
+      "major_code": "7140209",
+      "major_name": "Sư phạm Toán học"
+     }
+    ]
+   },
+   "text": null,
+   "len": 120,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/71500138-a63f-45b3-9f23-c36657135adf/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "71500138-a63f-45b3-9f23-c36657135adf",
+    "items": [
+     {
+      "major_code": "7140202",
+      "major_name": "Giáo dục Tiểu học"
+     }
+    ]
+   },
+   "text": null,
+   "len": 121,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  }
+ ]
+}
