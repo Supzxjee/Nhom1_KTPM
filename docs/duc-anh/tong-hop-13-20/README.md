@@ -26,7 +26,7 @@
 
 Bốn retry GQ-12-R02-RETRY1, GQ-14-R02-RETRY1, GQ-21-R01-RETRY1, GQ-21-R02-RETRY1 đều HTTP 200, bốn thuộc tính Pass sau đối chiếu PDF. Đức Anh chạy trực tiếp website bằng bốn phiên mới, history_limit=0. Model chính xác/cấu hình/commit server chưa được API công bố.
 
-#4 unit103 Pass; #12 CI73/smoke14 Pass có test trùng nhau, không cộng thành ca độc lập. #17 API13 Pass và UI8 kiểm tra cùng TC-SESSION-008. Chạy tay: Đức Anh 48/48 Pass; bổ sung 47 ca trên hcmuehub.online bằng Microsoft Edge ngày 21/12/2026; 33 ca Châu/Lâm chờ xác nhận. Khảo sát #12: Đức Anh đã hoàn thành nhật ký, khảo sát khoảng 45 phút ngày 21/12/2026; Bảo Châu và Kiến Lâm chưa điền. FR-01.09…11 vẫn là đề xuất, retest/hồi quy #26 thuộc Kiến Lâm.
+#4 unit103 Pass; #12 CI73/smoke14 Pass có test trùng nhau, không cộng thành ca độc lập. #17 API13 Pass và UI8 kiểm tra cùng TC-SESSION-008. TC-DA-001 chạy tay ngày 15/12/2026; 47 ca còn lại chạy ngày 23/12/2026 trên máy chủ QA cục bộ, do Claude điều khiển Chrome, 47/47 Pass; 33 ca Châu/Lâm chờ xác nhận. Khảo sát #12: cả ba thành viên chưa có nhật ký cá nhân. FR-01.09…11 vẫn là đề xuất, retest/hồi quy #26 thuộc Kiến Lâm.
 
 ## Cách đọc Excel
 

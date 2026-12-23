@@ -7,7 +7,7 @@ Người thực hiện: Đức Anh. Đức Anh thiết kế và chạy kiểm th
 - 13 mã ca TC-SESSION-001…013, 13 Pass, 0 Fail.
 - 319 kiểm tra, 209 request ASGI gồm chuẩn bị và thực thi.
 - 37 lần gọi hàm answer ở chế độ mock, 0 lượt gọi nhà cung cấp AI.
-- Đức Anh chạy tay 13/13 Pass trên hcmuehub.online bằng Microsoft Edge ngày 21/12/2026. Đã bổ sung kiểm tra UI xác nhận trước khi xóa cho TC-SESSION-008, 8/8 kiểm tra đạt.
+- Lượt trình duyệt ngày 23/12/2026: 13/13 Pass trên máy chủ QA cục bộ, Claude điều khiển Chrome, phụ trách Đức Anh. Đã bổ sung kiểm tra UI xác nhận trước khi xóa cho TC-SESSION-008, 8/8 kiểm tra đạt.
 
 ## Môi trường đợt API ngày 18/12/2026
 
@@ -40,7 +40,7 @@ Giữ thư mục đầu ra mới cho mỗi lần chạy. Không ghi đè nhật 
 
 13 ca có thiết kế và kết quả API. Các mức history_limit kiểm tra 0, 1, 3, mặc định 5, 10 và trường hợp ít tin hơn giới hạn. Lịch sử được quan sát ngay tại ranh giới gọi answer, không suy ra từ nội dung chatbot. Không có bug ứng dụng được phát hiện trong đợt này.
 
-FR-04.03 có thêm yêu cầu UI hỏi xác nhận trước xóa. Đợt này xác nhận API xóa đúng dữ liệu. UI xác nhận đã được Đức Anh thao tác trên trình duyệt và đối chiếu DB. Đức Anh chạy tay 13/13 Pass trên hcmuehub.online bằng Edge ngày 21/12/2026.
+FR-04.03 có thêm yêu cầu UI hỏi xác nhận trước xóa. Đợt này xác nhận API xóa đúng dữ liệu. UI xác nhận đã được Đức Anh thao tác trên trình duyệt và đối chiếu DB. Lượt trình duyệt ngày 23/12/2026: 13/13 Pass trên máy chủ QA cục bộ, Claude điều khiển Chrome, phụ trách Đức Anh.
 
 ## Nhật ký công cụ chạy
 
@@ -52,6 +52,6 @@ TC-SESSION-008 được kiểm tra thêm trên giao diện bản mã cố địn
 
 Minh chứng `UI/result.json`, các ảnh JPG, snapshot DB trước/sau và nhật ký request. Cancel không phát sinh DELETE. OK phát sinh đúng một DELETE trả 204. Dữ liệu B và ngành của A giữ nguyên. Mã A tiếp tục dùng được sau xóa. `UI/environment.json` ghi cấu hình fixture loopback, mô hình mock, đăng nhập tắt. Không kiểm tra website đang triển khai trong lượt này.
 
-Phần thiết kế, thực thi API và kiểm tra UI xác nhận xóa của issue #17 đã có minh chứng để reviewer xem. Các lượt do Đức Anh thực hiện được ghi đúng người thực thi. Trạng thái issue được theo dõi riêng. Chạy tay 13/13 Pass được ghi trong [kết quả ngày 21/12/2026](../ThuCong/KetQua_20261221.csv).
+Phần thiết kế, thực thi API và kiểm tra UI xác nhận xóa của issue #17 đã có minh chứng để reviewer xem. Các lượt do Đức Anh thực hiện được ghi đúng người thực thi. Trạng thái issue được theo dõi riêng. Lượt trình duyệt 13/13 Pass nằm trong [kết quả ngày 23/12/2026](../ThuCong/trinh-duyet-20261223/README.md).
 
 
