@@ -1,0 +1,47 @@
+{
+ "id": "TC-DA-013",
+ "at": "2026-12-23T09:12:08+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true,
+  "khong_goi": true,
+  "lich_su_nguyen": true
+ },
+ "actual": "HTTP 422. INVALID_REQUEST (body.extra): Dữ liệu yêu cầu không đúng định dạng. 0 lần gọi mô hình; 0 tin, giữ nguyên.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/chat",
+   "sent": {
+    "question": "Toán",
+    "history_limit": 0,
+    "extra": 1,
+    "session_id": "ccaa60d7-2de8-42ca-9e40-1616bb05b771"
+   },
+   "status": 422,
+   "body": {
+    "error": {
+     "code": "INVALID_REQUEST",
+     "message": "Dữ liệu yêu cầu không đúng định dạng.",
+     "field": "body.extra"
+    }
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/ccaa60d7-2de8-42ca-9e40-1616bb05b771/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "ccaa60d7-2de8-42ca-9e40-1616bb05b771",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "TC-DA-015",
+ "at": "2026-12-23T09:12:10+07:00",
+ "checks": {
+  "http": true,
+  "nganh": true
+ },
+ "actual": "HTTP 200. Sư phạm Toán học",
+ "http": [
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:55191/api/majors/7140209?year=2026",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "official_program_code": "7140209",
+    "major_code_7": "7140209",
+    "major_name": "Sư phạm Toán học",
+    "admission_year": 2026,
+    "campus_code": "SPS",
+    "program_label": "",
+    "program_group": "Đào tạo giáo viên",
+    "source_id": "SRC-2026-NGUONG",
+    "document_version_id": "DV-DRAFT-001",
+    "dataset_status": "Xác nhận trong thông báo ngưỡng; chờ phụ lục chính thức",
+    "source_url": "https://tuyensinh.hcmue.edu.vn/index.php?Itemid=9677&id=27823&lang=vi&option=com_content&site=183&view=article",
+    "notes": "Điểm ngưỡng KHÔNG phải điểm trúng tuyển. Chờ đối chiếu phụ lục SPS chỉ tiêu/tổ hợp chính thức."
+   },
+   "text": null
+  }
+ ]
+}

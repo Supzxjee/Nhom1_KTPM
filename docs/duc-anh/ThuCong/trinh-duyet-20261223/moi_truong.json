@@ -1,0 +1,10 @@
+{
+ "trinh_duyet": "Google Chrome 159.0.8154.112",
+ "may_chu": "uvicorn cục bộ, SQLite tạm, LLM mock, nguồn QA",
+ "commit": "69419a8a4e8a6e7419aa4fd347327544ea777e6a",
+ "cong_cu": "Claude điều khiển Chrome qua Playwright",
+ "phu_trach": "Lê Đức Anh",
+ "tong": 47,
+ "pass": 47,
+ "luc": "2026-12-23T09:12:55+07:00"
+}

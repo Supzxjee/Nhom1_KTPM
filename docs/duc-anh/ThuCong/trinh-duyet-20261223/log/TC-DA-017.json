@@ -1,0 +1,26 @@
+{
+ "id": "TC-DA-017",
+ "at": "2026-12-23T09:12:12+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true
+ },
+ "actual": "HTTP 404. MAJOR_NOT_FOUND (major_code): Không tìm thấy mã ngành trong danh mục đang hỗ trợ.",
+ "http": [
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:55191/api/majors/9999999?year=2026",
+   "sent": null,
+   "status": 404,
+   "body": {
+    "error": {
+     "code": "MAJOR_NOT_FOUND",
+     "message": "Không tìm thấy mã ngành trong danh mục đang hỗ trợ.",
+     "field": "major_code"
+    }
+   },
+   "text": null
+  }
+ ]
+}

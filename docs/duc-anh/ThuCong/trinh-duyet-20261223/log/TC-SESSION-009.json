@@ -1,0 +1,174 @@
+{
+ "id": "TC-SESSION-009",
+ "at": "2026-12-23T09:12:50+07:00",
+ "checks": {
+  "404": true,
+  "khong_goi": true,
+  "doi_chung": true
+ },
+ "actual": "Cả 3 yêu cầu trả 404 SESSION_NOT_FOUND; phiên đối chứng giữ nguyên.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "f61ea164-71e2-4c0b-97b3-b80867174c5b"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/chat",
+   "sent": {
+    "session_id": "f61ea164-71e2-4c0b-97b3-b80867174c5b",
+    "question": "Đối chứng",
+    "history_limit": 0
+   },
+   "status": 200,
+   "body": {
+    "session_id": "f61ea164-71e2-4c0b-97b3-b80867174c5b",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "DV-CF9819F97FE6",
+    "mode": "mock"
+   },
+   "text": null,
+   "len": 209,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/f61ea164-71e2-4c0b-97b3-b80867174c5b/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "f61ea164-71e2-4c0b-97b3-b80867174c5b",
+    "messages": [
+     {
+      "message_id": "2a9b964a-f37a-4e98-8494-22821eff2ffa",
+      "role": "user",
+      "content": "Đối chứng",
+      "citations_json": "[]",
+      "document_version_id": "DV-CF9819F97FE6",
+      "created_at": "2026-12-23 02:12:50",
+      "citations": []
+     },
+     {
+      "message_id": "14ccf16f-6a99-4433-93ad-7407aab66491",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-CF9819F97FE6",
+      "created_at": "2026-12-23 02:12:50",
+      "citations": []
+     }
+    ]
+   },
+   "text": null,
+   "len": 541,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/5320d031-9140-41c1-b27b-b6d092f0135e/messages",
+   "sent": null,
+   "status": 404,
+   "body": {
+    "error": {
+     "code": "SESSION_NOT_FOUND",
+     "message": "Không tìm thấy phiên hội thoại.",
+     "field": "session_id"
+    }
+   },
+   "text": null,
+   "len": 103,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "DELETE",
+   "url": "/api/sessions/5320d031-9140-41c1-b27b-b6d092f0135e/messages",
+   "sent": null,
+   "status": 404,
+   "body": {
+    "error": {
+     "code": "SESSION_NOT_FOUND",
+     "message": "Không tìm thấy phiên hội thoại.",
+     "field": "session_id"
+    }
+   },
+   "text": null,
+   "len": 103,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/chat",
+   "sent": {
+    "session_id": "5320d031-9140-41c1-b27b-b6d092f0135e",
+    "question": "Toán",
+    "history_limit": 0
+   },
+   "status": 404,
+   "body": {
+    "error": {
+     "code": "SESSION_NOT_FOUND",
+     "message": "Không tìm thấy phiên hội thoại.",
+     "field": "session_id"
+    }
+   },
+   "text": null,
+   "len": 103,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/f61ea164-71e2-4c0b-97b3-b80867174c5b/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "f61ea164-71e2-4c0b-97b3-b80867174c5b",
+    "messages": [
+     {
+      "message_id": "2a9b964a-f37a-4e98-8494-22821eff2ffa",
+      "role": "user",
+      "content": "Đối chứng",
+      "citations_json": "[]",
+      "document_version_id": "DV-CF9819F97FE6",
+      "created_at": "2026-12-23 02:12:50",
+      "citations": []
+     },
+     {
+      "message_id": "14ccf16f-6a99-4433-93ad-7407aab66491",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-CF9819F97FE6",
+      "created_at": "2026-12-23 02:12:50",
+      "citations": []
+     }
+    ]
+   },
+   "text": null,
+   "len": 541,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "id": "TC-SESSION-005",
+ "at": "2026-12-23T09:12:45+07:00",
+ "checks": {
+  "4tin_limit0": true
+ },
+ "actual": "4 tin, limit=0: gửi 0 tin, còn 6 tin. ",
+ "http": [
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 201,
+   "body": {
+    "session_id": "b6ab95a9-bf9f-4473-9813-c669d602aa0c"
+   },
+   "text": null,
+   "len": 53,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/chat",
+   "sent": {
+    "session_id": "b6ab95a9-bf9f-4473-9813-c669d602aa0c",
+    "question": "Câu cũ 0",
+    "history_limit": 0
+   },
+   "status": 200,
+   "body": {
+    "session_id": "b6ab95a9-bf9f-4473-9813-c669d602aa0c",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "DV-8491AEC5F253",
+    "mode": "mock"
+   },
+   "text": null,
+   "len": 209,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/chat",
+   "sent": {
+    "session_id": "b6ab95a9-bf9f-4473-9813-c669d602aa0c",
+    "question": "Câu cũ 1",
+    "history_limit": 0
+   },
+   "status": 200,
+   "body": {
+    "session_id": "b6ab95a9-bf9f-4473-9813-c669d602aa0c",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "DV-8491AEC5F253",
+    "mode": "mock"
+   },
+   "text": null,
+   "len": 209,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/b6ab95a9-bf9f-4473-9813-c669d602aa0c/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "b6ab95a9-bf9f-4473-9813-c669d602aa0c",
+    "messages": [
+     {
+      "message_id": "894e0a49-7729-48cf-9306-280d68980744",
+      "role": "user",
+      "content": "Câu cũ 0",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     },
+     {
+      "message_id": "acd5e210-f48d-4ad9-a384-b4e48e73799f",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     },
+     {
+      "message_id": "87e7dc23-46b2-42c5-9a67-301ce850e163",
+      "role": "user",
+      "content": "Câu cũ 1",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     },
+     {
+      "message_id": "ef66506c-2a8d-42e6-bb16-884d2212ae9a",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     }
+    ]
+   },
+   "text": null,
+   "len": 1014,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "POST",
+   "url": "/api/chat",
+   "sent": {
+    "session_id": "b6ab95a9-bf9f-4473-9813-c669d602aa0c",
+    "question": "Câu mới",
+    "history_limit": 0
+   },
+   "status": 200,
+   "body": {
+    "session_id": "b6ab95a9-bf9f-4473-9813-c669d602aa0c",
+    "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+    "citations": [],
+    "document_version_id": "DV-8491AEC5F253",
+    "mode": "mock"
+   },
+   "text": null,
+   "len": 209,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/b6ab95a9-bf9f-4473-9813-c669d602aa0c/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "b6ab95a9-bf9f-4473-9813-c669d602aa0c",
+    "messages": [
+     {
+      "message_id": "894e0a49-7729-48cf-9306-280d68980744",
+      "role": "user",
+      "content": "Câu cũ 0",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     },
+     {
+      "message_id": "acd5e210-f48d-4ad9-a384-b4e48e73799f",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     },
+     {
+      "message_id": "87e7dc23-46b2-42c5-9a67-301ce850e163",
+      "role": "user",
+      "content": "Câu cũ 1",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     },
+     {
+      "message_id": "ef66506c-2a8d-42e6-bb16-884d2212ae9a",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     },
+     {
+      "message_id": "8b64332f-de2f-4db6-bf8f-8576548ee11a",
+      "role": "user",
+      "content": "Câu mới",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     },
+     {
+      "message_id": "b7bbe35d-30b0-46d7-a904-b9877b8f5d0a",
+      "role": "assistant",
+      "content": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+      "citations_json": "[]",
+      "document_version_id": "DV-8491AEC5F253",
+      "created_at": "2026-12-23 02:12:45",
+      "citations": []
+     }
+    ]
+   },
+   "text": null,
+   "len": 1487,
+   "auth": null,
+   "cache": null,
+   "note": ""
+  }
+ ]
+}

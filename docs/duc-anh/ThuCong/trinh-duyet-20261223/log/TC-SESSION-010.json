@@ -1,0 +1,162 @@
+{
+ "id": "TC-SESSION-010",
+ "at": "2026-12-23T09:12:51+07:00",
+ "checks": {
+  "401": true,
+  "basic": true,
+  "no_store": true,
+  "db": true,
+  "khong_goi": true
+ },
+ "actual": "8/8 yêu cầu trả 401 TEAM_LOGIN_REQUIRED, có Basic và no-store; DB không đổi, không gọi mô hình.",
+ "http": [
+  {
+   "method": "GET",
+   "url": "/",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Không Authorization"
+  },
+  {
+   "method": "GET",
+   "url": "/docs",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Không Authorization"
+  },
+  {
+   "method": "GET",
+   "url": "/openapi.json",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Không Authorization"
+  },
+  {
+   "method": "GET",
+   "url": "/api/majors",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Không Authorization"
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/901a712c-2ecd-4017-a3c9-0dfb2eba151e/messages",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Không Authorization"
+  },
+  {
+   "method": "DELETE",
+   "url": "/api/sessions/901a712c-2ecd-4017-a3c9-0dfb2eba151e/messages",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Không Authorization"
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Không Authorization"
+  },
+  {
+   "method": "POST",
+   "url": "/api/chat",
+   "sent": {
+    "session_id": "901a712c-2ecd-4017-a3c9-0dfb2eba151e",
+    "question": "Toán",
+    "history_limit": 0
+   },
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Không Authorization"
+  }
+ ]
+}

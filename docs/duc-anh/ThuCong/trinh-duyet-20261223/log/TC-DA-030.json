@@ -1,0 +1,155 @@
+{
+ "id": "TC-DA-030",
+ "at": "2026-12-23T09:12:31+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true,
+  "khong_goi": true,
+  "lich_su_nguyen": true
+ },
+ "actual": "HTTP 422. INVALID_HISTORY_LIMIT (history_limit): history_limit phải từ 0 đến 10. 0 lần gọi mô hình; 12 tin, giữ nguyên.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/chat",
+   "sent": {
+    "question": "Chỉ tiêu Toán 7140209?",
+    "history_limit": 11,
+    "session_id": "c281354a-260a-47cf-85b7-7d6be00ceaf5"
+   },
+   "status": 422,
+   "body": {
+    "error": {
+     "code": "INVALID_HISTORY_LIMIT",
+     "message": "history_limit phải từ 0 đến 10.",
+     "field": "history_limit"
+    }
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/c281354a-260a-47cf-85b7-7d6be00ceaf5/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "c281354a-260a-47cf-85b7-7d6be00ceaf5",
+    "messages": [
+     {
+      "message_id": "2198d66f-a003-40e6-8ad3-e87a233daf55",
+      "role": "user",
+      "content": "M01",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "a6500d3e-42ab-430b-9c61-fdb3655505a1",
+      "role": "assistant",
+      "content": "M02",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "8f6ee156-2890-4216-9e65-90fba963ef60",
+      "role": "user",
+      "content": "M03",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "cfc6f441-c144-4812-839f-8e11e37c1808",
+      "role": "assistant",
+      "content": "M04",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "72086f08-d1c2-4b99-9cac-db290e4245f3",
+      "role": "user",
+      "content": "M05",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "af1f370b-c135-41c0-9fa7-eb31ada3e2cf",
+      "role": "assistant",
+      "content": "M06",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "c8967729-8549-4357-a272-c04cabe2d16e",
+      "role": "user",
+      "content": "M07",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "d27b95a6-86b2-47ef-94c9-9768d8523941",
+      "role": "assistant",
+      "content": "M08",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "bfcc9561-158c-47ac-b839-aaaf08f7ccf5",
+      "role": "user",
+      "content": "M09",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "8b4bd8e3-023d-49ff-bb26-056bfc673ebb",
+      "role": "assistant",
+      "content": "M10",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "e317c761-9a13-4e38-a965-609c6758733d",
+      "role": "user",
+      "content": "M11",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     },
+     {
+      "message_id": "5ca42b42-80f8-400a-a30e-be137acc023a",
+      "role": "assistant",
+      "content": "M12",
+      "citations_json": "[]",
+      "document_version_id": null,
+      "created_at": "2026-12-23 02:12:30",
+      "citations": []
+     }
+    ]
+   },
+   "text": null,
+   "len": 2292,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}
