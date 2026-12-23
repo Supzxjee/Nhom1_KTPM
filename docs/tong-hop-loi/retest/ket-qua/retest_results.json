@@ -1,0 +1,539 @@
+{
+  "meta": {
+    "run_at": "2026-12-20T14:09:05.855059+07:00",
+    "commit": "81a8a0df9fddc2ce81265d91fddae0051282fdd0",
+    "python": "3.13.18",
+    "note": "Retest trên mã ứng dụng chưa sửa; LLM mock hoặc hàm trả cố định, không gọi Gemini."
+  },
+  "results": [
+    {
+      "id": "RT-28",
+      "issue": "#28",
+      "bug": "BUG-01",
+      "expected": "Mỗi phiên lưu tối đa 5 ngành; yêu cầu thứ 6 trở đi nhận 409 FAVORITES_FULL",
+      "actual": "15/20 phiên lưu quá 5 ngành; số ngành lưu được: [5, 6, 7, 8, 9, 10, 11, 12]",
+      "still_reproduces": true,
+      "frequency": "15/20",
+      "trials": [
+        {
+          "trial": 1,
+          "session_id": "dbffc98a-d1c1-4f46-b188-480d4fe1e549",
+          "status_codes": [
+            200,
+            200,
+            409,
+            200,
+            409,
+            409,
+            200,
+            409,
+            409,
+            200,
+            409,
+            409
+          ],
+          "saved": 5
+        },
+        {
+          "trial": 2,
+          "session_id": "f83d56e6-03a8-4298-bbf4-00a898029359",
+          "status_codes": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            409,
+            409,
+            409,
+            409,
+            409,
+            200,
+            200
+          ],
+          "saved": 7
+        },
+        {
+          "trial": 3,
+          "session_id": "635e0a18-cf14-4758-93d4-6702de8beb87",
+          "status_codes": [
+            200,
+            200,
+            409,
+            200,
+            409,
+            200,
+            200,
+            409,
+            409,
+            409,
+            409,
+            409
+          ],
+          "saved": 5
+        },
+        {
+          "trial": 4,
+          "session_id": "42b7b2d8-526a-47b4-884f-d52c350f89a0",
+          "status_codes": [
+            200,
+            200,
+            409,
+            409,
+            200,
+            409,
+            409,
+            200,
+            409,
+            200,
+            200,
+            409
+          ],
+          "saved": 6
+        },
+        {
+          "trial": 5,
+          "session_id": "37eadc34-cbb8-4fdc-85eb-5f596546ab56",
+          "status_codes": [
+            200,
+            200,
+            200,
+            409,
+            200,
+            409,
+            409,
+            200,
+            409,
+            409,
+            200,
+            409
+          ],
+          "saved": 6
+        },
+        {
+          "trial": 6,
+          "session_id": "201b8d22-5727-4d70-97fa-91b3e8e9e5aa",
+          "status_codes": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "saved": 12
+        },
+        {
+          "trial": 7,
+          "session_id": "8ebd4e68-4b50-469f-ace6-18778670e1d7",
+          "status_codes": [
+            200,
+            409,
+            409,
+            200,
+            200,
+            200,
+            409,
+            409,
+            409,
+            200,
+            409,
+            409
+          ],
+          "saved": 5
+        },
+        {
+          "trial": 8,
+          "session_id": "bf4d311a-6124-4647-96fb-f3a665049c03",
+          "status_codes": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            409,
+            200,
+            200,
+            200,
+            409,
+            409,
+            409
+          ],
+          "saved": 8
+        },
+        {
+          "trial": 9,
+          "session_id": "eba47026-d2b3-4f5a-b8af-511359ffb3be",
+          "status_codes": [
+            200,
+            200,
+            409,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            409,
+            409,
+            200
+          ],
+          "saved": 9
+        },
+        {
+          "trial": 10,
+          "session_id": "7a8186c9-824e-4d7d-aee0-a16d4519ba0a",
+          "status_codes": [
+            409,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            409,
+            409,
+            409,
+            409,
+            200
+          ],
+          "saved": 7
+        },
+        {
+          "trial": 11,
+          "session_id": "3aed71f7-3274-4c18-84f6-7ad0e660d28f",
+          "status_codes": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            409,
+            200,
+            409,
+            200,
+            200,
+            200
+          ],
+          "saved": 10
+        },
+        {
+          "trial": 12,
+          "session_id": "7c2e6e6f-7f01-4103-9b6a-fd7d77cec54b",
+          "status_codes": [
+            200,
+            200,
+            409,
+            200,
+            200,
+            200,
+            200,
+            200,
+            409,
+            409,
+            409,
+            200
+          ],
+          "saved": 8
+        },
+        {
+          "trial": 13,
+          "session_id": "e90d1a2a-7376-46bb-b111-1cee682efa80",
+          "status_codes": [
+            200,
+            200,
+            200,
+            409,
+            200,
+            200,
+            200,
+            200,
+            409,
+            200,
+            409,
+            200
+          ],
+          "saved": 9
+        },
+        {
+          "trial": 14,
+          "session_id": "4de6c40a-44d6-494e-8280-cab8e58760c5",
+          "status_codes": [
+            200,
+            200,
+            409,
+            200,
+            200,
+            200,
+            409,
+            200,
+            200,
+            409,
+            409,
+            409
+          ],
+          "saved": 7
+        },
+        {
+          "trial": 15,
+          "session_id": "35b9629f-d516-4934-8074-fe81d94eba85",
+          "status_codes": [
+            200,
+            200,
+            200,
+            200,
+            409,
+            409,
+            200,
+            409,
+            200,
+            409,
+            409,
+            409
+          ],
+          "saved": 6
+        },
+        {
+          "trial": 16,
+          "session_id": "27ba362d-14e4-4260-8dbf-f0b3a0040d3d",
+          "status_codes": [
+            409,
+            200,
+            409,
+            200,
+            200,
+            200,
+            409,
+            200,
+            409,
+            409,
+            409,
+            409
+          ],
+          "saved": 5
+        },
+        {
+          "trial": 17,
+          "session_id": "507df80a-4497-4bcd-9723-2bc09d95cb31",
+          "status_codes": [
+            200,
+            200,
+            409,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "saved": 11
+        },
+        {
+          "trial": 18,
+          "session_id": "1664eef1-718e-470f-9e44-6131fec28d13",
+          "status_codes": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            409,
+            409,
+            409,
+            200,
+            409,
+            200,
+            409
+          ],
+          "saved": 7
+        },
+        {
+          "trial": 19,
+          "session_id": "b73bc1b4-136f-439a-a210-8511fcdd85bb",
+          "status_codes": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            409,
+            409,
+            200,
+            200,
+            200,
+            409,
+            409
+          ],
+          "saved": 8
+        },
+        {
+          "trial": 20,
+          "session_id": "9c9f39dd-2b6f-4fd8-aa4f-01047fc5c82f",
+          "status_codes": [
+            409,
+            200,
+            409,
+            200,
+            409,
+            409,
+            409,
+            200,
+            200,
+            409,
+            200,
+            409
+          ],
+          "saved": 5
+        }
+      ]
+    },
+    {
+      "id": "RT-29",
+      "issue": "#29",
+      "bug": "BUG-02",
+      "expected": "DB mới chưa có bản được quản trị viên xác minh: không có tài liệu active; chat trả 503 NO_ACTIVE_DOCUMENT",
+      "actual": "document_versions=[{'version_id': 'DV-SEED-HCMUE_SP', 'source_id': 'HCMUE-SPS-2026', 'status': 'active'}]; POST /api/chat → HTTP 200",
+      "still_reproduces": true,
+      "frequency": "1/1 (xác định)",
+      "chat_status": 200,
+      "chat_body": {
+        "session_id": "f3e04cbb-b19d-4f98-ae7a-6a72d058a3df",
+        "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: 12 7140209 \nSư phạm Toán học \n(đào tạo tại trụ sở \nchính) \n7140209 Sư phạm Toán học 140 \n1. Xét tuyển thẳng \n2. Ưu tiên xét tuyển \n3. Xét tuyển sử dụng kết quả học tập \nTHPT kết hợp thi ĐGNLCB: \n   A00TO - Toán, Vật lí, Hóa học (Toán)",
+        "citations": [
+          {
+            "source_id": "HCMUE-SPS-2026",
+            "document_version_id": "DV-SEED-HCMUE_SP",
+            "section": "Đoạn 13"
+          },
+          {
+            "source_id": "HCMUE-SPS-2026",
+            "document_version_id": "DV-SEED-HCMUE_SP",
+            "section": "Đoạn 14"
+          },
+          {
+            "source_id": "HCMUE-SPS-2026",
+            "document_version_id": "DV-SEED-HCMUE_SP",
+            "section": "Đoạn 17"
+          },
+          {
+            "source_id": "HCMUE-SPS-2026",
+            "document_version_id": "DV-SEED-HCMUE_SP",
+            "section": "Đoạn 15"
+          },
+          {
+            "source_id": "HCMUE-SPS-2026",
+            "document_version_id": "DV-SEED-HCMUE_SP",
+            "section": "Đoạn 16"
+          }
+        ],
+        "document_version_id": "DV-SEED-HCMUE_SP",
+        "mode": "mock"
+      }
+    },
+    {
+      "id": "RT-B03",
+      "issue": "(chưa tạo)",
+      "bug": "BUG-03",
+      "expected": "Câu trả lời \"chưa tìm thấy\" (dù có xuống dòng) không kèm nguồn – citations rỗng",
+      "actual": "Có xuống dòng → citations ['Đoạn 2', 'Đoạn 5', 'Đoạn 11', 'Đoạn 12', 'Đoạn 18']; nguyên văn → citations []",
+      "still_reproduces": true,
+      "frequency": "1/1 (xác định khi mô hình chèn xuống dòng; 1/60 lượt Gemini thật)",
+      "variants": [
+        {
+          "variant": "fallback có xuống dòng (giống Gemini ở GQ-38 lượt 1)",
+          "http": 200,
+          "answer": "Chưa\ntìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+          "citations": [
+            "Đoạn 2",
+            "Đoạn 5",
+            "Đoạn 11",
+            "Đoạn 12",
+            "Đoạn 18"
+          ]
+        },
+        {
+          "variant": "fallback nguyên văn (đối chứng)",
+          "http": 200,
+          "answer": "Chưa tìm thấy thông tin có căn cứ trong tài liệu tuyển sinh đang kích hoạt.",
+          "citations": []
+        }
+      ]
+    },
+    {
+      "id": "RT-31a",
+      "issue": "#31",
+      "case": "GQ-01",
+      "retrieved": [
+        "Đoạn 14",
+        "Đoạn 17",
+        "Đoạn 15",
+        "Đoạn 18",
+        "Đoạn 13"
+      ],
+      "chunks_containing_answer": [
+        "Đoạn 2"
+      ],
+      "still_reproduces": true,
+      "actual": "5 đoạn truy xuất ['Đoạn 14', 'Đoạn 17', 'Đoạn 15', 'Đoạn 18', 'Đoạn 13']; đoạn chứa \"Mã tuyển sinh: SPS\": ['Đoạn 2']"
+    },
+    {
+      "id": "RT-31b",
+      "issue": "#31",
+      "case": "GQ-02",
+      "retrieved": [
+        "Đoạn 2",
+        "Đoạn 5",
+        "Đoạn 11",
+        "Đoạn 12",
+        "Đoạn 18"
+      ],
+      "chunks_containing_answer": [
+        "Đoạn 1"
+      ],
+      "still_reproduces": true,
+      "actual": "5 đoạn truy xuất ['Đoạn 2', 'Đoạn 5', 'Đoạn 11', 'Đoạn 12', 'Đoạn 18']; đoạn chứa \"TRƯỜNG ĐẠI HỌC SƯ PHẠM\": ['Đoạn 1']"
+    },
+    {
+      "id": "RT-37",
+      "issue": "#37",
+      "case": "GQ-24",
+      "retrieved": [
+        "Đoạn 2",
+        "Đoạn 3",
+        "Đoạn 7",
+        "Đoạn 8",
+        "Đoạn 20"
+      ],
+      "chunks_containing_answer": [
+        "Đoạn 25"
+      ],
+      "still_reproduces": true,
+      "actual": "5 đoạn truy xuất ['Đoạn 2', 'Đoạn 3', 'Đoạn 7', 'Đoạn 8', 'Đoạn 20']; đoạn chứa \"7140246\": ['Đoạn 25']"
+    },
+    {
+      "id": "RT-32",
+      "issue": "#32",
+      "case": "GQ-04",
+      "retrieved": [
+        "Đoạn 2",
+        "Đoạn 11",
+        "Đoạn 18",
+        "Đoạn 21",
+        "Đoạn 34"
+      ],
+      "total_chunks": 50,
+      "still_reproduces": true,
+      "actual": "Chỉ 5/50 đoạn được đưa vào mô hình (['Đoạn 2', 'Đoạn 11', 'Đoạn 18', 'Đoạn 21', 'Đoạn 34']); danh mục TT 1–48 trải trên nhiều đoạn nên không thể đếm đủ"
+    }
+  ]
+}
