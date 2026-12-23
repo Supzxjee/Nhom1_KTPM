@@ -10,3 +10,15 @@
 Lượt chạy đầu báo TC-DA-013 sai do script so tên trường quá chặt: API trả `body.extra`, vẫn nêu đúng trường `extra`. Đã sửa phép so và chạy lại toàn bộ.
 
 [Kết quả](KetQua_TrinhDuyet.csv) · [Môi trường](moi_truong.json) · `anh/` · `log/`
+
+## Tự chạy lại trên Windows
+
+Mở PowerShell tại thư mục gốc của repo, máy có Google Chrome và mạng.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install playwright
+$env:PYTHONUTF8='1'
+.\.venv\Scripts\python.exe docs\duc-anh\ThuCong\trinh-duyet-20261223\chay_trinh_duyet.py --root . --nguoi-chay "Lê Đức Anh" --out docs\duc-anh\ThuCong\trinh-duyet-tu-chay
+```
+
+`--nguoi-chay` ghi đúng người gõ lệnh. Kết quả nằm trong thư mục `--out`, không ghi đè lượt này.

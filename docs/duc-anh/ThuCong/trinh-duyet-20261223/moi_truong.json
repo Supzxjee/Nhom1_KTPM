@@ -1,8 +1,9 @@
 {
  "trinh_duyet": "Google Chrome 159.0.8154.112",
  "may_chu": "uvicorn cục bộ, SQLite tạm, LLM mock, nguồn QA",
- "commit": "69419a8a4e8a6e7419aa4fd347327544ea777e6a",
- "cong_cu": "Claude điều khiển Chrome qua Playwright",
+ "commit": "08947e6ef47e8ae43552e39559ae92023c32b498",
+ "hinh_thuc": "Script Playwright điều khiển Chrome",
+ "nguoi_chay": "Claude (công cụ AI)",
  "phu_trach": "Lê Đức Anh",
  "tong": 47,
  "pass": 47,

@@ -1,14 +1,14 @@
 """Chạy 47 ca (TC-DA-002…035, TC-SESSION-001…013) qua trình duyệt Chrome thật, có chụp ảnh.
 Máy chủ uvicorn thật, DB tạm, LLM mock, nguồn QA. Lượt chạy do công cụ điều khiển, không phải người bấm.
-Dùng: python chay_trinh_duyet.py --root <repo> --swagger <swagger-ui-dist> [--chrome /usr/bin/google-chrome]
+Dùng: python chay_trinh_duyet.py --root <repo> --nguoi-chay "<tên người chạy>" --out <thư mục mới>
 """
 import argparse, base64, csv, html, json, os, socket, subprocess, sys, tempfile, time, uuid
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import httpx
 from playwright.sync_api import sync_playwright
-P=argparse.ArgumentParser(); P.add_argument('--root',required=True); P.add_argument('--swagger',required=True); P.add_argument('--chrome',default='/usr/bin/google-chrome')
-A=P.parse_args(); ROOT=Path(A.root).resolve(); OUT=Path(__file__).resolve().parent; SW=Path(A.swagger)
+P=argparse.ArgumentParser(); P.add_argument('--root',required=True); P.add_argument('--swagger',default=''); P.add_argument('--chrome',default=''); P.add_argument('--nguoi-chay',required=True,help='Ai hoặc công cụ nào thật sự chạy lệnh này'); P.add_argument('--out',default='')
+A=P.parse_args(); ROOT=Path(A.root).resolve(); OUT=Path(A.out).resolve() if A.out else Path(__file__).resolve().parent; (OUT/'anh').mkdir(parents=True,exist_ok=True); SW=Path(A.swagger) if A.swagger else None
 TZ=timezone(timedelta(hours=7)); now=lambda: datetime.now(TZ).isoformat(timespec='seconds')
 AU=('qa-session-group','synthetic-session-password'); TOKEN='synthetic-admin-token'
 SRV='''
@@ -70,10 +70,10 @@ def swagger(pg,s,method,path,params,body,name):
     e=b.locator('.responses-wrapper'); e.scroll_into_view_if_needed(); b.screenshot(path=str(OUT/'anh'/name))
     return 'anh/'+name,{'method':method.upper(),'url':r.url,'sent':json.loads(r.request.post_data) if r.request.post_data else None,'status':r.status,'body':json.loads(txt) if txt else None,'text':None}
 with sync_playwright() as pw:
-    br=pw.chromium.launch(executable_path=A.chrome)
+    br=pw.chromium.launch(executable_path=A.chrome) if A.chrome else pw.chromium.launch(channel='chrome')
     cfg=json.loads((ROOT/'docs/duc-anh/ThietKe/EP_BVA.json').read_text('utf8'))
     s=Server(False,'Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS')
-    cx=br.new_context(viewport={'width':1280,'height':900},locale='vi-VN'); cx.route('**/cdn.jsdelivr.net/**',cdn); cx.route('**/fastapi.tiangolo.com/**',lambda r:r.abort()); pg=cx.new_page(); pg._u=s.u
+    cx=br.new_context(viewport={'width':1280,'height':900},locale='vi-VN'); SW and cx.route('**/cdn.jsdelivr.net/**',cdn); cx.route('**/fastapi.tiangolo.com/**',lambda r:r.abort()); pg=cx.new_page(); pg._u=s.u
     for c in cfg['cases']:
         i=c['id']
         if i=='TC-DA-001': continue
@@ -116,7 +116,7 @@ with sync_playwright() as pw:
     for n,t in T.items():
         i=f'TC-SESSION-{n:03}'; s=Server(True,'Ngành Sư phạm Toán học mã 7140209, nguồn QA tổng hợp.\n\nNgành Giáo dục Tiểu học mã 7140202, nguồn QA tổng hợp.')
         cred={} if n in(10,11,13) else {'http_credentials':{'username':AU[0],'password':AU[1]}}
-        cx=br.new_context(viewport={'width':1280,'height':900},locale='vi-VN',**cred); cx.route('**/cdn.jsdelivr.net/**',cdn); cx.route('**/fastapi.tiangolo.com/**',lambda r:r.abort()); pg=cx.new_page(); pg._u=s.u; pg.goto(s.u+'/health'); pg.evaluate('x=>{window.__anon=x}',n in(10,11,13))
+        cx=br.new_context(viewport={'width':1280,'height':900},locale='vi-VN',**cred); SW and cx.route('**/cdn.jsdelivr.net/**',cdn); cx.route('**/fastapi.tiangolo.com/**',lambda r:r.abort()); pg=cx.new_page(); pg._u=s.u; pg.goto(s.u+'/health'); pg.evaluate('x=>{window.__anon=x}',n in(10,11,13))
         log=[]; shots=[]; ck={}; act=''
         def f(m,u,b=None,h=None,note=''):
             r=pg.evaluate(FETCH,[m,u,b,h]); r['note']=note; log.append(r); return r
@@ -170,5 +170,5 @@ with sync_playwright() as pw:
         shots.append(panel(pg,i,t,log,act,f'{i}_bang-http.png')); record(i,ck,act,shots,log); cx.close(); s.stop()
     ver=br.version; br.close()
 with open(OUT/'KetQua_TrinhDuyet.csv','w',encoding='utf-8-sig',newline='') as fh: w=csv.writer(fh); w.writerow(['Mã ca','Kết quả','Kết quả thực tế','Ảnh','Thời điểm (UTC+7)']); w.writerows(rows)
-(OUT/'moi_truong.json').write_text(json.dumps({'trinh_duyet':'Google Chrome '+ver,'may_chu':'uvicorn cục bộ, SQLite tạm, LLM mock, nguồn QA','commit':subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True).strip(),'cong_cu':'Claude điều khiển Chrome qua Playwright','phu_trach':'Lê Đức Anh','tong':len(rows),'pass':sum(r[1]=='Pass' for r in rows),'luc':now()},ensure_ascii=False,indent=1),encoding='utf8')
+(OUT/'moi_truong.json').write_text(json.dumps({'trinh_duyet':'Google Chrome '+ver,'may_chu':'uvicorn cục bộ, SQLite tạm, LLM mock, nguồn QA','commit':subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True).strip(),'hinh_thuc':'Script Playwright điều khiển Chrome','nguoi_chay':A.nguoi_chay,'phu_trach':'Lê Đức Anh','tong':len(rows),'pass':sum(r[1]=='Pass' for r in rows),'luc':now()},ensure_ascii=False,indent=1),encoding='utf8')
 print(len(rows),sum(r[1]=='Pass' for r in rows))
