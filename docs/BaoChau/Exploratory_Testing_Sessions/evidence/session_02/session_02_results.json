@@ -1,0 +1,101 @@
+{
+  "sessions": [
+    "81e11ef1-2f6b-46bc-b99a-99a4558e0610",
+    "c99f8325-3e4f-4cfe-8d52-9eab4fa4af16"
+  ],
+  "timestamp": "2026-12-17T02:28:36.633373",
+  "tests": [
+    {
+      "step": "Tao phien 2a va gui cau hoi",
+      "session_id": "81e11ef1-2f6b-46bc-b99a-99a4558e0610",
+      "status": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: 12 7140209 \r\nSư phạm Toán học \r\n(đào tạo tại trụ sở \r\nchính) \r\n7140209 Sư phạm Toán học 140 \r\n1. Xét tuyển thẳng \r\n2. Ưu tiên xét tuyển \r\n3. Xét tuyển sử dụng kết quả học tập \r\nTHPT kết hợp thi ĐGNLCB: \r\n   A00TO - Toán, Vật lí, Hóa học (Toán)"
+    },
+    {
+      "step": "Chuyen sang phien 2b va gui cau hoi",
+      "session_id": "c99f8325-3e4f-4cfe-8d52-9eab4fa4af16",
+      "status": 200,
+      "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: TT Mã xét tuyển Tên chương trình, ngành, nhóm ngành \r\nxét tuyển \r\nMã ngành Tên ngành \r\nSố \r\nlượng \r\ntuyển \r\nsinh \r\nPhương thức tuyển sinh Ghi chú \r\n17 7140217 \r\nSư phạm Ngữ văn \r\n(đào tạo tại trụ sở \r\nchính) \r\n7140217 Sư phạm Ngữ văn 90 \r\n1. Xét tuyển thẳng \r\n2. Ưu tiên xét tuyển \r\n3. Xét tuyển sử dụng kết quả học tập \r\nTHPT kết hợp thi "
+    },
+    {
+      "step": "Quay lai phien 2a, kiem tra lich su",
+      "session_id": "81e11ef1-2f6b-46bc-b99a-99a4558e0610",
+      "status": 200,
+      "message_count": 2
+    },
+    {
+      "step": "Tra cuu ma nganh 7140209",
+      "status": 200,
+      "major": {
+        "official_program_code": "7140209",
+        "major_code_7": "7140209",
+        "major_name": "Sư phạm Toán học",
+        "admission_year": 2026,
+        "campus_code": "SPS",
+        "program_label": "",
+        "program_group": "Đào tạo giáo viên",
+        "source_id": "SRC-2026-NGUONG",
+        "document_version_id": "DV-DRAFT-001",
+        "dataset_status": "Xác nhận trong thông báo ngưỡng; chờ phụ lục chính thức",
+        "source_url": "https://tuyensinh.hcmue.edu.vn/index.php?Itemid=9677&id=27823&lang=vi&option=com_content&site=183&view=article",
+        "notes": "Điểm ngưỡng KHÔNG phải điểm trúng tuyển. Chờ đối chiếu phụ lục SPS chỉ tiêu/tổ hợp chính thức."
+      }
+    },
+    {
+      "step": "Luu nganh 7140209 vao yeu thich phien 2a",
+      "status": 200,
+      "response": {
+        "added": "7140209",
+        "count": 1
+      }
+    },
+    {
+      "step": "Kiem tra danh sach yeu thich phien 2a",
+      "status": 200,
+      "items": [
+        {
+          "major_code": "7140209",
+          "major_name": "Sư phạm Toán học"
+        }
+      ]
+    },
+    {
+      "step": "Tai tai lieu moi boi quan tri vien",
+      "status": 401,
+      "version_id": null
+    },
+    {
+      "step": "Truy cap phien khong ton tai",
+      "status": 404,
+      "error": {
+        "error": {
+          "code": "SESSION_NOT_FOUND",
+          "message": "Không tìm thấy phiên hội thoại.",
+          "field": "session_id"
+        }
+      }
+    },
+    {
+      "step": "Gui cau hoi rong",
+      "status": 422,
+      "error": {
+        "error": {
+          "code": "INVALID_QUESTION",
+          "message": "Câu hỏi phải dài 1–500 ký tự sau trim.",
+          "field": "question"
+        }
+      }
+    },
+    {
+      "step": "Gui history_limit vuot quy mo",
+      "status": 422,
+      "error": {
+        "error": {
+          "code": "INVALID_HISTORY_LIMIT",
+          "message": "history_limit phải từ 0 đến 10.",
+          "field": "history_limit"
+        }
+      }
+    }
+  ]
+}
