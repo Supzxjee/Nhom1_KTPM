@@ -1,0 +1,43 @@
+{
+ "id": "TC-DA-023",
+ "at": "2026-12-23T09:12:20+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true,
+  "ds_rong": true
+ },
+ "actual": "HTTP 422. INVALID_TYPE (major_code): Mã ngành phải là chuỗi. Danh sách vẫn rỗng.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/sessions/c57e35a8-04d9-4530-8fe9-bacb66a5b947/favorites",
+   "sent": {
+    "major_code": 7140209
+   },
+   "status": 422,
+   "body": {
+    "error": {
+     "code": "INVALID_TYPE",
+     "message": "Mã ngành phải là chuỗi.",
+     "field": "major_code"
+    }
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/c57e35a8-04d9-4530-8fe9-bacb66a5b947/favorites",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "c57e35a8-04d9-4530-8fe9-bacb66a5b947",
+    "items": []
+   },
+   "text": null,
+   "len": 64,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+Test case : TC-FR05-09
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : activate B → HTTP 200; A=replaced, B=active; số bản active=1; chat dùng DV-B46ED8793892
+======================================================================
+>>> POST /api/admin/documents -H "X-Admin-Token: ***"
+    body: {"multipart": {"file": "doc_B.txt", "source_id": "SRC-QA-LEOCHAU"}}
+<<< HTTP 201
+{
+  "version_id": "DV-B46ED8793892",
+  "status": "draft",
+  "source_id": "SRC-QA-LEOCHAU",
+  "note": "Chưa được xác minh bởi quản trị viên."
+}
+
+>>> POST /api/admin/documents/DV-B46ED8793892/verify -H "X-Admin-Token: ***"
+    body: {"confirmed": true}
+<<< HTTP 200
+{
+  "version_id": "DV-B46ED8793892",
+  "status": "verified",
+  "note": "Được quản trị viên xác nhận; hệ thống không tự xác thực độ đúng của nguồn."
+}
+
+# --- Tiền điều kiện xong: A=DV-7B5A033240F9 active, B=DV-B46ED8793892 verified ---
+>>> POST /api/admin/documents/DV-B46ED8793892/activate -H "X-Admin-Token: ***"
+<<< HTTP 200
+{
+  "version_id": "DV-B46ED8793892",
+  "status": "active"
+}
+
+[DB] SELECT version_id,status,verified_at IS NOT NULL AS has_verified_at FROM document_versions WHERE version_id=? ('DV-7B5A033240F9',)
+     => [{"version_id": "DV-7B5A033240F9", "status": "replaced", "has_verified_at": 1}]
+
+[DB] SELECT version_id,status,verified_at IS NOT NULL AS has_verified_at FROM document_versions WHERE version_id=? ('DV-B46ED8793892',)
+     => [{"version_id": "DV-B46ED8793892", "status": "active", "has_verified_at": 1}]
+
+[DB] SELECT COUNT(*) AS n FROM document_versions WHERE status='active' 
+     => [{"n": 1}]
+
+>>> POST /api/chat
+    body: {"session_id": "4cfe4e7f-7928-4df7-bb91-ea9e013c83b8", "question": "Nganh Su pham Tin hoc?", "history_limit": 0}
+<<< HTTP 200
+{
+  "session_id": "4cfe4e7f-7928-4df7-bb91-ea9e013c83b8",
+  "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Muc 2. Phien ban B: Nganh Su pham Tin hoc tuyen sinh nam 2026 tai co so SPS.",
+  "citations": [
+    {
+      "source_id": "SRC-QA-LEOCHAU",
+      "document_version_id": "DV-B46ED8793892",
+      "section": "Đoạn 1"
+    }
+  ],
+  "document_version_id": "DV-B46ED8793892",
+  "mode": "mock"
+}

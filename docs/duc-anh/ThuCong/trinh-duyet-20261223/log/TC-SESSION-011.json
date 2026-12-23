@@ -1,0 +1,104 @@
+{
+ "id": "TC-SESSION-011",
+ "at": "2026-12-23T09:12:52+07:00",
+ "checks": {
+  "401": true,
+  "basic": true,
+  "no_store": true,
+  "db": true,
+  "khong_goi": true
+ },
+ "actual": "5/5 yêu cầu trả 401 TEAM_LOGIN_REQUIRED, có Basic và no-store; DB không đổi, không gọi mô hình.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Sai mật khẩu"
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Sai tên"
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Base64 lỗi"
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Thiếu dấu hai chấm"
+  },
+  {
+   "method": "POST",
+   "url": "/api/sessions",
+   "sent": null,
+   "status": 401,
+   "body": {
+    "error": {
+     "code": "TEAM_LOGIN_REQUIRED",
+     "message": "Cần đăng nhập tài khoản nhóm kiểm thử.",
+     "field": null
+    }
+   },
+   "text": null,
+   "len": 104,
+   "auth": "Basic realm=\"HCMUE QA Team\"",
+   "cache": "no-store",
+   "note": "Bearer giả"
+  }
+ ]
+}

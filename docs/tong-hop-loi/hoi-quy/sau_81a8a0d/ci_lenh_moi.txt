@@ -1,0 +1,17 @@
+{"files": 452, "finding_count": 0, "passed": true}
+secret-scan exit=0
+........................................................................ [ 98%]
+.                                                                        [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Name                Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------
+app/validators.py      23      0     20      0   100%
+---------------------------------------------------------------
+TOTAL                  23      0     20      0   100%
+Coverage HTML written to dir /home/claude/wt/ci_sau/reports/ci/coverage_html
+Coverage XML written to file /home/claude/wt/ci_sau/reports/ci/coverage.xml
+Coverage JSON written to file /home/claude/wt/ci_sau/reports/ci/coverage.json
+73 passed in 1.01s
+ci-checks exit=0

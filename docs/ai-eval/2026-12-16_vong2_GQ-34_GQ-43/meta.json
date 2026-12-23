@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-12-16T23:11:20.086105+07:00",
+  "base_url": "https://hcmuehub.online",
+  "health_status": 200,
+  "health": {
+    "ok": true,
+    "llm_mode": "gemini",
+    "llm_configured": true,
+    "dataset": "SPS_2026",
+    "dataset_verified": false
+  },
+  "app_version": {
+    "title": "HCMUE Admissions Chatbot – SRS v1.1",
+    "version": "0.7.0"
+  },
+  "questions_file": "docs\\ai-eval\\2026-12-16_vong2_GQ-34_GQ-43\\questions_PR27_d708e2d.csv",
+  "ids": [
+    "GQ-34",
+    "GQ-35",
+    "GQ-36",
+    "GQ-37",
+    "GQ-38",
+    "GQ-39",
+    "GQ-40",
+    "GQ-41",
+    "GQ-42",
+    "GQ-43"
+  ],
+  "runs_per_question": 3,
+  "gemini_model_note": "Model do server cấu hình (GEMINI_MODEL); /health không trả tên model – ghi tay từ Railway Variables."
+}

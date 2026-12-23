@@ -147,6 +147,6 @@ Các mục GQ, API, UI và BS có thể là ca ngoài danh sách 68 ca. Bảng n
 
 ## Cập nhật bàn giao 18/12/2026
 
-Đã nhập bộ GQ-34…43 vòng 2 của Lâm tại 380e49c, 30 lượt. RTM và TongKet trong Excel dùng dữ liệu cập nhật. Ba ca UI vẫn gắn chức năng FR-01 và chờ chốt tiêu chí chi tiết. Đức Anh chạy tay 48/48 Pass: TC-DA-001 giữ bản ghi ngày 15/12/2026; 47 ca còn lại chạy ngày 21/12/2026 trên hcmuehub.online bằng Edge. Đã bổ sung 13 TC-SESSION và kết quả GQ-12…33 vào Excel tổng. Bộ AI có 134 lần thử: 116 Pass, 13 Fail nội dung, 5 lỗi dịch vụ; 43/43 câu đủ ít nhất ba phản hồi.
+Đã nhập bộ GQ-34…43 vòng 2 của Lâm tại 380e49c, 30 lượt. RTM và TongKet trong Excel dùng dữ liệu cập nhật. Ba ca UI vẫn gắn chức năng FR-01 và chờ chốt tiêu chí chi tiết. TC-DA-001 giữ bản ghi chạy tay ngày 15/12/2026; 47 ca còn lại chạy ngày 23/12/2026 trên máy chủ QA cục bộ, do Claude điều khiển Chrome, 47/47 Pass. Đã bổ sung 13 TC-SESSION và kết quả GQ-12…33 vào Excel tổng. Bộ AI có 134 lần thử: 116 Pass, 13 Fail nội dung, 5 lỗi dịch vụ; 43/43 câu đủ ít nhất ba phản hồi.
 
  File Doi_soat.json có danh sách và liên kết theo mã.

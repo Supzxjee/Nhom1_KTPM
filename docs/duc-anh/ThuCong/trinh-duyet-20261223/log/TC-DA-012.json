@@ -1,0 +1,46 @@
+{
+ "id": "TC-DA-012",
+ "at": "2026-12-23T09:12:06+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true,
+  "khong_goi": true,
+  "lich_su_nguyen": true
+ },
+ "actual": "HTTP 422. INVALID_QUESTION (question): Câu hỏi phải dài 1–500 ký tự sau trim. 0 lần gọi mô hình; 0 tin, giữ nguyên.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/chat",
+   "sent": {
+    "question": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaé",
+    "history_limit": 0,
+    "session_id": "788f7360-7b23-4a6d-839a-5817d41b8fd4"
+   },
+   "status": 422,
+   "body": {
+    "error": {
+     "code": "INVALID_QUESTION",
+     "message": "Câu hỏi phải dài 1–500 ký tự sau trim.",
+     "field": "question"
+    }
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/788f7360-7b23-4a6d-839a-5817d41b8fd4/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "788f7360-7b23-4a6d-839a-5817d41b8fd4",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}

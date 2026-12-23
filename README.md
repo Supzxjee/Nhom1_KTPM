@@ -2,6 +2,16 @@
 
 Ứng dụng FastAPI + SQLite phục vụ bài kiểm thử chatbot tuyển sinh SPS năm 2026. API hiện khai báo phiên bản 0.7.0. Danh mục ngành còn gắn nhãn dự thảo trong ứng dụng.
 
+## Thành viên
+
+| Thành viên | MSSV | Phần phụ trách | Hồ sơ |
+|---|---|---|---|
+| Lê Đức Anh | 49.01.104.002 | Yêu cầu và RTM; ca EP/BVA; phiên, đăng nhập; hộp trắng; môi trường và CI | [docs/duc-anh](docs/duc-anh/README.md) |
+| Võ Trần Bảo Châu | 49.01.104.013 | Kiểm thử giao diện và thăm dò; bộ câu hỏi, đáp án và rubric đánh giá AI | [docs/BaoChau](docs/BaoChau/README_KIEM_THU_UI.md) |
+| Châu Kiến Lâm | 50.01.104.082 | Bảng quyết định, chuyển trạng thái; tự động UI/API; tổng hợp lỗi và hồi quy | [docs/automation](docs/automation/README_CHAY_TEST.md), [docs/tong-hop-loi](docs/tong-hop-loi/README.md) |
+
+Giảng viên hướng dẫn: ThS. Lê Thanh Thoại.
+
 ## Cài và chạy test trên Windows
 
 Mở PowerShell tại thư mục chứa `requirements.txt`, `app/` và `tests/`. Môi trường sạch đã được kiểm tra bằng Python 3.13.14. GitHub Actions dùng Python 3.12 theo `.python-version`.
@@ -22,6 +32,18 @@ Nếu máy chỉ có Python 3.12, dùng `py -3.12` ở lệnh tạo venv. Không
 `check_tracked_secrets.py` kiểm tra các tệp được Git theo dõi, chặn mẫu khóa nhà cung cấp, khóa GitHub, private key, giá trị cấu hình đáng nghi và tệp `.env`/DB bị theo dõi. Kết quả chỉ ghi đường dẫn, dòng và tên quy tắc. Mẫu và giá trị giả dùng cho test được phân biệt. Đây là phép kiểm tra theo các quy tắc đã ghi trong script.
 
 `smoke_test_environment.py` tự mở server trên loopback, tạo DB tạm và nguồn QA tổng hợp, kiểm tra trang chủ, API, chat mock, lịch sử và ngành quan tâm rồi dừng server. Không cần API key thật, tài khoản website hay DB đang triển khai. Kết quả này không thay cho nhật ký khảo sát của từng thành viên.
+
+## Chạy test giao diện (Playwright)
+
+CI chỉ chạy unit test và API test; sáu lượt test giao diện chạy trên máy cá nhân:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m playwright install chromium
+.\.venv\Scripts\python.exe -m pytest tests/ui -v
+```
+
+Test tự mở server cục bộ với mô hình giả và DB tạm. Chi tiết ở [docs/automation/README_CHAY_TEST.md](docs/automation/README_CHAY_TEST.md).
 
 ## Chạy giao diện QA để tự khảo sát
 
@@ -56,7 +78,8 @@ Muốn khảo sát website với AI thật, dùng URL và tài khoản nhóm đ�
 | HTTPX | 0.29.0 |
 | pytest | 9.2.0 |
 | pytest-cov / coverage | 7.1.0 / 7.18.0 |
-| Bộ test ứng dụng | 73 Pass, nhánh validators 100% |
+| Unit và API test trong CI | 110 Pass, 1 Skip (bộ giao diện), nhánh validators 100% |
+| Test giao diện (máy cá nhân) | 6 Pass |
 | Smoke test HTTP cục bộ | 14 kiểm tra Pass |
 | Danh sách thư viện đầy đủ | `reports/ci/requirements-resolved.txt` sau mỗi lần chạy |
 
@@ -74,5 +97,10 @@ Vào **Actions → Unit and API tests → chọn run → Artifacts → test-repo
 - [Phiên, lịch sử và đăng nhập — #17](docs/duc-anh/issue-17/README.md).
 - [Hộp trắng và unit test — #4](docs/duc-anh/issue-4/README.md).
 - [Đặc tả SRS 1.2](docs/SRS_HCMUE_Chatbot_v1.2.md).
+- [Bảng quyết định và chuyển trạng thái FR-03, FR-05](docs/thiet-ke-FR03-FR05.md).
+- [Kịch bản tự động UI/API](docs/automation/ANH_XA_YEU_CAU.md).
+- [Tổng hợp lỗi](docs/tong-hop-loi/TONG_HOP_LOI.md), [hồi quy](docs/tong-hop-loi/HOI_QUY.md), [hồi quy sau khi sửa #28, #38](docs/duc-anh/hoi-quy-28-38/).
+- [Hồ sơ Excel: TestCase, RTM, BaoCaoLoi, RuiRo, UocLuong, TongKet](docs/HoSoKiemThu_Nhom01.xlsx).
+- [Công cụ AI đã dùng](docs/duc-anh/CONG_CU_THUC_HIEN.md).
 
 Mỗi người tự ghi môi trường, thời gian khảo sát 30–45 phút, thao tác, phát hiện và minh chứng vào mẫu của #12. Không đưa mật khẩu, API key hoặc token vào GitHub và ảnh minh chứng. `.env`, `.venv`, DB và `reports/` là dữ liệu cục bộ.

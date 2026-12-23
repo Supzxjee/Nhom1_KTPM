@@ -1,0 +1,18 @@
+Test case : TC-FR05-01
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : HTTP 201, status=draft, version_id=DV-7B5A033240F9; DB status=draft
+======================================================================
+>>> POST /api/admin/documents -H "X-Admin-Token: ***"
+    body: {"multipart": {"file": "doc_A.txt", "source_id": "SRC-QA-LEOCHAU"}}
+<<< HTTP 201
+{
+  "version_id": "DV-7B5A033240F9",
+  "status": "draft",
+  "source_id": "SRC-QA-LEOCHAU",
+  "note": "Chưa được xác minh bởi quản trị viên."
+}
+
+[DB] SELECT version_id,status,verified_at IS NOT NULL AS has_verified_at FROM document_versions WHERE version_id=? ('DV-7B5A033240F9',)
+     => [{"version_id": "DV-7B5A033240F9", "status": "draft", "has_verified_at": 0}]

@@ -1,0 +1,77 @@
+{
+ "id": "TC-DA-003",
+ "at": "2026-12-23T09:11:53+07:00",
+ "checks": {
+  "http": true,
+  "phan_hoi": true,
+  "mot_lan_goi": true,
+  "lich_su_gui": true,
+  "luu": true
+ },
+ "actual": "HTTP 200. 2 ký tự; gửi 0 tin cũ; 1 lần gọi mô hình; 2 tin sau thử.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/chat",
+   "sent": {
+    "question": "AB",
+    "history_limit": 0,
+    "session_id": "c4921037-58a9-4c31-bdd3-7cefa4fda503"
+   },
+   "status": 200,
+   "body": {
+    "session_id": "c4921037-58a9-4c31-bdd3-7cefa4fda503",
+    "answer": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+    "citations": [
+     {
+      "source_id": "QA",
+      "document_version_id": "DV-60E5439768DB",
+      "section": "Đoạn 1"
+     }
+    ],
+    "document_version_id": "DV-60E5439768DB",
+    "mode": "mock"
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/c4921037-58a9-4c31-bdd3-7cefa4fda503/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "c4921037-58a9-4c31-bdd3-7cefa4fda503",
+    "messages": [
+     {
+      "message_id": "081ab58c-dc32-4d53-b8e8-d2cd7dfa79e1",
+      "role": "user",
+      "content": "AB",
+      "citations_json": "[]",
+      "document_version_id": "DV-60E5439768DB",
+      "created_at": "2026-12-23 02:11:51",
+      "citations": []
+     },
+     {
+      "message_id": "2854f72e-0b2f-46c1-b79d-21e2771f67fc",
+      "role": "assistant",
+      "content": "[MOCK – CHỈ KIỂM THỬ] Trích đoạn có từ khóa liên quan: Toán 7140209 chỉ tiêu giả lập phục vụ kiểm thử. AB SPS",
+      "citations_json": "[{\"source_id\": \"QA\", \"document_version_id\": \"DV-60E5439768DB\", \"section\": \"Đoạn 1\"}]",
+      "document_version_id": "DV-60E5439768DB",
+      "created_at": "2026-12-23 02:11:51",
+      "citations": [
+       {
+        "source_id": "QA",
+        "document_version_id": "DV-60E5439768DB",
+        "section": "Đoạn 1"
+       }
+      ]
+     }
+    ]
+   },
+   "text": null,
+   "len": 739,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}

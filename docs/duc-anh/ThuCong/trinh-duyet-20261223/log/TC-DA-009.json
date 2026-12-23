@@ -1,0 +1,46 @@
+{
+ "id": "TC-DA-009",
+ "at": "2026-12-23T09:12:02+07:00",
+ "checks": {
+  "http": true,
+  "field": true,
+  "ly_do": true,
+  "khong_goi": true,
+  "lich_su_nguyen": true
+ },
+ "actual": "HTTP 422. MISSING_INPUT (question): Cần câu hỏi hoặc mã ngành. 0 lần gọi mô hình; 0 tin, giữ nguyên.",
+ "http": [
+  {
+   "method": "POST",
+   "url": "http://127.0.0.1:55191/api/chat",
+   "sent": {
+    "question": null,
+    "history_limit": 0,
+    "session_id": "84796e6f-8596-4ab6-924d-f664a189a50b"
+   },
+   "status": 422,
+   "body": {
+    "error": {
+     "code": "MISSING_INPUT",
+     "message": "Cần câu hỏi hoặc mã ngành.",
+     "field": "question"
+    }
+   },
+   "text": null
+  },
+  {
+   "method": "GET",
+   "url": "/api/sessions/84796e6f-8596-4ab6-924d-f664a189a50b/messages",
+   "sent": null,
+   "status": 200,
+   "body": {
+    "session_id": "84796e6f-8596-4ab6-924d-f664a189a50b",
+    "messages": []
+   },
+   "text": null,
+   "len": 67,
+   "auth": null,
+   "cache": null
+  }
+ ]
+}

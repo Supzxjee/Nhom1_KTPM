@@ -1,0 +1,31 @@
+{
+  "retry_attempts": 4,
+  "retry_pass": 4,
+  "retry_content_fail": 0,
+  "retry_service_fail": 0,
+  "original_files_checked_unchanged": 46,
+  "original_503_records_preserved": 4,
+  "website": "https://hcmuehub.online",
+  "website_mode": "gemini",
+  "provider_calls_observed": false,
+  "chau_including_retries": {
+    "attempts": 37,
+    "gradable_answers": 33,
+    "pass": 33,
+    "content_fail": 0,
+    "service_fail": 4,
+    "questions_with_3_answers": 11
+  },
+  "proposed_group_totals_after_accepting_retries": {
+    "primary_attempts_unchanged": 129,
+    "retry_attempts_including_previous_GQ29": 5,
+    "total_attempts": 134,
+    "pass": 116,
+    "content_fail": 13,
+    "service_fail": 5,
+    "gradable_answers": 129,
+    "questions_with_at_least_3_answers": 43
+  },
+  "github_updated": false,
+  "excel_updated": false
+}
