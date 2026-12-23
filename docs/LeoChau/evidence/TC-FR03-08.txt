@@ -1,0 +1,40 @@
+Test case : TC-FR03-08
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : 714020 → HTTP 422 INVALID_MAJOR_CODE; 71402099 → HTTP 422 INVALID_MAJOR_CODE; danh sách = []
+======================================================================
+>>> POST /api/sessions
+<<< HTTP 201
+{
+  "session_id": "0893eb86-0347-496e-8bcf-010bd97c9260"
+}
+
+>>> POST /api/sessions/0893eb86-0347-496e-8bcf-010bd97c9260/favorites
+    body: {"major_code": "714020"}
+<<< HTTP 422
+{
+  "error": {
+    "code": "INVALID_MAJOR_CODE",
+    "message": "Mã tra cứu phải là 7 chữ số ASCII.",
+    "field": "major_code"
+  }
+}
+
+>>> POST /api/sessions/0893eb86-0347-496e-8bcf-010bd97c9260/favorites
+    body: {"major_code": "71402099"}
+<<< HTTP 422
+{
+  "error": {
+    "code": "INVALID_MAJOR_CODE",
+    "message": "Mã tra cứu phải là 7 chữ số ASCII.",
+    "field": "major_code"
+  }
+}
+
+>>> GET /api/sessions/0893eb86-0347-496e-8bcf-010bd97c9260/favorites
+<<< HTTP 200
+{
+  "session_id": "0893eb86-0347-496e-8bcf-010bd97c9260",
+  "items": []
+}

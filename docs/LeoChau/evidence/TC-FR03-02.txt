@@ -1,0 +1,80 @@
+Test case : TC-FR03-02
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : HTTP 200, body {'added': '7140205', 'count': 5}; GET favorites có 5 ngành
+======================================================================
+>>> POST /api/sessions
+<<< HTTP 201
+{
+  "session_id": "89f681e6-30d0-4bf7-8a40-bafd3532bb42"
+}
+
+>>> POST /api/sessions/89f681e6-30d0-4bf7-8a40-bafd3532bb42/favorites
+    body: {"major_code": "7140201"}
+<<< HTTP 200
+{
+  "added": "7140201",
+  "count": 1
+}
+
+>>> POST /api/sessions/89f681e6-30d0-4bf7-8a40-bafd3532bb42/favorites
+    body: {"major_code": "7140202"}
+<<< HTTP 200
+{
+  "added": "7140202",
+  "count": 2
+}
+
+>>> POST /api/sessions/89f681e6-30d0-4bf7-8a40-bafd3532bb42/favorites
+    body: {"major_code": "7140203"}
+<<< HTTP 200
+{
+  "added": "7140203",
+  "count": 3
+}
+
+>>> POST /api/sessions/89f681e6-30d0-4bf7-8a40-bafd3532bb42/favorites
+    body: {"major_code": "7140204"}
+<<< HTTP 200
+{
+  "added": "7140204",
+  "count": 4
+}
+
+# --- Tiền điều kiện xong: đã lưu 4 ngành. Bắt đầu bước kiểm thử ---
+>>> POST /api/sessions/89f681e6-30d0-4bf7-8a40-bafd3532bb42/favorites
+    body: {"major_code": "7140205"}
+<<< HTTP 200
+{
+  "added": "7140205",
+  "count": 5
+}
+
+>>> GET /api/sessions/89f681e6-30d0-4bf7-8a40-bafd3532bb42/favorites
+<<< HTTP 200
+{
+  "session_id": "89f681e6-30d0-4bf7-8a40-bafd3532bb42",
+  "items": [
+    {
+      "major_code": "7140201",
+      "major_name": "Giáo dục Mầm non"
+    },
+    {
+      "major_code": "7140202",
+      "major_name": "Giáo dục Tiểu học"
+    },
+    {
+      "major_code": "7140203",
+      "major_name": "Giáo dục Đặc biệt"
+    },
+    {
+      "major_code": "7140204",
+      "major_name": "Giáo dục Công dân"
+    },
+    {
+      "major_code": "7140205",
+      "major_name": "Giáo dục Chính trị"
+    }
+  ]
+}

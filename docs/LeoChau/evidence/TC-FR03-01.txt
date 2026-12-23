@@ -1,0 +1,31 @@
+Test case : TC-FR03-01
+Thời điểm : 2026-12-14 19:56:25
+Môi trường: localhost uvicorn, commit 24f3a0e (main), LLM_MODE=mock
+Kết quả   : Pass
+Thực tế   : HTTP 200, body {'added': '7140209', 'count': 1}; GET favorites = ['7140209']
+======================================================================
+>>> POST /api/sessions
+<<< HTTP 201
+{
+  "session_id": "a8be61ba-601d-4173-8aa3-8fe2f35d553e"
+}
+
+>>> POST /api/sessions/a8be61ba-601d-4173-8aa3-8fe2f35d553e/favorites
+    body: {"major_code": "7140209"}
+<<< HTTP 200
+{
+  "added": "7140209",
+  "count": 1
+}
+
+>>> GET /api/sessions/a8be61ba-601d-4173-8aa3-8fe2f35d553e/favorites
+<<< HTTP 200
+{
+  "session_id": "a8be61ba-601d-4173-8aa3-8fe2f35d553e",
+  "items": [
+    {
+      "major_code": "7140209",
+      "major_name": "Sư phạm Toán học"
+    }
+  ]
+}
